@@ -1,0 +1,69 @@
+# Statistics: reading numbers and graphs.
+# Graph and correlation-versus-causation questions wait for the textbook Mike names.
+#
+# Fields (see content/README.md): id, type, style, prompt, choices (one with best: true),
+# research_shows, sources, moral, review (draft or reviewed), reviewed_by, and optionally ask,
+# note, and also (other types the question could belong to).
+
+- id: stat-001
+  type: statistics
+  style: assumption-check
+  prompt: "A p-value of 0.03 means there is a 3% chance that the hypothesis being tested is true."
+  choices:
+    - text: "No. A p-value does not measure the probability that a hypothesis is true, or the probability that the data came from chance alone."
+      best: true
+    - text: "Yes. That is what a p-value measures."
+    - text: "Not quite: it means there is a 97% chance that the hypothesis is true."
+    - text: "Not quite: it means there is a 3% chance that the result came from chance alone."
+  research_shows: >
+    The American Statistical Association's statement on p-values says a p-value does not measure
+    the probability that the studied hypothesis is true, or the probability that the data were
+    produced by random chance alone. What a p-value can show is how incompatible the data are
+    with a particular statistical model.
+  sources: [asa-2016]
+  moral: A p-value describes the data under a model, not the chance that a hypothesis is true.
+  review: draft
+  reviewed_by: ""
+
+- id: stat-002
+  type: statistics
+  style: assumption-check
+  prompt: "If a result is statistically significant, it must be large and important."
+  choices:
+    - text: "No. Statistical significance does not measure the size of an effect or how important a result is."
+      best: true
+    - text: "Yes. A smaller p-value means a bigger effect."
+    - text: "Yes, as long as the p-value is under 0.05."
+    - text: "No. Significant results are usually too small to matter."
+  research_shows: >
+    The ASA statement says a p-value, or statistical significance, does not measure the size of
+    an effect or the importance of a result. It also says conclusions should not rest only on
+    whether a p-value passes a threshold. How large an effect is, and whether it matters, are
+    separate questions to ask of the data.
+  sources: [asa-2016]
+  moral: Significant tells you the data surprise a model; it does not tell you the effect is big.
+  review: draft
+  reviewed_by: ""
+
+- id: stat-003
+  type: statistics
+  style: scene
+  also: [fair-studies]
+  prompt: >
+    A researcher measures twenty different outcomes in a study. Three of them have p-values
+    under 0.05, and the researcher plans to write up only those three.
+  choices:
+    - text: "Report every outcome and analysis that was run, so readers can judge the three results in context."
+      best: true
+    - text: "Report the three, since results under 0.05 are the ones that count."
+    - text: "Report the three, but use a stricter threshold such as 0.01 to be safe."
+    - text: "Drop the study, since most of the outcomes showed nothing."
+  research_shows: >
+    One of the six principles in the ASA statement is that proper inference requires full
+    reporting and transparency. With twenty outcomes, a few small p-values can turn up by chance
+    alone, and reporting only those hides how many chances there were. Readers can judge the
+    three results only if they know about the other seventeen.
+  sources: [asa-2016]
+  moral: The results you leave out change what the ones you keep can mean.
+  review: draft
+  reviewed_by: ""

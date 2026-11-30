@@ -1,3 +1,62 @@
 # ResearchFables
 
-A daily puzzle that keeps academic research judgment sharp. In progress: see the `first-version` branch.
+Is the result, the study, or the citation what it seems? A daily puzzle that keeps academic research judgment sharp: reading statistics, judging study design, recognizing a fair study, judging sources, and judging AI's role in research. Part of the Fables family, built on [FablesCore](https://github.com/Collegeville/FablesCore).
+
+> **Spoiler notice:** the puzzles and their answers are open content, and you're welcome to browse them. Reading ahead will spoil your own fun, so play first: [play ResearchFables](https://collegeville.github.io/ResearchFables/).
+
+AI now does much of the mechanical work in research: running analyses, drafting summaries, finding citations. People still need the instinct to tell when a result, a study, or a citation is wrong. ResearchFables is for practice and fun, never for grading.
+
+## Status: in progress
+
+Every question is a draft. The live site goes up only when reviewed questions exist (see Launching, below); until then the **Publish** workflow runs the tests and deploys nothing.
+
+## How it plays
+
+Each day brings three or four short questions, mixed across five types:
+
+| Type | Badge | About |
+| --- | --- | --- |
+| Statistics | 📊 | Reading numbers and graphs |
+| Study Design | 🧪 | How studies are built, and what a design can and cannot show |
+| Fair Studies | ⚖️ | What makes a study fair |
+| Source Judgment | 🔎 | Where a claim comes from, and whether a citation supports it |
+| AI in Research | 🤖 | AI's role in research, anchored in skills that last |
+
+Each question is an **assumption check** (a common belief: what does the research or standard say?), a **scene** (an everyday research situation: what is the most sensible response?), or **spot the flaw** (a study, graph, claim or citation: what is wrong?). Every answer is a tap, with two tries when there are four choices. Afterward, **What research shows** explains the answer and names its source with a link. Every question is also in Unlimited, where Skills in Stats tracks each type.
+
+## Reviewing questions (GitHub Desktop)
+
+1. In GitHub Desktop, choose the **ResearchFables** repository and the branch you were told.
+2. Choose **Repository > Show in Finder** and double-click **`preview.html`**. It plays every question, drafts included, marked "Draft, not yet reviewed", and keeps its results apart from the real game. Add `?date=2026-12-01` to the address for the second day.
+3. To edit a question, open its file in `content/questions/` (in any text editor, or on github.com with the pencil icon). The format and rules are in [content/README.md](content/README.md).
+4. When a question is right, change `review: draft` to `review: reviewed` and put your initials in `reviewed_by`.
+5. Ask Claude to rebuild the bank (`node tools/build-bank.js`), which checks every rule. Then commit in GitHub Desktop.
+
+## Sources
+
+[content/sources.yml](content/sources.yml) lists every source with its link, the date it was checked, and whether it was verified. A reviewed question cannot cite a source marked `verified: no`.
+
+**Recheck every source at least twice a year,** especially the AI policies (ICMJE, COPE), which change. Update each `checked` date as you go.
+
+## Launching
+
+1. **Enough reviewed questions.** A daily puzzle takes three or four questions, so each day uses about 3.5. The family standard is 13 weeks of daily puzzles built ahead: about **273 reviewed questions** at three a day. A smaller start works, because FablesCore replays the collection once new days run out, but players see repeats sooner. Every reviewed question is also an Unlimited puzzle, so the Unlimited floor of 100 is met at 100 reviewed questions.
+2. **Set `LAUNCH_DAY`** in `tools/build-bank.js` to a Monday, and rebuild the bank.
+3. **One-time GitHub settings:** **Settings > Pages**, source **GitHub Actions**; and **Settings > Actions > General > Workflow permissions**, allow GitHub Actions to create and approve pull requests (for FablesCore updates).
+4. Change the game's `status` to `live` in the Collegeville site's `_data/games.yml`, link its row in the org profile, and set `active: true` in FablesCore's `registry.json`, so the weekly Family check watches it.
+
+## Publishing and FablesCore
+
+`.github/workflows/publish.yml` tests, then builds `dist/` with only reviewed daily puzzles through today, and deploys to GitHub Pages every day and on every push to `main`, but only once `tools/ready.js` finds a reviewed daily puzzle. `preview.html`, `puzzles/preview.js` and `content/` are never published. The `fables-core` folder is FablesCore, kept current by the **Update FablesCore** workflow.
+
+## Tests
+
+`npm test` (Node 20 or later): the content reader, every content rule, the committed banks matching the content, the published bank holding reviewed questions only, the day layout, launch-day behavior (a played day never changes), and the published site leaving out the preview and the content.
+
+## License
+
+Code is under the [MIT License](LICENSE). Documents, written content (questions and explanations), images, audio, and video are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSE-CONTENT](LICENSE-CONTENT). © 2026 Michael A. Heroux.
+
+## Image policy
+
+No photos or likenesses of any real person, living or dead, appear in this repo or on anything built from it. All images are created together with Claude, so Michael A. Heroux owns them and they are licensed CC BY 4.0. The only exception is Michael himself: his standard professional portrait and an occasional informal photo. Any other exception needs Michael's explicit approval for that specific case. Future contributors, including AI coding sessions, must follow this policy.

@@ -1,0 +1,24 @@
+# Source Judgment: where a claim comes from, and whether a citation supports it.
+# Peer review versus preprints waits for a named policy or guideline source.
+
+- id: src-001
+  type: source-judgment
+  style: assumption-check
+  prompt: "You can tell whether a journal is predatory by checking it against one trusted master list."
+  choices:
+    - text: "Not reliably. Published lists and checklists disagree, so experts agreed on a definition based on how a journal behaves."
+      best: true
+    - text: "Yes. A journal that is not on the list is legitimate."
+    - text: "Yes, as long as the list was updated recently."
+    - text: "No. There is no way to judge a journal at all."
+  research_shows: >
+    In a consensus statement, a group of researchers, publishers, librarians and others agreed on
+    a definition: predatory journals put self-interest ahead of scholarship, and are marked by
+    false or misleading information, departures from good editorial and publication practice, a
+    lack of transparency, and aggressive, indiscriminate solicitation. They found that the many
+    existing checklists and lists disagree, with some journals on both "predatory" and
+    "legitimate" lists.
+  sources: [predatory-2019]
+  moral: Judge a journal by how it behaves, not by which list it is on.
+  review: draft
+  reviewed_by: ""

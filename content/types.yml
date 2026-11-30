@@ -1,0 +1,22 @@
+# The puzzle types. A new type is one entry here plus a file in questions/ (and a label for
+# Skills comes from `name`). Keep `id` fixed once questions use it.
+- id: statistics
+  name: Statistics
+  badge: "📊"
+  about: Reading numbers and graphs.
+- id: study-design
+  name: Study Design
+  badge: "🧪"
+  about: How studies are built, and what a design can and cannot show.
+- id: fair-studies
+  name: Fair Studies
+  badge: "⚖️"
+  about: What makes a study fair.
+- id: source-judgment
+  name: Source Judgment
+  badge: "🔎"
+  about: Judging where a claim comes from, and whether a citation supports it.
+- id: ai-in-research
+  name: AI in Research
+  badge: "🤖"
+  about: AI's role in research, anchored in skills that last.

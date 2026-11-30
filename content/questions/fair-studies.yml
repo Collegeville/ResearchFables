@@ -1,0 +1,23 @@
+# Fair Studies: what makes a study fair.
+# Control groups, randomization, blinding and sample bias wait for the textbook Mike names.
+
+- id: fair-001
+  type: fair-studies
+  style: assumption-check
+  also: [statistics]
+  prompt: "If a trial's results are positive, it doesn't matter much how fully its methods are reported."
+  choices:
+    - text: "It matters. Incomplete reporting can go with biased estimates of a treatment's effect, which is why guidelines such as CONSORT list the essential items a trial report should include."
+      best: true
+    - text: "It doesn't matter: a positive result speaks for itself."
+    - text: "It matters only when the results are negative."
+    - text: "It matters only for very small trials."
+  research_shows: >
+    The CONSORT 2025 statement, a guideline for reporting randomised trials, gives a 30-item
+    checklist of essential items a trial report should include. It notes that incomplete
+    reporting may be associated with biased estimates of intervention effects. Full reporting
+    lets readers judge how a trial was done, not only what it found.
+  sources: [consort-2025]
+  moral: A result is only as trustworthy as the account of how it was found.
+  review: draft
+  reviewed_by: ""

@@ -699,7 +699,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 drafts (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: stat-034
   type: statistics
@@ -717,8 +717,8 @@
     hypothesis and all the other assumptions used in the test are correct.
   sources: [greenland-2016]
   moral: A p-value is about results at least this extreme, under a model.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-035
   type: statistics
@@ -736,8 +736,8 @@
     amounts of evidence against the test hypothesis.
   sources: [greenland-2016]
   moral: Report the p-value you got, not just the side of the line it fell on.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-036
   type: statistics
@@ -756,8 +756,8 @@
     another.
   sources: [greenland-2016]
   moral: Significance belongs to a test on some data, not to nature.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-037
   type: statistics
@@ -776,8 +776,8 @@
     or one of its assumptions, may be wrong, without saying which.
   sources: [greenland-2016]
   moral: A small p-value says something's off; it doesn't say what.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-038
   type: statistics
@@ -797,8 +797,8 @@
     brings different background to it.
   sources: [rougier-2014-figures]
   moral: Design a figure for the people who will read it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-039
   type: statistics
@@ -816,8 +816,8 @@
     show everything often shows nothing clearly.
   sources: [rougier-2014-figures]
   moral: Know what your figure is for before you draw it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-040
   type: statistics
@@ -837,8 +837,8 @@
     level of detail should change.
   sources: [rougier-2014-figures]
   moral: The same figure needs a different design on a poster.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-041
   type: statistics
@@ -856,8 +856,8 @@
     plain one that shows it clearly.
   sources: [rougier-2014-figures]
   moral: A figure is for understanding first.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-042
   type: statistics
@@ -875,5 +875,5 @@
     convenient instead of what the message needs.
   sources: [rougier-2014-figures]
   moral: Pick the tool for the figure, not the figure for the tool.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

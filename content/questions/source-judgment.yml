@@ -323,7 +323,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 drafts (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: src-016
   type: source-judgment
@@ -341,8 +341,8 @@
     pseudo-journals that present themselves as scholarly but don't follow good practice.
   sources: [icmje-peer-review, predatory-2019]
   moral: Check the journal before you trust it with your work.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-017
   type: source-judgment
@@ -362,5 +362,5 @@
     to the original also lets you check what was actually found.
   sources: [dora-2012]
   moral: Credit the study that found it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

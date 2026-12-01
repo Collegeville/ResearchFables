@@ -4644,7 +4644,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A p-value is about results at least this extreme, under a model.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0045b",
@@ -4673,7 +4673,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Your results depend on their software too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0045c",
@@ -4703,7 +4703,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A blank is data too; an invented answer isn't.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0045d",
@@ -4738,10 +4738,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the journal before you trust it with your work.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0046",
@@ -4779,7 +4779,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Reading well is not the same as being right.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0046b",
@@ -4809,7 +4809,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Authors share responsibility for the whole paper.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0046c",
@@ -4838,7 +4838,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Report the p-value you got, not just the side of the line it fell on.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0046d",
@@ -4867,10 +4867,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Keep the steps, not just the answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0047",
@@ -4908,7 +4908,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Integrity applies at every stage, not just publication.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0047b",
@@ -4937,7 +4937,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Credit the study that found it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0047c",
@@ -4967,10 +4967,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Don't use the criteria to shut people out.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0048",
@@ -5007,7 +5007,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Significance belongs to a test on some data, not to nature.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0048b",
@@ -5036,7 +5036,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Every claim should point to the result that backs it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0048c",
@@ -5070,10 +5070,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The measurements left out change what the one shown means.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0049",
@@ -5111,7 +5111,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Tell the editor what could tilt your judgment.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0049b",
@@ -5140,7 +5140,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A small p-value says something's off; it doesn't say what.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0049c",
@@ -5169,10 +5169,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Share the work behind the paper.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0050",
@@ -5209,7 +5209,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Design a figure for the people who will read it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0050b",
@@ -5238,7 +5238,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "One copy is no copy.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0050c",
@@ -5267,10 +5267,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Know what your figure is for before you draw it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0051",
@@ -5307,7 +5307,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Put every fact in a cell, not in a color.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0051b",
@@ -5336,7 +5336,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The same figure needs a different design on a poster.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0051c",
@@ -5365,10 +5365,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Name things so the code explains itself.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0052",
@@ -5405,7 +5405,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A figure is for understanding first.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0052b",
@@ -5434,7 +5434,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Make the choice visible, not a hidden edit.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0052c",
@@ -5463,10 +5463,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Pick the tool for the figure, not the figure for the tool.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0053",
@@ -5503,7 +5503,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "List what your code needs to run.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0053b",
@@ -5532,7 +5532,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say how others may use your work, and how to cite it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0053c",
@@ -5561,10 +5561,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A tidy project is a checkable project.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -10349,8 +10349,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Reading well is not the same as being right.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-design-028",
@@ -10383,8 +10383,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Your results depend on their software too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-029",
@@ -10417,8 +10417,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Keep the steps, not just the answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-030",
@@ -10451,8 +10451,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Every claim should point to the result that backs it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-031",
@@ -10485,8 +10485,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Share the work behind the paper.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-032",
@@ -10519,8 +10519,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One copy is no copy.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-033",
@@ -10553,8 +10553,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Put every fact in a cell, not in a color.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-034",
@@ -10587,8 +10587,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Name things so the code explains itself.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-035",
@@ -10621,8 +10621,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Make the choice visible, not a hidden edit.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-036",
@@ -10655,8 +10655,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "List what your code needs to run.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-037",
@@ -10689,8 +10689,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say how others may use your work, and how to cite it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-038",
@@ -10723,8 +10723,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A tidy project is a checkable project.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-026",
@@ -10758,8 +10758,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A blank is data too; an invented answer isn't.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-027",
@@ -10793,8 +10793,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Integrity applies at every stage, not just publication.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-028",
@@ -10832,8 +10832,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The measurements left out change what the one shown means.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-014",
@@ -10867,8 +10867,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Authors share responsibility for the whole paper.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-015",
@@ -10902,8 +10902,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Don't use the criteria to shut people out.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-016",
@@ -10937,8 +10937,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Tell the editor what could tilt your judgment.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-016",
@@ -10977,8 +10977,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the journal before you trust it with your work.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-017",
@@ -11011,8 +11011,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Credit the study that found it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-034",
@@ -11045,8 +11045,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A p-value is about results at least this extreme, under a model.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-035",
@@ -11079,8 +11079,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Report the p-value you got, not just the side of the line it fell on.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-036",
@@ -11113,8 +11113,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Significance belongs to a test on some data, not to nature.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-037",
@@ -11147,8 +11147,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A small p-value says something's off; it doesn't say what.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-038",
@@ -11181,8 +11181,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Design a figure for the people who will read it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-039",
@@ -11215,8 +11215,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Know what your figure is for before you draw it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-040",
@@ -11249,8 +11249,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The same figure needs a different design on a poster.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-041",
@@ -11283,8 +11283,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A figure is for understanding first.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-042",
@@ -11317,8 +11317,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Pick the tool for the figure, not the figure for the tool.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

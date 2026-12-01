@@ -531,7 +531,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 drafts (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: fair-026
   type: fair-studies
@@ -551,8 +551,8 @@
     stated and reported, never by inventing answers.
   sources: [ori-misconduct]
   moral: A blank is data too; an invented answer isn't.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-027
   type: fair-studies
@@ -570,8 +570,8 @@
     Copying ideas in a grant proposal or a review counts too.
   sources: [ori-misconduct]
   moral: Integrity applies at every stage, not just publication.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-028
   type: fair-studies
@@ -591,5 +591,5 @@
     showed. The Catalogue of Bias describes the same problem as outcome reporting bias.
   sources: [cochrane-rob-ch8, cob-outcome-reporting-bias]
   moral: The measurements left out change what the one shown means.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

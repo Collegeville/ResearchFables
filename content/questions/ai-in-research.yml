@@ -456,7 +456,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 draft (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: ai-022
   type: ai-in-research
@@ -474,5 +474,5 @@
     accuracy, and the authors remain responsible for all of it.
   sources: [icmje-ai]
   moral: Reading well is not the same as being right.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

@@ -274,7 +274,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 drafts (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: rev-014
   type: peer-review
@@ -292,8 +292,8 @@
     work and have confidence in the integrity of their co-authors' contributions.
   sources: [icmje-authorship]
   moral: Authors share responsibility for the whole paper.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-015
   type: peer-review
@@ -314,8 +314,8 @@
     final approval of the paper.
   sources: [icmje-authorship]
   moral: Don't use the criteria to shut people out.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-016
   type: peer-review
@@ -335,5 +335,5 @@
     appropriate.
   sources: [icmje-peer-review]
   moral: Tell the editor what could tilt your judgment.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

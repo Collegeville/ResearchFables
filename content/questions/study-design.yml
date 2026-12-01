@@ -565,7 +565,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 6 drafts (2026-12-01), for Mike's review.
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
 
 - id: design-028
   type: study-design
@@ -583,8 +583,8 @@
     that ran one way years ago may not run, or may give different answers, with today's versions.
   sources: [sandve-2013-reproducible]
   moral: Your results depend on their software too.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-029
   type: study-design
@@ -604,8 +604,8 @@
     long analysis step by step.
   sources: [sandve-2013-reproducible]
   moral: Keep the steps, not just the answer.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-030
   type: study-design
@@ -623,8 +623,8 @@
     revisions, no one can be sure a sentence still matches the analysis.
   sources: [sandve-2013-reproducible]
   moral: Every claim should point to the result that backs it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-031
   type: study-design
@@ -642,8 +642,8 @@
     encourages care in the first place.
   sources: [sandve-2013-reproducible]
   moral: Share the work behind the paper.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-032
   type: study-design
@@ -661,8 +661,8 @@
     raw data in more than one location. Raw data are often impossible to collect again.
   sources: [wilson-2017-good-enough]
   moral: One copy is no copy.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-033
   type: study-design
@@ -682,8 +682,8 @@
     formatting or free-text notes is easily lost when the data are analyzed by a program.
   sources: [wilson-2017-good-enough]
   moral: Put every fact in a cell, not in a color.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-034
   type: study-design
@@ -701,8 +701,8 @@
     program. Research code is read far more often than it is written, including by its author.
   sources: [wilson-2017-good-enough]
   moral: Name things so the code explains itself.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-035
   type: study-design
@@ -722,8 +722,8 @@
     forget, so it becomes unclear which code produced which result.
   sources: [wilson-2017-good-enough]
   moral: Make the choice visible, not a hidden edit.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-036
   type: study-design
@@ -741,8 +741,8 @@
     it, others must guess, and their results may differ.
   sources: [wilson-2017-good-enough]
   moral: List what your code needs to run.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-037
   type: study-design
@@ -762,8 +762,8 @@
     license, others can't be sure they are allowed to reuse the work.
   sources: [wilson-2017-good-enough]
   moral: Say how others may use your work, and how to cite it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-038
   type: study-design
@@ -782,5 +782,5 @@
     right files.
   sources: [wilson-2017-good-enough]
   moral: A tidy project is a checkable project.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

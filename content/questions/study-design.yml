@@ -19,8 +19,8 @@
     next step is to test another kind, so readers can judge whether the result holds beyond it.
   sources: [corpus-abstracts, corpus-effective-reviews]
   moral: A result covers the cases you tested; say which ones those were.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- From approved textbooks (added 2026-11-30)
 
@@ -41,8 +41,8 @@
     those other differences. Observational studies are still valuable for what they can show.
   sources: [openstax-stats-1-4, openintro-stats]
   moral: Size reduces chance, not confounding.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-003
   type: study-design
@@ -62,8 +62,8 @@
     differences, and comparing with another year mixes in everything else that changed.
   sources: [openstax-stats-1-4, cob-allocation-bias]
   moral: When places are limited, a fair lottery is also a good experiment.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-004
   type: study-design
@@ -83,8 +83,8 @@
     club's followers are not a random sample of students.
   sources: [cob-selection-bias, cob-volunteer-bias]
   moral: Ask who answered before you ask what they said.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-005
   type: study-design
@@ -104,8 +104,8 @@
     guarantee that the answers represent everyone.
   sources: [cob-non-response-bias]
   moral: A survey sent to everyone still only hears from those who answer.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-006
   type: study-design
@@ -126,5 +126,5 @@
     of interest, the results may not apply to that population.
   sources: [cob-selection-bias]
   moral: Ask whether the people studied are the people you care about.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

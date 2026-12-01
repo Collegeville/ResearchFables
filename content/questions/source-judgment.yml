@@ -44,8 +44,8 @@
     the size of an effect or its importance, so the numbers are what let you judge the claim.
   sources: [corpus-abstracts, asa-2016]
   moral: Ask "by how much?" whenever you read "significant".
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- From approved sources (added 2026-11-30)
 
@@ -65,8 +65,8 @@
     preprints. A preprint can be valuable early work, read with that in mind.
   sources: [icmje-preprints]
   moral: Early is not the same as checked.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-004
   type: source-judgment
@@ -86,8 +86,8 @@
     weigh the finding accordingly.
   sources: [icmje-preprints]
   moral: Pass on the status of a finding along with the finding.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-005
   type: source-judgment
@@ -107,5 +107,5 @@
     universities' press releases. The study itself is the place to check what was found.
   sources: [sumner-2014-exaggeration]
   moral: Go to the source of the claim, not the story about it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

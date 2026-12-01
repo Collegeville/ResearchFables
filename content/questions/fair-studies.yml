@@ -41,8 +41,8 @@
     researchers separate the effect of the treatment from the effect of taking part.
   sources: [openstax-stats-1-4]
   moral: Better than before is not the same as better than without.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-003
   type: fair-studies
@@ -63,8 +63,8 @@
     the groups.
   sources: [cob-allocation-bias, openstax-stats-1-4, cochrane-rob-ch8]
   moral: Let chance pick the groups, not the person hoping for a result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-004
   type: fair-studies
@@ -85,8 +85,8 @@
     as part of judging a trial's risk of bias.
   sources: [cob-lack-of-blinding, openstax-stats-1-4, cochrane-rob-ch8]
   moral: What people know about their treatment can become part of the result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-005
   type: fair-studies
@@ -106,8 +106,8 @@
     is one of the protections that risk-of-bias assessments look for.
   sources: [cob-observer-bias, cochrane-rob-ch8]
   moral: The person who measures should not know what they hope to see.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-006
   type: fair-studies
@@ -126,8 +126,8 @@
     data. Exploring data afterward is still useful; it just needs to be labeled as exploration.
   sources: [nosek-2018-preregistration, cob-outcome-reporting-bias]
   moral: Say what you're looking for before you look.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-007
   type: fair-studies
@@ -147,8 +147,8 @@
     exists.
   sources: [cob-publication-bias]
   moral: The missing studies count too.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-008
   type: fair-studies
@@ -168,5 +168,5 @@
     the reported result is one of the domains in the Cochrane risk-of-bias assessment.
   sources: [cob-outcome-reporting-bias, cochrane-rob-ch8]
   moral: Check what a study promised to measure, not just what it reports.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

@@ -17,8 +17,8 @@
     The goal is not to render a verdict but to give the author something they can act on.
   sources: [corpus-effective-reviews]
   moral: A good review leaves the author knowing what to do next.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-002
   type: peer-review
@@ -36,8 +36,8 @@
     you. Without it, the author cannot tell whether to trust the rest of your feedback.
   sources: [corpus-effective-reviews]
   moral: Show you understood before you suggest.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-003
   type: peer-review
@@ -57,8 +57,8 @@
     because then readers could judge whether the result holds more widely."
   sources: [corpus-effective-reviews]
   moral: Name the gap, then name the bridge.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-004
   type: peer-review
@@ -76,5 +76,5 @@
     sentence level, or only the structure, leaves out whether the technical content is sound.
   sources: [corpus-effective-reviews]
   moral: Check the argument, not just the sentences.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

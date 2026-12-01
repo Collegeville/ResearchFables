@@ -90,8 +90,8 @@
     cannot continue, it will stop.
   sources: [corpus-predictions]
   moral: Every trend runs into something eventually; find out what.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-005
   type: statistics
@@ -109,8 +109,8 @@
     common mistake in predictions.
   sources: [corpus-predictions]
   moral: One point is a moment, not a direction.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- From approved textbooks (added 2026-11-30)
 
@@ -134,8 +134,8 @@
     numbers drawn out of proportion still mislead the eye.
   sources: [tufte-vdqi]
   moral: Read the axis before you believe the bars.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-007
   type: statistics
@@ -153,8 +153,8 @@
     one means the picture is telling a different story from the numbers.
   sources: [tufte-vdqi]
   moral: Check the drawing against the data, not just the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-008
   type: statistics
@@ -176,8 +176,8 @@
     to groups is what spreads them evenly.
   sources: [openstax-stats-1-4, cob-confounding]
   moral: Who chose the treatment can matter as much as the treatment.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-009
   type: statistics
@@ -196,5 +196,5 @@
     such as a randomized experiment, that rules them out.
   sources: [cob-confounding, openstax-stats-1-4]
   moral: Together is not the same as because.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

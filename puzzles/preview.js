@@ -242,7 +242,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A result covers the cases you tested; say which ones those were.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0002c",
@@ -271,10 +271,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Better than before is not the same as better than without.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0003",
@@ -316,7 +316,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask \"by how much?\" whenever you read \"significant\".",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0003b",
@@ -382,10 +382,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A good review leaves the author knowing what to do next.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0004",
@@ -456,7 +456,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Size reduces chance, not confounding.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0004c",
@@ -495,10 +495,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Let chance pick the groups, not the person hoping for a result.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0005",
@@ -536,7 +536,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Early is not the same as checked.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0005b",
@@ -565,7 +565,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Learn a tool's limits where mistakes are cheap.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0005c",
@@ -594,10 +594,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Show you understood before you suggest.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0006",
@@ -634,7 +634,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Every trend runs into something eventually; find out what.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0006b",
@@ -668,7 +668,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "When places are limited, a fair lottery is also a good experiment.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0006c",
@@ -707,10 +707,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "What people know about their treatment can become part of the result.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0007",
@@ -748,7 +748,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Pass on the status of a finding along with the finding.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0007b",
@@ -777,7 +777,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "One success is a sample, not a verdict.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0007c",
@@ -806,10 +806,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Name the gap, then name the bridge.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0008",
@@ -846,7 +846,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "One point is a moment, not a direction.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0008b",
@@ -880,7 +880,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who answered before you ask what they said.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0008c",
@@ -914,10 +914,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The person who measures should not know what they hope to see.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0009",
@@ -954,7 +954,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Go to the source of the claim, not the story about it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0009b",
@@ -983,7 +983,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A precise answer can still be precisely wrong.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0009c",
@@ -1012,10 +1012,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the argument, not just the sentences.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0010",
@@ -1052,7 +1052,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Read the axis before you believe the bars.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0010b",
@@ -1081,7 +1081,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A survey sent to everyone still only hears from those who answer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0010c",
@@ -1115,10 +1115,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say what you're looking for before you look.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0011",
@@ -1156,7 +1156,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An AI draft of a review is something to check, not something to sign.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0011b",
@@ -1185,7 +1185,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the drawing against the data, not just the data.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0011c",
@@ -1214,10 +1214,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask whether the people studied are the people you care about.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0012",
@@ -1254,7 +1254,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The missing studies count too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0012b",
@@ -1283,7 +1283,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A value becomes a policy when it says what you will actually do.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0012c",
@@ -1317,10 +1317,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Who chose the treatment can matter as much as the treatment.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0013",
@@ -1362,7 +1362,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check what a study promised to measure, not just what it reports.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0013b",
@@ -1391,7 +1391,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A smooth summary can still say more than the study did.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0013c",
@@ -1425,10 +1425,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Together is not the same as because.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0014",
@@ -1465,7 +1465,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Match the claim to the people actually studied.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0014b",
@@ -1494,7 +1494,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A tool can run an analysis; only you can vouch for it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0014c",
@@ -1529,10 +1529,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disclosure explains how the work was done; it doesn't hand off responsibility.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -1813,8 +1813,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Learn a tool's limits where mistakes are cheap.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-004",
@@ -1847,8 +1847,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One success is a sample, not a verdict.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-005",
@@ -1881,8 +1881,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A precise answer can still be precisely wrong.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-006",
@@ -1916,8 +1916,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An AI draft of a review is something to check, not something to sign.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-007",
@@ -1950,8 +1950,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A value becomes a policy when it says what you will actually do.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-001",
@@ -1989,8 +1989,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A result covers the cases you tested; say which ones those were.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-001",
@@ -2023,8 +2023,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A good review leaves the author knowing what to do next.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-002",
@@ -2057,8 +2057,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Show you understood before you suggest.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-003",
@@ -2091,8 +2091,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Name the gap, then name the bridge.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-004",
@@ -2125,8 +2125,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the argument, not just the sentences.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-002",
@@ -2164,8 +2164,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask \"by how much?\" whenever you read \"significant\".",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-004",
@@ -2198,8 +2198,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Every trend runs into something eventually; find out what.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-005",
@@ -2232,8 +2232,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One point is a moment, not a direction.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-008",
@@ -2266,8 +2266,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A smooth summary can still say more than the study did.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-009",
@@ -2300,8 +2300,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Match the claim to the people actually studied.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-010",
@@ -2334,8 +2334,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A tool can run an analysis; only you can vouch for it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-011",
@@ -2374,8 +2374,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disclosure explains how the work was done; it doesn't hand off responsibility.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-002",
@@ -2413,8 +2413,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Size reduces chance, not confounding.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-003",
@@ -2452,8 +2452,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "When places are limited, a fair lottery is also a good experiment.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-004",
@@ -2491,8 +2491,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who answered before you ask what they said.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-005",
@@ -2525,8 +2525,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A survey sent to everyone still only hears from those who answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-006",
@@ -2559,8 +2559,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask whether the people studied are the people you care about.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-002",
@@ -2593,8 +2593,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Better than before is not the same as better than without.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-003",
@@ -2637,8 +2637,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Let chance pick the groups, not the person hoping for a result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-004",
@@ -2681,8 +2681,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "What people know about their treatment can become part of the result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-005",
@@ -2720,8 +2720,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The person who measures should not know what they hope to see.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-006",
@@ -2759,8 +2759,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say what you're looking for before you look.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-007",
@@ -2793,8 +2793,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The missing studies count too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-008",
@@ -2832,8 +2832,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check what a study promised to measure, not just what it reports.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-003",
@@ -2867,8 +2867,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Early is not the same as checked.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-004",
@@ -2902,8 +2902,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Pass on the status of a finding along with the finding.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-005",
@@ -2936,8 +2936,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Go to the source of the claim, not the story about it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-006",
@@ -2970,8 +2970,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Read the axis before you believe the bars.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-007",
@@ -3004,8 +3004,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the drawing against the data, not just the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-008",
@@ -3043,8 +3043,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Who chose the treatment can matter as much as the treatment.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-009",
@@ -3082,8 +3082,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Together is not the same as because.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

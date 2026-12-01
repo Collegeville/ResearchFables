@@ -126,6 +126,21 @@ test('at launch, reviewed questions make a valid bank, and a day already played 
   assert.deepEqual(later.daily[0], first.daily[0]);
 });
 
+test('the bank does not change just because a day passes; removing a question relays from its day on', () => {
+  const { content } = build();
+  const reviewed = content.questions.map((q) => ({ ...q, review: 'reviewed', reviewed_by: 'test' }));
+  const opts = { firstDay: '2027-01-04', committed: null, name: 'test' };
+  const first = buildBank(reviewed, content, { ...opts, today: '2027-01-04' });
+  const tomorrow = buildBank(reviewed, content, { ...opts, today: '2027-01-05', committed: first });
+  assert.deepEqual(tomorrow, first);
+  // Drop one question from the fourth day: the first three days stay; the rest are laid out again.
+  const gone = first.daily[3].parts[0].qid;
+  const fewer = buildBank(reviewed.filter((q) => q.id !== gone), content, { ...opts, today: '2027-01-05', committed: first });
+  assert.deepEqual(fewer.daily.slice(0, 3), first.daily.slice(0, 3));
+  assert.ok(fewer.daily.every((d) => d.parts.every((p) => p.qid !== gone)));
+  assert.deepEqual(Fables.validateBank(fewer), { ok: true, errors: [] });
+});
+
 test('the published site holds reviewed puzzles only, never the preview or the content', () => {
   const out = mkdtempSync(join(tmpdir(), 'researchfables-site-'));
   try {

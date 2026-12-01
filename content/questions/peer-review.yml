@@ -125,3 +125,48 @@
   moral: Ask where everyone went, not just how many are left.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
+
+- id: rev-007
+  type: peer-review
+  style: spot-the-flaw
+  also: [fair-studies]
+  prompt: >
+    A trial report you are reviewing says participants were "randomly assigned" to the two groups,
+    and gives no other details.
+  choices:
+    - text: "Ask how the random sequence was made and how it was hidden from the people enrolling participants, since that is what makes the assignment fair."
+      best: true
+    - text: "Nothing: \"randomly assigned\" says enough."
+    - text: "Ask for more participants."
+    - text: "Ask the authors to remove the word \"randomly\"."
+  research_shows: >
+    The Cochrane Handbook judges a trial's randomization by how the sequence was generated and
+    whether it was concealed from those enrolling participants. A report that only says "random"
+    gives a reader no way to tell whether either was done well, so a reviewer should ask.
+  sources: [cochrane-rob-ch8, cob-allocation-bias]
+  moral: A word like random is a claim; ask how it was done.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-008
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing a trial report and want to check whether the analysis was planned in
+    advance.
+  choices:
+    - text: "Look for where the trial protocol and statistical analysis plan can be found, and ask the authors for them if the report doesn't say."
+      best: true
+    - text: "Trust that it was planned, since the trial was randomized."
+    - text: "Judge it by whether the results look reasonable."
+    - text: "Ask the authors to redo the analysis in a way you prefer."
+  research_shows: >
+    The 2025 update of CONSORT asks trial reports to say where the trial protocol and statistical
+    analysis plan can be accessed. Comparing them with the paper lets a reviewer see whether the
+    analysis reported is the one that was planned.
+  sources: [consort-2025]
+  moral: To check the plan, ask to see the plan.
+  review: reviewed
+  reviewed_by: MAH

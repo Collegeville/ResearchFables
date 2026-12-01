@@ -320,3 +320,150 @@
   moral: When people know their group, ask how much of the result is expectation.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
+
+- id: fair-016
+  type: fair-studies
+  style: assumption-check
+  prompt: "In a trial, each participant should be analyzed in the group for the treatment they actually took, not the one they were assigned to."
+  choices:
+    - text: "No. To keep the fair comparison that randomization created, participants are usually analyzed in the groups they were assigned to, whatever they ended up taking."
+      best: true
+    - text: "Yes. Only the treatment actually taken can show an effect."
+    - text: "Yes, and anyone who switched should be dropped."
+    - text: "No. Anyone who didn't take their assigned treatment must be counted as a failure in both groups."
+  research_shows: >
+    The Cochrane Handbook's chapter on risk of bias explains that analyzing participants in the
+    groups to which they were randomized, often called intention to treat, estimates the effect of
+    assigning a treatment and keeps the balance that randomization created. Moving people between
+    groups by what they actually took can bring back the differences randomization removed.
+  sources: [cochrane-rob-ch8]
+  moral: Analyze people where chance put them.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-017
+  type: fair-studies
+  style: scene
+  prompt: >
+    You are summarizing all the evidence on a treatment, and plan to search only articles
+    published in journals.
+  choices:
+    - text: "Also search trial registries and other sources of unpublished results, since studies with disappointing results are less likely to be published."
+      best: true
+    - text: "Search only journals, since unpublished studies are poor quality."
+    - text: "Search only the largest journals."
+    - text: "Include only studies that found an effect, since they are the useful ones."
+  research_shows: >
+    The Catalogue of Bias describes publication bias: studies with positive or striking results are
+    more likely to be published than others. A summary built only from published articles can
+    therefore overstate a treatment's benefit. Searching trial registries and other sources of
+    unpublished results helps find the missing studies.
+  sources: [cob-publication-bias]
+  moral: The studies you can't find easily are part of the evidence.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-018
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    In a trial of a new treatment, patients in the treatment group are checked for a complication
+    every month. Patients in the control group are checked once, at the end of the year.
+  choices:
+    - text: "The outcome is measured differently in the two groups, so complications are more likely to be found in the group checked more often; both groups should be checked the same way."
+      best: true
+    - text: "Nothing: the control group doesn't need as much attention."
+    - text: "The treatment group should be checked less often, to save money."
+    - text: "The trial should be longer."
+  research_shows: >
+    The Cochrane Handbook's chapter on risk of bias asks whether the way the outcome was measured
+    or found could have differed between the groups. If one group is looked at more closely, a
+    difference between groups can come from the looking, not the treatment.
+  sources: [cochrane-rob-ch8]
+  moral: Measure both groups the same way, or the measuring becomes the result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-019
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    A trial assigns patients by the day they arrive: Monday, Wednesday and Friday patients get the
+    new treatment, and Tuesday and Thursday patients get the usual one.
+  choices:
+    - text: "Assignment by day is predictable, so staff can know or influence who gets which treatment; it should be truly random and concealed."
+      best: true
+    - text: "Nothing: the day someone arrives is effectively random."
+    - text: "The new treatment should get all five days."
+    - text: "Weekend patients should be included."
+  research_shows: >
+    The Cochrane Handbook explains that with a fixed assignment rule, such as alternation, date of
+    birth or day of admission, future assignments can be anticipated, so the people enrolling
+    patients can steer who goes where. The Catalogue of Bias describes the allocation
+    bias this can cause.
+  sources: [cochrane-rob-ch8, cob-allocation-bias]
+  moral: If you can predict the next assignment, it isn't random enough.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-020
+  type: fair-studies
+  style: scene
+  prompt: >
+    In a trial, the doctors caring for patients know who received the new treatment, and give the
+    patients in the control group extra care to make up for it.
+  choices:
+    - text: "The extra care, not just the treatment, now differs between the groups, which can blur or distort the comparison; care should differ only in the treatment being tested."
+      best: true
+    - text: "Nothing: the control group deserves extra care."
+    - text: "It makes the trial fairer, since both groups now get something."
+    - text: "It only matters if the patients find out."
+  research_shows: >
+    The Cochrane Handbook's chapter on risk of bias includes deviations from the intended
+    treatments, such as extra care given because staff know the groups. The Catalogue of Bias
+    explains that a lack of blinding among those giving care can lead to this. Then the groups
+    differ in more than the treatment being tested.
+  sources: [cochrane-rob-ch8, cob-lack-of-blinding]
+  moral: Only the treatment should differ between the groups.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-021
+  type: fair-studies
+  style: assumption-check
+  prompt: "If the groups in a randomized trial differ a little at the start, the randomization must have failed."
+  choices:
+    - text: "No. Small differences are expected by chance; very large or many differences, though, can be a sign that something went wrong with the randomization."
+      best: true
+    - text: "Yes. Randomization always produces identical groups."
+    - text: "Yes, so the trial should be thrown out."
+    - text: "No. Differences at the start never matter in a randomized trial."
+  research_shows: >
+    The Cochrane Handbook explains that randomization balances groups on average, so small chance
+    differences at the start are expected. It treats baseline differences larger than chance would
+    explain as a possible sign of problems with the randomization process.
+  sources: [cochrane-rob-ch8]
+  moral: Chance makes small differences; only big ones raise questions.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-022
+  type: fair-studies
+  style: assumption-check
+  prompt: "Whether a trial's data can be shared with other researchers is a private matter; the report needn't say."
+  choices:
+    - text: "No. CONSORT asks trial reports to say whether and how the data and other materials can be accessed, so others can check and build on the results."
+      best: true
+    - text: "Yes. Data sharing is up to the researchers and doesn't belong in the report."
+    - text: "Yes, unless a journal asks."
+    - text: "No. Every trial must post all its raw data publicly."
+  research_shows: >
+    The 2025 update of CONSORT added items on open science, including where the trial protocol can
+    be found and whether and how the trial's data can be shared. Saying so in the report lets
+    readers know what they could check for themselves.
+  sources: [consort-2025]
+  moral: Say where the data are, even if the answer is "not shareable".
+  review: reviewed
+  reviewed_by: MAH

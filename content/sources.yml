@@ -1,6 +1,7 @@
 # Every source a question may cite. A question names sources by `id`.
 #
-#   kind:      statement, guideline, consensus, policy, study, or textbook
+#   kind:      statement, guideline, consensus, policy, study, textbook, or course (Mike's own
+#              course material in Corpus, approved by Mike as a source on 2026-11-30)
 #   checked:   the date the link and the claims were last checked (required for policies)
 #   verified:  yes (link works and the claims were read), partial, or no. A reviewed question
 #              cannot cite a source marked no.
@@ -92,3 +93,208 @@
     the fabricated ones tend to look legitimate at first glance and name real journals and
     publishers, and the rate differed between the two model versions studied. Use it for the
     principle, never for rates.
+
+# ---------------------------------------------------------------- Corpus (Mike's course material)
+# Practical guidance from the research methods and communication course, published in Corpus.
+# Approved by Mike as a source on 2026-11-30. Good for "most sensible response" questions.
+
+- id: corpus-benchmarking
+  kind: course
+  citation: Heroux, M. A. "Benchmarking a New Tool." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-effective-reviews
+  kind: course
+  citation: Heroux, M. A. "Effective Reviews." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/effective-reviews/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-ai-assisted-reviewing
+  kind: course
+  citation: Heroux, M. A. "AI-Assisted Reviewing." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-predictions
+  kind: course
+  citation: Heroux, M. A. "Predictions That Work." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/predictions-that-work/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-abstracts
+  kind: course
+  citation: Heroux, M. A. "Titles and Abstracts That Work." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-ai-usage-policy
+  kind: course
+  citation: Heroux, M. A. "AI Usage Policy Development Kit." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/
+  checked: 2026-11-30
+  verified: yes
+
+# ---------------------------------------------------------------- Textbooks and guides (approved by Mike 2026-11-30)
+
+- id: openstax-stats-1-4
+  kind: textbook
+  citation: Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, "Experimental Design and Ethics." OpenStax, 2023.
+  url: https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics
+  checked: 2026-11-30
+  verified: yes
+  notes: >
+    Read: an observed difference between groups does not prove cause (lurking variables); random
+    assignment spreads lurking variables among the groups, so an experiment can show cause and
+    effect; the power of suggestion; control groups and placebos; blinding. CC BY-NC-SA 4.0.
+
+- id: openintro-stats
+  kind: textbook
+  citation: Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, "Introduction to Data." OpenIntro, 2019.
+  url: https://www.openintro.org/book/os/
+  checked: 2026-11-30
+  verified: partial
+  notes: >
+    Free, CC BY-SA 3.0. Chapter 1 covers sampling, observational studies and experiments
+    (control, randomization, blinding). Checked through its table of contents and the LibreTexts
+    copy, not the PDF itself.
+
+- id: cob-selection-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Selection bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/selection-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-volunteer-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Volunteer bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/volunteer-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-non-response-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Non-response bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/non-response-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-confounding
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Confounding." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/confounding/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-allocation-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Allocation bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/allocation-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-lack-of-blinding
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Lack of blinding." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/lack-of-blinding/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-observer-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Observer bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/observer-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-outcome-reporting-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Outcome reporting bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/outcome-reporting-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cob-publication-bias
+  kind: guideline
+  citation: Catalogue of Bias Collaboration. "Publication bias." Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.
+  url: https://catalogofbias.org/biases/publication-bias/
+  checked: 2026-11-30
+  verified: yes
+
+- id: cochrane-rob-ch8
+  kind: guideline
+  citation: Higgins, J. P. T., et al. "Chapter 8: Assessing risk of bias in a randomized trial." Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.
+  url: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08
+  checked: 2026-11-30
+  verified: yes
+  notes: Five domains of bias, including the randomization process, blinding, outcome measurement, and selection of the reported result.
+
+- id: testing-treatments
+  kind: textbook
+  citation: Evans, I., Thornton, H., Chalmers, I., and Glasziou, P. Testing Treatments, 2nd ed. Pinter & Martin, 2011.
+  url: https://en.testingtreatments.org/book/
+  checked: 2026-11-30
+  verified: partial
+  notes: Free to read online (no open license). Checked through its table of contents, including "Fair tests of treatments". No question cites it yet.
+
+- id: nosek-2018-preregistration
+  kind: study
+  citation: Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. "The preregistration revolution." PNAS 115(11):2600-2606, 2018.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/
+  doi: 10.1073/pnas.1708274114
+  checked: 2026-11-30
+  verified: yes
+  notes: Preregistration defines the research questions and analysis plan before observing the outcomes, and separates predictions from postdictions.
+
+- id: tufte-vdqi
+  kind: textbook
+  citation: Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter "Graphical Integrity." Graphics Press, 2001.
+  url: https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/
+  checked: 2026-11-30
+  verified: partial
+  notes: >
+    Not free. The publisher's page lists the detection of graphical deception; the "lie factor"
+    (the size of an effect shown in the graphic divided by its size in the data) was confirmed
+    through library contents and course notes, not the book itself. Mike: check against your copy.
+
+- id: icmje-preprints
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3,
+    "Preprints." Updated January 2026.
+  url: https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html
+  checked: 2026-11-30
+  verified: yes
+  notes: Preprint servers should clearly identify preprints as not peer reviewed; journals set their own preprint policies.
+
+- id: peters-2025-generalization
+  kind: study
+  citation: Peters, U., and Chin-Yee, B. "Generalization bias in large language model summarization of scientific research." Royal Society Open Science 12(4):241776, 2025.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/
+  doi: 10.1098/rsos.241776
+  checked: 2026-11-30
+  verified: yes
+  notes: Most of the 10 models tested produced broader generalizations than the original texts, even when prompted for accuracy. Use for the direction only, never rates.
+
+- id: sumner-2014-exaggeration
+  kind: study
+  citation: Sumner, P., et al. "The association between exaggeration in health related science news and academic press releases: retrospective observational study." BMJ 349:g7015, 2014.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/
+  doi: 10.1136/bmj.g7015
+  checked: 2026-11-30
+  verified: yes
+  notes: Exaggeration in news was strongly associated with exaggeration in the press releases.
+
+- id: asa-ethics-2022
+  kind: guideline
+  citation: American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.
+  url: https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice
+  checked: 2026-11-30
+  verified: yes
+  notes: Use methodology and data that are valid, relevant and appropriate; accept full responsibility for one's own work; be transparent about assumptions.

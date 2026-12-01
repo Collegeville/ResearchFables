@@ -12,7 +12,7 @@ ResearchFables went live on 2026-11-30 with seven reviewed questions, two days o
 
 ## How it plays
 
-Each day brings three or four short questions, mixed across five types:
+Each day brings three or four short questions, mixed across six types:
 
 | Type | Badge | About |
 | --- | --- | --- |
@@ -21,6 +21,7 @@ Each day brings three or four short questions, mixed across five types:
 | Fair Studies | ⚖️ | What makes a study fair |
 | Source Judgment | 🔎 | Where a claim comes from, and whether a citation supports it |
 | AI in Research | 🤖 | AI's role in research, anchored in skills that last |
+| Peer Review | 📝 | Giving and judging reviews of other people's research |
 
 Each question is an **assumption check** (a common belief: what does the research or standard say?), a **scene** (an everyday research situation: what is the most sensible response?), or **spot the flaw** (a study, graph, claim or citation: what is wrong?). Every answer is a tap, with two tries when there are four choices. Afterward, **What research shows** explains the answer and names its source with a link. Every question is also in Unlimited, where Skills in Stats tracks each type.
 
@@ -34,7 +35,7 @@ Each question is an **assumption check** (a common belief: what does the researc
 
 ## Sources
 
-[content/sources.yml](content/sources.yml) lists every source with its link, the date it was checked, and whether it was verified. A reviewed question cannot cite a source marked `verified: no`.
+[content/sources.yml](content/sources.yml) lists every source with its link, the date it was checked, and whether it was verified. Besides published statements, guidelines, policies and studies, questions may cite Mike's own course material in [Corpus](https://collegeville.github.io/Corpus/) (kind `course`). A reviewed question cannot cite a source marked `verified: no`.
 
 **Recheck every source at least twice a year,** especially the AI policies (ICMJE, COPE), which change. Update each `checked` date as you go.
 

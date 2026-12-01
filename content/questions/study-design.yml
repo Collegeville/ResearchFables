@@ -1,3 +1,130 @@
 # Study Design: how studies are built, and what a design can and cannot show.
-# Waiting for the textbook Mike names (sampling, confounding, observational versus experimental).
-[]
+# Sources: Corpus, OpenStax, OpenIntro and the Catalogue of Bias (approved by Mike, 2026-11-30).
+
+- id: design-001
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    A study tests a new caching method on three read-heavy workloads, finds lower delays on all
+    three, and concludes that the method is better in general.
+  choices:
+    - text: "The conclusion reaches beyond the evidence: testing a write-heavy workload too would show whether the improvement holds outside the cases studied."
+      best: true
+    - text: "Nothing: three workloads are enough to show it works everywhere."
+    - text: "It should test just one workload, to keep the comparison simple."
+    - text: "Read-heavy workloads are unrealistic, so the result means nothing."
+  research_shows: >
+    A conclusion should say how far its results reach: general, possibly generalizable, or
+    specific to the cases studied. When an evaluation covers only one kind of case, the helpful
+    next step is to test another kind, so readers can judge whether the result holds beyond it.
+  sources: [corpus-abstracts, corpus-effective-reviews]
+  moral: A result covers the cases you tested; say which ones those were.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved textbooks (added 2026-11-30)
+
+- id: design-002
+  type: study-design
+  style: assumption-check
+  prompt: "An observational study can show cause and effect just as well as an experiment, if it is big enough."
+  choices:
+    - text: "No. A bigger observational study still compares groups that chose themselves; random assignment is what spreads the other differences evenly between groups."
+      best: true
+    - text: "Yes. Size makes up for everything."
+    - text: "Yes, as long as it runs for several years."
+    - text: "No. Observational studies never tell us anything useful."
+  research_shows: >
+    In an experiment, randomly assigning subjects to groups spreads the lurking variables evenly,
+    so the only planned difference between groups is the treatment, and a difference in outcome
+    can be traced to it. More people in an observational study shrink chance error, but not
+    those other differences. Observational studies are still valuable for what they can show.
+  sources: [openstax-stats-1-4, openintro-stats]
+  moral: Size reduces chance, not confounding.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-003
+  type: study-design
+  style: scene
+  prompt: >
+    A college wants to know whether a new tutoring program raises grades, and has more students
+    who want it than places available.
+  choices:
+    - text: "Randomly choose which of the interested students get a place, and compare their grades with the interested students who didn't."
+      best: true
+    - text: "Give places to the students who ask first, and compare them with students who never asked."
+    - text: "Give places to the strongest students, so the program has the best chance to succeed."
+    - text: "Compare this year's grades with last year's, before the program existed."
+  research_shows: >
+    Random assignment makes the groups alike in every way except the program, so a difference in
+    grades can be traced to the program. Letting students choose, or picking them, mixes in other
+    differences, and comparing with another year mixes in everything else that changed.
+  sources: [openstax-stats-1-4, cob-allocation-bias]
+  moral: When places are limited, a fair lottery is also a good experiment.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-004
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    To learn what students on campus think about a new library policy, a club posts a survey on
+    its own social media page and reports the results as "what students think".
+  choices:
+    - text: "The people who saw and chose to answer may differ systematically from students as a whole, so the results may not represent them."
+      best: true
+    - text: "Nothing: anyone was free to answer."
+    - text: "The survey should have had more questions."
+    - text: "The results should be rounded to whole numbers."
+  research_shows: >
+    Selection bias arises when the people in a study differ systematically from the population of
+    interest. Volunteers, in particular, tend to differ from the general population, and a
+    club's followers are not a random sample of students.
+  sources: [cob-selection-bias, cob-volunteer-bias]
+  moral: Ask who answered before you ask what they said.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-005
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    A company sends a satisfaction survey to all its employees. A small share respond, and the
+    report presents their answers as the views of the whole workforce.
+  choices:
+    - text: "The people who responded may differ in meaningful ways from those who didn't, so their answers may not speak for everyone."
+      best: true
+    - text: "Nothing: everyone had the same chance to respond."
+    - text: "The survey should have been longer, to get more detail."
+    - text: "The report should only include the most positive answers."
+  research_shows: >
+    Non-response bias occurs when the people who don't respond differ in meaningful ways from
+    those who do. It is a serious concern in surveys: sending the survey to everyone doesn't
+    guarantee that the answers represent everyone.
+  sources: [cob-non-response-bias]
+  moral: A survey sent to everyone still only hears from those who answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-006
+  type: study-design
+  style: scene
+  prompt: >
+    A study of a new vaccine enrolled healthy young adults. You are deciding whether its results
+    apply to older people with several health conditions.
+  choices:
+    - text: "Be cautious: the people studied differ from the group you care about, so the results may not carry over to them."
+      best: true
+    - text: "Apply the results directly: a vaccine works the same for everyone."
+    - text: "Ignore the study entirely: it tells you nothing."
+    - text: "Assume the vaccine works even better in older people."
+  research_shows: >
+    The Catalogue of Bias gives this very example: participants in a vaccine trial may be healthy
+    young adults, while the people most likely to receive it in practice may be older, with
+    other health conditions. When study participants differ systematically from the population
+    of interest, the results may not apply to that population.
+  sources: [cob-selection-bias]
+  moral: Ask whether the people studied are the people you care about.
+  review: reviewed
+  reviewed_by: MAH

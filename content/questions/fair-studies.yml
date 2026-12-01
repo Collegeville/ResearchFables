@@ -1,5 +1,6 @@
 # Fair Studies: what makes a study fair.
-# Control groups, randomization, blinding and sample bias wait for the textbook Mike names.
+# Sources: CONSORT, OpenStax, the Catalogue of Bias, the Cochrane Handbook and Nosek et al. on
+# preregistration (approved by Mike, 2026-11-30).
 
 - id: fair-001
   type: fair-studies
@@ -19,5 +20,153 @@
     lets readers judge how a trial was done, not only what it found.
   sources: [consort-2025]
   moral: A result is only as trustworthy as the account of how it was found.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved textbooks (added 2026-11-30)
+
+- id: fair-002
+  type: fair-studies
+  style: assumption-check
+  prompt: "If people feel better after starting a new treatment, the treatment worked."
+  choices:
+    - text: "Not necessarily. Expecting to improve can itself make people feel better, which is why fair tests compare with a control group given a placebo."
+      best: true
+    - text: "Yes. Feeling better is the proof."
+    - text: "Yes, if they started feeling better within a week."
+    - text: "No. Feeling better never has anything to do with treatment."
+  research_shows: >
+    The power of suggestion can strongly affect the outcome of an experiment: a participant's
+    expectation can matter as much as the treatment itself. A control group given a placebo lets
+    researchers separate the effect of the treatment from the effect of taking part.
+  sources: [openstax-stats-1-4]
+  moral: Better than before is not the same as better than without.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-003
+  type: fair-studies
+  style: scene
+  prompt: >
+    In a trial of a new teaching method, the researcher decides which volunteers go into the new
+    method and which stay with the usual one, based on who seems keenest.
+  choices:
+    - text: "Use random allocation that the researcher can't predict or influence, so the groups differ only in the teaching method."
+      best: true
+    - text: "Keep the researcher's choices: they know the volunteers best."
+    - text: "Put the keenest volunteers in both groups equally, by the researcher's judgment."
+    - text: "Let the volunteers choose their own group."
+  research_shows: >
+    Allocation bias arises from systematic differences in how participants are assigned to
+    groups, for example when investigators know or can predict which treatment the next
+    participant will get. Random assignment spreads the differences between people evenly across
+    the groups.
+  sources: [cob-allocation-bias, openstax-stats-1-4, cochrane-rob-ch8]
+  moral: Let chance pick the groups, not the person hoping for a result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-004
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    In a trial of a pill, participants in the treatment group are told they are getting the real
+    pill, and participants in the control group are told they are getting nothing.
+  choices:
+    - text: "Knowing which group they are in can change how participants feel and report results; the control group should get a placebo, and participants shouldn't know which they got."
+      best: true
+    - text: "Nothing: participants have a right to know, so this is the fairest design."
+    - text: "The control group should be larger."
+    - text: "The trial should run for longer."
+  research_shows: >
+    Blinding aims to reduce bias that comes from knowing which treatment, or control, a
+    participant receives. When people know they are taking an inactive pill, the power of
+    suggestion is no longer balanced between the groups. The Cochrane Handbook treats blinding
+    as part of judging a trial's risk of bias.
+  sources: [cob-lack-of-blinding, openstax-stats-1-4, cochrane-rob-ch8]
+  moral: What people know about their treatment can become part of the result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-005
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    In a study of a new therapy, the researcher who designed it also rates how much each
+    participant improved, and knows which participants received it.
+  choices:
+    - text: "The person rating improvement should not know who received which treatment; otherwise expectations can creep into the ratings."
+      best: true
+    - text: "Nothing: the designer knows best what improvement looks like."
+    - text: "The ratings should be done faster."
+    - text: "Only the participants who improved should be rated."
+  research_shows: >
+    Observer bias is a systematic gap between the truth and what is observed and recorded. It is
+    a form of detection bias, and keeping outcome assessors unaware of each participant's group
+    is one of the protections that risk-of-bias assessments look for.
+  sources: [cob-observer-bias, cochrane-rob-ch8]
+  moral: The person who measures should not know what they hope to see.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-006
+  type: fair-studies
+  style: assumption-check
+  also: [statistics]
+  prompt: "It's fine to decide which outcomes to analyze after seeing the data, as long as you report the results honestly."
+  choices:
+    - text: "Not as a test of a prediction. Preregistration sets the questions and the analysis plan before the outcomes are seen, which keeps predictions apart from explanations found afterward."
+      best: true
+    - text: "Yes. Seeing the data first shows you what's worth analyzing."
+    - text: "Yes, as long as the final p-value is small."
+    - text: "No. Looking at data after collecting it is never allowed."
+  research_shows: >
+    Preregistration means defining the research questions and analysis plan before observing the
+    outcomes. It separates analyses that test predictions from those found after seeing the
+    data. Exploring data afterward is still useful; it just needs to be labeled as exploration.
+  sources: [nosek-2018-preregistration, cob-outcome-reporting-bias]
+  moral: Say what you're looking for before you look.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-007
+  type: fair-studies
+  style: assumption-check
+  also: [source-judgment]
+  prompt: "If you can't find any published studies showing that a treatment fails, it probably works."
+  choices:
+    - text: "Not necessarily. Whether a study gets published can depend on its findings, so studies showing no effect are more likely to be missing."
+      best: true
+    - text: "Yes. Failures would have been published."
+    - text: "Yes, if you searched more than one database."
+    - text: "No. Published studies are never reliable."
+  research_shows: >
+    Publication bias is when the likelihood of a study being published is affected by its
+    findings, for example by their direction or strength. The studies that never appear distort
+    the picture, so the evidence you can find may look more favorable than the evidence that
+    exists.
+  sources: [cob-publication-bias]
+  moral: The missing studies count too.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-008
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    Before a trial began, its registration named one main outcome. The published paper highlights
+    a different outcome that showed a benefit, and doesn't mention the registered one.
+  choices:
+    - text: "This looks like selective reporting: compare the paper with the registration, and treat the highlighted result with caution."
+      best: true
+    - text: "Nothing: researchers should report whatever turned out to be interesting."
+    - text: "The paper should have been shorter."
+    - text: "The registered outcome was probably too hard to measure, so it doesn't matter."
+  research_shows: >
+    A trial's outcomes should be specified before it starts. Outcome reporting bias is the
+    selective reporting of those pre-specified outcomes in published trials, and selection of
+    the reported result is one of the domains in the Cochrane risk-of-bias assessment.
+  sources: [cob-outcome-reporting-bias, cochrane-rob-ch8]
+  moral: Check what a study promised to measure, not just what it reports.
   review: reviewed
   reviewed_by: MAH

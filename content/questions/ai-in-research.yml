@@ -1,8 +1,8 @@
 # AI in Research: anchored in skills that last (verify that a citation exists). Anything about
 # disclosure rules cites named policies with checked dates. No percentages or tool names in
 # questions about citation fabrication or AI performance: rates vary and go stale.
-# AI-written summaries that overstate a study, and whether an AI-run analysis fits the data,
-# wait for a source.
+# AI summaries that overstate cite Peters and Chin-Yee (2025); whether an analysis fits the data
+# cites the ASA's Ethical Guidelines (2022).
 
 - id: ai-001
   type: ai-in-research
@@ -47,5 +47,197 @@
     source.
   sources: [icmje-ai, cope-ai-2023]
   moral: Tools do not take responsibility; authors do.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From Corpus (added 2026-11-30)
+
+- id: ai-003
+  type: ai-in-research
+  style: scene
+  prompt: >
+    A graduate student is about to start relying on a new AI coding tool to build the software
+    for their thesis project.
+  choices:
+    - text: "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
+      best: true
+    - text: "Start straight away on the real project, and learn the tool as they go."
+    - text: "Try the tool on a small version of the thesis project itself."
+    - text: "Avoid the tool until someone else has proved it works."
+  research_shows: >
+    Before a new tool has to carry real work, run it through a small, self-contained challenge
+    with a clear, checkable answer, early enough to change course if the tool turns out to be a
+    poor fit. A small version of the real project is not a good test: it should be separate
+    enough that a bad result costs nothing real.
+  sources: [corpus-benchmarking]
+  moral: Learn a tool's limits where mistakes are cheap.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-004
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If a new tool does well on one test task, you can trust it on the real project."
+  choices:
+    - text: "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails."
+      best: true
+    - text: "Yes. One success shows the tool works."
+    - text: "Yes, as long as the test task was hard."
+    - text: "No. Tests on small tasks tell you nothing about a tool."
+  research_shows: >
+    Treating a single run as conclusive is a common mistake when trying out a new tool. The value
+    of a test task comes from using the tool enough to notice its failure modes, not from one
+    lucky result, and a small test with a checkable answer is still well worth doing.
+  sources: [corpus-benchmarking]
+  moral: One success is a sample, not a verdict.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-005
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A student uses an AI coding tool to build a card-game simulator, plays thousands of games,
+    and reports a win rate far above the range that published estimates give, without comment.
+  choices:
+    - text: "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it."
+      best: true
+    - text: "Report it: thousands of games is plenty of data."
+    - text: "Run even more games, to make the estimate more precise."
+    - text: "Report it, but round it down to look more reasonable."
+  research_shows: >
+    A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known
+    range, so an absurd result is a visible red flag that something in the code is wrong. Playing
+    more games makes a wrong answer more precise, not more right.
+  sources: [corpus-benchmarking]
+  moral: A precise answer can still be precisely wrong.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-006
+  type: ai-in-research
+  style: scene
+  also: [peer-review]
+  prompt: >
+    You have been asked to review a paper. An AI tool gives you a fluent summary and a list of
+    the paper's strengths and weaknesses in seconds.
+  choices:
+    - text: "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed."
+      best: true
+    - text: "Submit it: the tool read the paper faster than you could."
+    - text: "Submit it after fixing the grammar."
+    - text: "Ask the tool a second time, and submit whichever answer is longer."
+  research_shows: >
+    An AI-written summary can be a useful starting point for a review, but it is a first pass,
+    not a finished review. Assess it yourself against the actual paper, add, remove or correct
+    what it got wrong, and keep the tool's draft, your assessment, and your final review as
+    separate parts, so the record shows what you contributed.
+  note: >
+    Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations
+    include a section on it. Check them before you start.
+  sources: [corpus-ai-assisted-reviewing]
+  moral: An AI draft of a review is something to check, not something to sign.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-007
+  type: ai-in-research
+  style: assumption-check
+  prompt: "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy."
+  choices:
+    - text: "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it."
+      best: true
+    - text: "Yes. Honesty covers everything a policy needs."
+    - text: "Yes, as long as your school or workplace has its own policy."
+    - text: "No. The only safe policy is never to use AI at all."
+  research_shows: >
+    Answering every policy question with some version of "I'll be honest" or "I'll be careful"
+    gives a value statement with no practice attached. A personal AI policy answers five
+    questions with specific practices: transparency, boundaries, verification, privacy, and
+    disclosure. It is also worth revisiting as tools and your own judgment change.
+  sources: [corpus-ai-usage-policy]
+  moral: A value becomes a policy when it says what you will actually do.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved sources (added 2026-11-30)
+
+- id: ai-008
+  type: ai-in-research
+  style: assumption-check
+  prompt: "An AI summary of a study is safe to quote as long as it reads clearly."
+  choices:
+    - text: "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it."
+      best: true
+    - text: "Yes. Clear writing means the summary is accurate."
+    - text: "Yes, if you asked the tool to be accurate."
+    - text: "No, so AI summaries should never be read."
+  research_shows: >
+    A 2025 study compared AI-written summaries of scientific research with the original texts.
+    Most of the models tested produced broader generalizations than the originals, even when
+    asked to be accurate. The original study is the place to check how far its findings reach.
+  sources: [peters-2025-generalization]
+  moral: A smooth summary can still say more than the study did.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-009
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You asked an AI tool to summarize a research paper for your report. The summary says the
+    finding applies to "people in general".
+  choices:
+    - text: "Check the paper for who was studied, where and when, and narrow the summary to match what the paper actually supports."
+      best: true
+    - text: "Keep it: \"people in general\" is simpler for readers."
+    - text: "Ask the tool again until the wording sounds more confident."
+    - text: "Drop the paper from the report."
+  research_shows: >
+    AI summaries of research have been found to generalize beyond the original findings, for
+    example turning a result about a specific group into a statement about everyone. Checking
+    the scope against the paper keeps the summary faithful.
+  sources: [peters-2025-generalization]
+  moral: Match the claim to the people actually studied.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-010
+  type: ai-in-research
+  style: scene
+  prompt: >
+    An AI tool ran a statistical analysis of your data and produced a polished table of results
+    in seconds.
+  choices:
+    - text: "Check that the method fits your data and your question, and that its assumptions hold, before you use the results: they are your responsibility."
+      best: true
+    - text: "Use the table as it is: the tool chose the method."
+    - text: "Use it, but mention that a tool produced it, so any errors are the tool's."
+    - text: "Throw it away: tools can't do statistics."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to use methods
+    and data that are valid, relevant and appropriate, to be open about their assumptions, and
+    to accept full responsibility for their work, whatever tools they use.
+  sources: [asa-ethics-2022]
+  moral: A tool can run an analysis; only you can vouch for it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-011
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours."
+  choices:
+    - text: "No. The people who do and submit the work remain responsible for it, including the methods a tool chose."
+      best: true
+    - text: "Yes. The tool made the choice."
+    - text: "Yes, as long as you disclosed that you used it."
+    - text: "No, the journal is responsible for catching it."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to accept full
+    responsibility for their own work and to use appropriate methods. The ICMJE Recommendations
+    likewise say humans are responsible for submitted work that used AI-assisted technologies.
+  sources: [asa-ethics-2022, icmje-ai]
+  moral: Disclosure explains how the work was done; it doesn't hand off responsibility.
   review: reviewed
   reviewed_by: MAH

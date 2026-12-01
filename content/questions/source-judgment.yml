@@ -1,5 +1,5 @@
 # Source Judgment: where a claim comes from, and whether a citation supports it.
-# Peer review versus preprints waits for a named policy or guideline source.
+# Preprints cite the ICMJE Recommendations; press releases cite Sumner et al. (2014).
 
 - id: src-001
   type: source-judgment
@@ -20,5 +20,92 @@
     "legitimate" lists.
   sources: [predatory-2019]
   moral: Judge a journal by how it behaves, not by which list it is on.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From Corpus (added 2026-11-30)
+
+- id: src-002
+  type: source-judgment
+  style: spot-the-flaw
+  also: [statistics]
+  prompt: >
+    An abstract says a new method gives "a significant improvement" over the standard one, and
+    gives no numbers.
+  choices:
+    - text: "Look in the results for the actual numbers before judging the claim: \"significant\" alone does not tell you how big the improvement is."
+      best: true
+    - text: "Accept it: \"significant\" means the improvement was tested and is large."
+    - text: "Dismiss the paper: an abstract without numbers means there are no results."
+    - text: "Cite it as a major advance."
+  research_shows: >
+    A strong abstract states its results in numbers a reader can evaluate, not vague qualifiers
+    such as "very" or "significant". And in the statistical sense, significance does not measure
+    the size of an effect or its importance, so the numbers are what let you judge the claim.
+  sources: [corpus-abstracts, asa-2016]
+  moral: Ask "by how much?" whenever you read "significant".
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved sources (added 2026-11-30)
+
+- id: src-003
+  type: source-judgment
+  style: assumption-check
+  prompt: "A paper posted on a preprint server has been checked through peer review."
+  choices:
+    - text: "No. Preprints are shared before or without peer review, and preprint servers are expected to label them as not peer reviewed."
+      best: true
+    - text: "Yes. Every server checks papers before posting them."
+    - text: "Yes, if it has a DOI."
+    - text: "No, so preprints are never worth reading."
+  research_shows: >
+    The ICMJE Recommendations ask preprint servers to clearly identify preprints as work that has
+    not been peer reviewed, and ask journals to state their own policies on posting and citing
+    preprints. A preprint can be valuable early work, read with that in mind.
+  sources: [icmje-preprints]
+  moral: Early is not the same as checked.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-004
+  type: source-judgment
+  style: scene
+  prompt: >
+    A news story reports a striking new finding, and its link goes to a preprint. You want to
+    mention the finding in a class presentation.
+  choices:
+    - text: "Mention it as a preprint that has not yet been peer reviewed, and present it as an early, unconfirmed result."
+      best: true
+    - text: "Present it as an established finding: it made the news."
+    - text: "Leave it out entirely: preprints are worthless."
+    - text: "Cite the news story instead of the preprint."
+  research_shows: >
+    Preprints are posted before peer review, and the ICMJE Recommendations ask that they be
+    clearly identified as not peer reviewed. Saying so when you cite one lets your audience
+    weigh the finding accordingly.
+  sources: [icmje-preprints]
+  moral: Pass on the status of a finding along with the finding.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-005
+  type: source-judgment
+  style: scene
+  prompt: >
+    A headline says a study shows a common food "causes" memory loss. You want to know what the
+    study actually found.
+  choices:
+    - text: "Read the study's own conclusions, and check whether it claimed cause, or only found an association."
+      best: true
+    - text: "Trust the headline: journalists check with the scientists."
+    - text: "Trust the university's press release, since it comes from the researchers."
+    - text: "Ignore the study: all health news is wrong."
+  research_shows: >
+    A study of health news found that exaggeration in news stories, such as turning an
+    association into a cause, was strongly associated with exaggeration already present in the
+    universities' press releases. The study itself is the place to check what was found.
+  sources: [sumner-2014-exaggeration]
+  moral: Go to the source of the claim, not the story about it.
   review: reviewed
   reviewed_by: MAH

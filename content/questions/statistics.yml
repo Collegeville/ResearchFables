@@ -1,5 +1,6 @@
 # Statistics: reading numbers and graphs.
-# Graph and correlation-versus-causation questions wait for the textbook Mike names.
+# Graphs cite Tufte; correlation versus causation cites OpenStax and the Catalogue of Bias
+# (sources approved by Mike, 2026-11-30).
 #
 # Fields (see content/README.md): id, type, style, prompt, choices (one with best: true),
 # research_shows, sources, moral, review (draft or reviewed), reviewed_by, and optionally ask,
@@ -65,5 +66,135 @@
     three results only if they know about the other seventeen.
   sources: [asa-2016]
   moral: The results you leave out change what the ones you keep can mean.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From Corpus (added 2026-11-30)
+
+- id: stat-004
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A report notes that a lab's data storage needs doubled every year for the last three years,
+    and predicts they will keep doubling every year for the next ten.
+  choices:
+    - text: "It extends the trend without checking it against known limits, such as budget or physical capacity. A trend that cannot continue will stop."
+      best: true
+    - text: "Nothing: a steady trend can be extended as far as needed."
+    - text: "It should use only the year with the fastest growth."
+    - text: "It should ignore the trend and rely on intuition instead."
+  research_shows: >
+    A grounded prediction draws on observed data, trends over time, known constraints,
+    mathematical models, and expert opinion. Extending a trend without checking it against the
+    hard limits it cannot cross is a classic mistake, captured in Herbert Stein's law: if a trend
+    cannot continue, it will stop.
+  sources: [corpus-predictions]
+  moral: Every trend runs into something eventually; find out what.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-005
+  type: statistics
+  style: assumption-check
+  prompt: "One month of strong growth shows a trend."
+  choices:
+    - text: "No. A trend is data observed over time; a single data point cannot show one."
+      best: true
+    - text: "Yes, if the growth was large enough."
+    - text: "Yes, once it is plotted on a graph."
+    - text: "No. Only expert opinion can establish a trend."
+  research_shows: >
+    Observed data and observed trends are different kinds of evidence: a trend is data watched
+    over time, not a single snapshot. Presenting one data point as though it were a trend is a
+    common mistake in predictions.
+  sources: [corpus-predictions]
+  moral: One point is a moment, not a direction.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved textbooks (added 2026-11-30)
+
+- id: stat-006
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A bar chart compares two groups. One bar looks about four times as tall as the other, but
+    the numbers printed on the bars differ by only a fifth: the vertical axis starts far above
+    zero.
+  choices:
+    - text: "The picture exaggerates the difference: the size of what is drawn should be in proportion to the numbers it shows."
+      best: true
+    - text: "Nothing: the numbers printed on the bars are correct."
+    - text: "The bars should be drawn in three dimensions to show the difference better."
+    - text: "The chart should leave out the numbers, so the bars speak for themselves."
+  research_shows: >
+    Edward Tufte's principle of graphical integrity is that the size of a quantity as drawn
+    should be in proportion to the number it represents. He measures the distortion with a "lie
+    factor": the size of an effect shown in the graphic divided by its size in the data. Correct
+    numbers drawn out of proportion still mislead the eye.
+  sources: [tufte-vdqi]
+  moral: Read the axis before you believe the bars.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-007
+  type: statistics
+  style: assumption-check
+  prompt: "A chart made from accurate numbers can't be misleading."
+  choices:
+    - text: "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data."
+      best: true
+    - text: "True. If the data are right, the chart is right."
+    - text: "True, as long as the chart has a title."
+    - text: "It can, but only if the chart uses color."
+  research_shows: >
+    A chart can distort accurate data through scale, area or perspective. Edward Tufte's "lie
+    factor" compares the size of an effect as drawn with its size in the data; anything far from
+    one means the picture is telling a different story from the numbers.
+  sources: [tufte-vdqi]
+  moral: Check the drawing against the data, not just the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-008
+  type: statistics
+  style: spot-the-flaw
+  also: [study-design]
+  prompt: >
+    A survey finds that students who use a particular study app earn higher grades than students
+    who don't. A blog post concludes that the app raises grades.
+  choices:
+    - text: "Students who choose the app may differ in other ways, such as motivation or time to study, so the comparison can't show that the app caused the higher grades."
+      best: true
+    - text: "Nothing: higher grades among app users show the app works."
+    - text: "The survey should have included more students; then the conclusion would follow."
+    - text: "The grades should have been averaged differently."
+  research_shows: >
+    When people choose for themselves, the groups differ in more than the one thing being
+    compared. Introductory statistics texts call the extra differences lurking variables: they
+    can cloud the comparison, so an observed difference does not prove cause. Random assignment
+    to groups is what spreads them evenly.
+  sources: [openstax-stats-1-4, cob-confounding]
+  moral: Who chose the treatment can matter as much as the treatment.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-009
+  type: statistics
+  style: assumption-check
+  prompt: "If two things rise and fall together, one must be causing the other."
+  choices:
+    - text: "Not necessarily. A third factor linked to both can make them move together, suggesting a cause where there is none."
+      best: true
+    - text: "Yes. Moving together is what causation means."
+    - text: "Yes, as long as the pattern holds for several years."
+    - text: "No. Things that move together are never causally related."
+  research_shows: >
+    The Catalogue of Bias describes confounding: a factor connected to both the exposure and the
+    outcome can suggest an association where none exists, or hide a real one. Introductory
+    statistics texts make the same point with lurking variables. Showing cause takes a design,
+    such as a randomized experiment, that rules them out.
+  sources: [cob-confounding, openstax-stats-1-4]
+  moral: Together is not the same as because.
   review: reviewed
   reviewed_by: MAH

@@ -273,3 +273,67 @@
   moral: What you learn as a reviewer stays in the review.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 6 drafts (2026-12-01), for Mike's review.
+
+- id: rev-014
+  type: peer-review
+  style: assumption-check
+  prompt: "Each author of a paper is answerable only for the part they did themselves."
+  choices:
+    - text: "No. Under ICMJE's criteria, authors are accountable for their own part and should also know which co-authors did the other parts and have confidence in them."
+      best: true
+    - text: "Yes. No one can vouch for work they didn't do."
+    - text: "Yes, unless they are the first author."
+    - text: "No. Every author must redo every part of the work."
+  research_shows: >
+    ICMJE's recommendations say that, besides being accountable for the parts they did, an author
+    should be able to identify which co-authors are responsible for specific other parts of the
+    work and have confidence in the integrity of their co-authors' contributions.
+  sources: [icmje-authorship]
+  moral: Authors share responsibility for the whole paper.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-015
+  type: peer-review
+  style: scene
+  prompt: >
+    A team member made a substantial contribution to a study, but the paper was drafted and
+    submitted without asking them to review or approve it.
+  choices:
+    - text: "Give them the chance to review the draft and approve the final version, so they can meet the authorship criteria."
+      best: true
+    - text: "Leave them off, since they didn't help write it."
+    - text: "List them as an author without asking them."
+    - text: "Mention them only in a footnote."
+  research_shows: >
+    ICMJE's recommendations say the authorship criteria are not meant to keep people who made
+    substantial contributions from becoming authors by denying them the chance to meet the other
+    criteria. Such people should be given the opportunity to take part in reviewing, drafting and
+    final approval of the paper.
+  sources: [icmje-authorship]
+  moral: Don't use the criteria to shut people out.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-016
+  type: peer-review
+  style: scene
+  prompt: >
+    A journal asks you to review a paper written by a close friend, whose competing work you also
+    disagree with strongly.
+  choices:
+    - text: "Tell the editor about the relationships that could bias your review, and decline if they are serious."
+      best: true
+    - text: "Accept, and be extra kind to your friend."
+    - text: "Accept, and say nothing, since you can be objective."
+    - text: "Accept, but ask a colleague to write it under your name."
+  research_shows: >
+    ICMJE's recommendations ask reviewers to disclose to editors any relationships or activities
+    that could bias their opinion of the manuscript, and to step aside from reviewing when
+    appropriate.
+  sources: [icmje-peer-review]
+  moral: Tell the editor what could tilt your judgment.
+  review: draft
+  reviewed_by: ""

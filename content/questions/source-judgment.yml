@@ -322,3 +322,45 @@
   moral: A journal's name is not a measure of a person's work.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 6 drafts (2026-12-01), for Mike's review.
+
+- id: src-016
+  type: source-judgment
+  style: assumption-check
+  prompt: "Choosing a journal is only about which one will publish your paper fastest."
+  choices:
+    - text: "No. Authors are responsible for checking a journal's integrity, history and practices before submitting, to avoid predatory or pseudo-journals."
+      best: true
+    - text: "Yes. Any journal that publishes quickly is fine."
+    - text: "Yes, since readers can't tell journals apart."
+    - text: "No. Only the cheapest journal should be chosen."
+  research_shows: >
+    ICMJE's recommendations say authors have a responsibility to evaluate the integrity, history,
+    practices and reputation of the journals they submit to, and warn about predatory or
+    pseudo-journals that present themselves as scholarly but don't follow good practice.
+  sources: [icmje-peer-review, predatory-2019]
+  moral: Check the journal before you trust it with your work.
+  review: draft
+  reviewed_by: ""
+
+- id: src-017
+  type: source-judgment
+  style: scene
+  prompt: >
+    You want to cite the finding that a method works. You know of a recent review article that
+    mentions it, and of the original study that first reported it.
+  choices:
+    - text: "Cite the original study, and the review too if it helps, so credit goes to the work that first reported the finding."
+      best: true
+    - text: "Cite only the review, since it is newer."
+    - text: "Cite whichever has more citations."
+    - text: "Cite neither, since the finding is well known."
+  research_shows: >
+    DORA recommends that researchers, wherever appropriate, cite the primary literature in which
+    observations were first reported rather than reviews, to give credit where it is due. Going
+    to the original also lets you check what was actually found.
+  sources: [dora-2012]
+  moral: Credit the study that found it.
+  review: draft
+  reviewed_by: ""

@@ -4608,6 +4608,963 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 3
+  },
+  {
+   "id": "rf-d-0045",
+   "serial": 45,
+   "date": "2027-01-13",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0045a",
+     "qid": "stat-034",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A p-value is the probability of getting exactly the data you observed, if the hypothesis being tested is true.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. That is the definition of a p-value.",
+      "No. It is the probability that the data are correct.",
+      "No. It is the probability that the hypothesis is true, given the data.",
+      "No. It is the probability of getting data at least as extreme as yours, if the test hypothesis and every assumption behind the test are true."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list this as a misinterpretation. A p-value refers to results as extreme as or more extreme than those observed, and it is computed assuming that the test hypothesis and all the other assumptions used in the test are correct.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "A p-value is about results at least this extreme, under a model.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0045b",
+     "qid": "design-028",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "To reproduce an analysis later, it's enough to save your own scripts; the versions of the programs and libraries they used don't matter.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, so you should never update any software.",
+      "Yes, as long as the scripts are under version control.",
+      "No. Record or archive the exact versions of the external programs and libraries you used, since a different version can give different results or fail to run.",
+      "Yes. Programs give the same results in every version."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Sandve and colleagues' rules for reproducible computational research include archiving the exact versions of all external programs used. Software changes over time, and an analysis that ran one way years ago may not run, or may give different answers, with today's versions.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Your results depend on their software too.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0045c",
+     "qid": "fair-026",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "Some survey forms came back with questions left blank. To make the dataset look complete, a research assistant fills in the blanks with answers that seem likely.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Fine, if the assistant is careful.",
+      "Making up answers is fabrication; record the blanks as missing and handle them by a stated, reported method.",
+      "Fine, as long as only a few are filled in.",
+      "Fine, since the answers are probably right."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Office of Research Integrity defines fabrication as making up data or results and recording or reporting them. Missing data can be handled honestly, but only by methods that are stated and reported, never by inventing answers.",
+     "sources": [
+      {
+       "id": "ori-misconduct",
+       "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+       "url": "https://ori.hhs.gov/definition-research-misconduct",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "A blank is data too; an invented answer isn't.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0045d",
+     "qid": "src-016",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Choosing a journal is only about which one will publish your paper fastest.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, since readers can't tell journals apart.",
+      "No. Authors are responsible for checking a journal's integrity, history and practices before submitting, to avoid predatory or pseudo-journals.",
+      "No. Only the cheapest journal should be chosen.",
+      "Yes. Any journal that publishes quickly is fine."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's recommendations say authors have a responsibility to evaluate the integrity, history, practices and reputation of the journals they submit to, and warn about predatory or pseudo-journals that present themselves as scholarly but don't follow good practice.",
+     "sources": [
+      {
+       "id": "icmje-peer-review",
+       "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+       "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+       "checked": "2026-12-01"
+      },
+      {
+       "id": "predatory-2019",
+       "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+       "url": "https://doi.org/10.1038/d41586-019-03759-y"
+      }
+     ],
+     "moral": "Check the journal before you trust it with your work.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0046",
+   "serial": 46,
+   "date": "2027-01-14",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0046a",
+     "qid": "ai-022",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "Text an AI tool writes for a paper only needs a quick read for typos, since it sounds authoritative.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. However fluent it reads, AI output can be incorrect, incomplete or biased, so authors should carefully review and edit it.",
+      "Yes. Fluent text is usually correct.",
+      "Yes, if the journal allows AI use.",
+      "No. AI-written text should never be used at all."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's guidance on AI use says authors should carefully review and edit what AI tools produce, because the output can be incorrect, incomplete or biased. Fluent writing is no guarantee of accuracy, and the authors remain responsible for all of it.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Reading well is not the same as being right.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0046b",
+     "qid": "rev-014",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "Each author of a paper is answerable only for the part they did themselves.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. No one can vouch for work they didn't do.",
+      "No. Every author must redo every part of the work.",
+      "Yes, unless they are the first author.",
+      "No. Under ICMJE's criteria, authors are accountable for their own part and should also know which co-authors did the other parts and have confidence in them."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's recommendations say that, besides being accountable for the parts they did, an author should be able to identify which co-authors are responsible for specific other parts of the work and have confidence in the integrity of their co-authors' contributions.",
+     "sources": [
+      {
+       "id": "icmje-authorship",
+       "citation": "International Committee of Medical Journal Editors. \"Defining the Role of Authors and Contributors.\" Recommendations, section II.A.",
+       "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Authors share responsibility for the whole paper.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0046c",
+     "qid": "stat-035",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A result with p = 0.05 and a result reported as p ≤ 0.05 tell you the same thing.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. p = 0.05 is stronger evidence than p ≤ 0.05.",
+      "Yes, since 0.05 is the cutoff.",
+      "Yes. Both mean the result is significant, which is all that matters.",
+      "No. p ≤ 0.05 covers everything from 0.05 down to tiny values, while p = 0.05 is one borderline result; reporting the exact value tells readers which."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list treating \"p = 0.05\" and \"p ≤ 0.05\" as the same as a common misinterpretation. A result just at the cutoff and one far below it are very different amounts of evidence against the test hypothesis.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "Report the p-value you got, not just the side of the line it fell on.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0046d",
+     "qid": "design-029",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A long analysis runs in several stages, and only the final numbers are saved. A reviewer asks about a value partway through.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Tell the reviewer the intermediate values can't be known.",
+      "Save only the final numbers, since they are what the paper reports.",
+      "Estimate the value from memory.",
+      "In future, save intermediate results, in standard formats where possible, so each stage can be checked without rerunning everything."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Sandve and colleagues recommend recording intermediate results, when possible in standardized formats. Saved intermediate results make it possible to track down problems and to check a long analysis step by step.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Keep the steps, not just the answer.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0047",
+   "serial": 47,
+   "date": "2027-01-15",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0047a",
+     "qid": "fair-027",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Research misconduct only matters once a paper is published.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, unless the work is funded by the government.",
+      "Yes. Unpublished work doesn't count.",
+      "No, but only for experiments, not proposals.",
+      "No. Misconduct covers proposing, performing and reviewing research as well as reporting it, so it includes grant proposals and peer reviews."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Office of Research Integrity defines research misconduct as fabrication, falsification or plagiarism in proposing, performing or reviewing research, or in reporting research results. Copying ideas in a grant proposal or a review counts too.",
+     "sources": [
+      {
+       "id": "ori-misconduct",
+       "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+       "url": "https://ori.hhs.gov/definition-research-misconduct",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Integrity applies at every stage, not just publication.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0047b",
+     "qid": "src-017",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "You want to cite the finding that a method works. You know of a recent review article that mentions it, and of the original study that first reported it.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Cite only the review, since it is newer.",
+      "Cite the original study, and the review too if it helps, so credit goes to the work that first reported the finding.",
+      "Cite neither, since the finding is well known.",
+      "Cite whichever has more citations."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "DORA recommends that researchers, wherever appropriate, cite the primary literature in which observations were first reported rather than reviews, to give credit where it is due. Going to the original also lets you check what was actually found.",
+     "sources": [
+      {
+       "id": "dora-2012",
+       "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+       "url": "https://sfdora.org/read/"
+      }
+     ],
+     "moral": "Credit the study that found it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0047c",
+     "qid": "rev-015",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "A team member made a substantial contribution to a study, but the paper was drafted and submitted without asking them to review or approve it.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Mention them only in a footnote.",
+      "List them as an author without asking them.",
+      "Leave them off, since they didn't help write it.",
+      "Give them the chance to review the draft and approve the final version, so they can meet the authorship criteria."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's recommendations say the authorship criteria are not meant to keep people who made substantial contributions from becoming authors by denying them the chance to meet the other criteria. Such people should be given the opportunity to take part in reviewing, drafting and final approval of the paper.",
+     "sources": [
+      {
+       "id": "icmje-authorship",
+       "citation": "International Committee of Medical Journal Editors. \"Defining the Role of Authors and Contributors.\" Recommendations, section II.A.",
+       "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Don't use the criteria to shut people out.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0048",
+   "serial": 48,
+   "date": "2027-01-16",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0048a",
+     "qid": "stat-036",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Statistical significance is a property of the thing being studied, and a statistical test detects it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Significance describes how a particular dataset relates to a particular test and cutoff; the same effect can be significant in a large study and not in a small one.",
+      "No. Significance is a property of the researcher's hypothesis.",
+      "Yes. Some effects are significant and some are not.",
+      "Yes, if the test is done correctly."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list this as a misinterpretation. Whether a result is \"significant\" depends on the data, the sample size, the test and the chosen cutoff, not only on the phenomenon itself. A real effect of the same size can cross the line in one study and not in another.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "Significance belongs to a test on some data, not to nature.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0048b",
+     "qid": "design-030",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "A sentence in a paper such as \"the method was faster on every dataset\" doesn't need to be traceable to the exact results behind it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Connect each statement in the text to the results that support it, so you and others can check it later.",
+      "Yes. Readers trust the authors' summary.",
+      "Yes, if the statement is in the discussion section.",
+      "No, but only statements with numbers in them."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Sandve and colleagues' rules include connecting textual statements to underlying results: keeping track of exactly which results support each claim in a paper. Otherwise, after a few revisions, no one can be sure a sentence still matches the analysis.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Every claim should point to the result that backs it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0048c",
+     "qid": "fair-028",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "A trial measured pain on three different scales at four time points. The paper reports the one scale and time point that showed the clearest benefit, and doesn't mention the others.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The paper should average all twelve results instead of reporting any.",
+      "The trial should have measured only once.",
+      "Picking the most favorable of many measurements makes the benefit look surer than it is; all planned measurements should be reported.",
+      "Nothing: the clearest result is the most useful."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook's chapter on risk of bias includes bias in the selection of the reported result: when a result is chosen from several measurements or analyses because of what it showed. The Catalogue of Bias describes the same problem as outcome reporting bias.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      },
+      {
+       "id": "cob-outcome-reporting-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+      }
+     ],
+     "moral": "The measurements left out change what the one shown means.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0049",
+   "serial": 49,
+   "date": "2027-01-17",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0049a",
+     "qid": "rev-016",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "A journal asks you to review a paper written by a close friend, whose competing work you also disagree with strongly.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept, and say nothing, since you can be objective.",
+      "Accept, and be extra kind to your friend.",
+      "Accept, but ask a colleague to write it under your name.",
+      "Tell the editor about the relationships that could bias your review, and decline if they are serious."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's recommendations ask reviewers to disclose to editors any relationships or activities that could bias their opinion of the manuscript, and to step aside from reviewing when appropriate.",
+     "sources": [
+      {
+       "id": "icmje-peer-review",
+       "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+       "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Tell the editor what could tilt your judgment.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0049b",
+     "qid": "stat-037",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A report says: \"p < 0.05, so the hypothesis of no difference is false, and we reject it.\"",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: a p-value under 0.05 proves the hypothesis false.",
+      "The report should have said the hypothesis is probably true.",
+      "The report should have used p < 0.01 to prove it false.",
+      "A small p-value signals that the data fit poorly with the test model, but it can come from a violated assumption as well as from a real difference; it doesn't prove the hypothesis false."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list \"a significant test result means the test hypothesis is false\" as a misinterpretation. A small p-value flags that something in the model, the test hypothesis or one of its assumptions, may be wrong, without saying which.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "A small p-value says something's off; it doesn't say what.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0049c",
+     "qid": "design-031",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Sharing a paper's scripts and results publicly is optional extra work that adds little.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. The paper describes the method well enough.",
+      "No. Every file a researcher ever created should be published.",
+      "Yes, since others might find mistakes.",
+      "No. Public access to the scripts, runs and results lets others check, reuse and build on the work, and makes it more trustworthy."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The last of Sandve and colleagues' rules is to provide public access to scripts, runs and results. Doing so makes it possible for others to reproduce and examine the work, and encourages care in the first place.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Share the work behind the paper.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0050",
+   "serial": 50,
+   "date": "2027-01-18",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0050a",
+     "qid": "stat-038",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "You are making a figure for a talk to first-year students. You start from the detailed figure you made for a specialist journal.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Leave out the figure, since students can't read charts.",
+      "Redesign it for this audience: fewer details, larger text, and only the point the students need to see.",
+      "Add more detail, so the students learn everything.",
+      "Use the journal figure as it is, since it is accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The first of Rougier and colleagues' rules for better figures is to know your audience. A figure for specialists, for students or for the public should differ, because each group brings different background to it.",
+     "sources": [
+      {
+       "id": "rougier-2014-figures",
+       "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+      }
+     ],
+     "moral": "Design a figure for the people who will read it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0050b",
+     "qid": "design-032",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A student keeps the only copy of a project's raw data on their laptop.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Fine, as long as the laptop is new.",
+      "Email the data to a friend and delete the original.",
+      "Back up the raw data in more than one place right away, since a lost or broken laptop would lose it for good.",
+      "Fine, since the results are already in the paper."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues' \"Good enough practices in scientific computing\" recommend backing up raw data in more than one location. Raw data are often impossible to collect again.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "One copy is no copy.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0050c",
+     "qid": "stat-039",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A good figure shows as much of the data as possible and lets readers find the message themselves.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Decide what the figure should say first, then design it so that message is easy to see.",
+      "Yes, as long as the axes are labeled.",
+      "No. A figure should show only one number.",
+      "Yes. Choosing a message would bias the figure."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Rougier and colleagues' rules for better figures include identifying your message: each figure should have a clear purpose, and its design should serve that purpose. A figure that tries to show everything often shows nothing clearly.",
+     "sources": [
+      {
+       "id": "rougier-2014-figures",
+       "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+      }
+     ],
+     "moral": "Know what your figure is for before you draw it.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0051",
+   "serial": 51,
+   "date": "2027-01-19",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0051a",
+     "qid": "design-033",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "A spreadsheet of measurements puts each day's results in its own column, uses colors to mark which samples were contaminated, and has notes typed into some of the number cells.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should be split into one file per day.",
+      "Information hidden in colors, notes and layout is hard to analyze reliably; put one variable in each column and one observation in each row, with contamination as its own column.",
+      "Nothing: the colors make the problems easy to spot.",
+      "It needs more colors to mark more kinds of problems."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend creating the data you wish you had received: for example, a tidy layout with each column one variable and each row one observation. Meaning stored only in formatting or free-text notes is easily lost when the data are analyzed by a program.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Put every fact in a cell, not in a color.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0051b",
+     "qid": "stat-040",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "You are moving a figure from your paper onto a poster that people will read from a few steps away.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Paste it in at the same size, since it worked in the paper.",
+      "Replace it with a table of the numbers.",
+      "Shrink it to fit more figures on the poster.",
+      "Adapt it to the poster: larger text and thicker lines, and simpler, so it reads at a distance."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Rougier and colleagues' rules for better figures include adapting the figure to its medium. A figure on a poster or a slide is seen differently from one on a printed page, so its sizes and level of detail should change.",
+     "sources": [
+      {
+       "id": "rougier-2014-figures",
+       "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+      }
+     ],
+     "moral": "The same figure needs a different design on a poster.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0051c",
+     "qid": "design-034",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Short names like x, tmp and data2 are fine in research code, since only you will read it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Every name should be a full sentence.",
+      "No. Give functions and variables meaningful names; others, and you in six months, need to understand the code to check it.",
+      "Yes, as long as the code runs.",
+      "Yes. Short names make code faster."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues' good enough practices for software include giving functions and variables meaningful names and placing a brief explanatory comment at the start of each program. Research code is read far more often than it is written, including by its author.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Name things so the code explains itself.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0052",
+   "serial": 52,
+   "date": "2027-01-20",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0052a",
+     "qid": "stat-041",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "When a figure has to choose between looking beautiful and showing its message clearly, beauty should win.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, in a talk, but not in a paper.",
+      "No. Figures should be as plain as possible, with no design at all.",
+      "Yes. Readers remember beautiful figures.",
+      "No. A figure exists to communicate; clarity of the message comes first, and style should support it."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "One of Rougier and colleagues' rules for better figures is that message trumps beauty. A striking design that hides or distorts the message makes a worse scientific figure than a plain one that shows it clearly.",
+     "sources": [
+      {
+       "id": "rougier-2014-figures",
+       "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+      }
+     ],
+     "moral": "A figure is for understanding first.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0052b",
+     "qid": "design-035",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "To switch your analysis between two datasets, you comment out one block of code and uncomment another each time you run it.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Control the choice with a setting or a command-line option instead, so it is clear and recorded which version produced each result.",
+      "Keep doing it; it's quick.",
+      "Keep two copies of the whole program, one per dataset.",
+      "Write down in a notebook which lines were commented out each time."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend not commenting and uncommenting sections of code to control a program's behavior, and using settings or options instead. Hand edits like these are easy to forget, so it becomes unclear which code produced which result.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Make the choice visible, not a hidden edit.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0052c",
+     "qid": "stat-042",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Any program that can draw a chart is good enough for any figure.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Different tools suit different jobs; choose one that can make the figure you need, rather than settling for what one tool does easily.",
+      "Yes, if it is the program you know best.",
+      "Yes. All charting programs make the same figures.",
+      "No. Figures should only be drawn by hand."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The last of Rougier and colleagues' rules for better figures is to get the right tool. The tool shapes what is easy to draw, so a figure can end up showing what the software makes convenient instead of what the message needs.",
+     "sources": [
+      {
+       "id": "rougier-2014-figures",
+       "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+      }
+     ],
+     "moral": "Pick the tool for the figure, not the figure for the tool.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0053",
+   "serial": 53,
+   "date": "2027-01-21",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0053a",
+     "qid": "design-036",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Others will be able to run your analysis code as long as they have the code itself.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, if it is written in a popular language.",
+      "No. Make the requirements explicit, such as the packages and versions the code needs, so others can set up what it depends on.",
+      "Yes. Code is self-contained.",
+      "No. Others can never run someone else's code."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues' good enough practices for software include making dependencies and requirements explicit, for example in a file listing the packages a project needs. Without it, others must guess, and their results may differ.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "List what your code needs to run.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0053b",
+     "qid": "design-037",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "You are about to post your project's code and data online for others to use, and haven't said anything about how they may be used.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Post it, and ask people to email you before using it.",
+      "Post it as it is; anything online is free to use.",
+      "Don't post it, since others might use it.",
+      "Add a license saying how others may use the work, and make it citable, for example with a DOI from a data or software repository."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend making a project's license explicit and making the project citable, and submitting data and code to a reputable repository that issues a DOI. Without a license, others can't be sure they are allowed to reuse the work.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Say how others may use your work, and how to cite it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0053c",
+     "qid": "design-038",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "It doesn't matter where a project's files go, as long as you can find them.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Every file should go in one big folder.",
+      "Yes, if the project is small.",
+      "No. Keep each project in its own folder, with separate places for documents, raw data, results and code, and file names that say what they contain.",
+      "Yes. Search tools can find any file."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend putting each project in its own directory, with subdirectories for documents, raw data, generated results and source code, and naming files to reflect their content. A predictable layout helps others, and you, find and trust the right files.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "A tidy project is a checkable project.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -9359,6 +10316,1009 @@ window.RESEARCHFABLES_PREVIEW = {
    "moral": "Use color to say something.",
    "review": "reviewed",
    "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-022",
+   "serial": 135,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-022",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "Text an AI tool writes for a paper only needs a quick read for typos, since it sounds authoritative.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. However fluent it reads, AI output can be incorrect, incomplete or biased, so authors should carefully review and edit it.",
+    "Yes. Fluent text is usually correct.",
+    "Yes, if the journal allows AI use.",
+    "No. AI-written text should never be used at all."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's guidance on AI use says authors should carefully review and edit what AI tools produce, because the output can be incorrect, incomplete or biased. Fluent writing is no guarantee of accuracy, and the authors remain responsible for all of it.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Reading well is not the same as being right.",
+   "review": "draft",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-design-028",
+   "serial": 136,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-028",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "To reproduce an analysis later, it's enough to save your own scripts; the versions of the programs and libraries they used don't matter.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, so you should never update any software.",
+    "Yes, as long as the scripts are under version control.",
+    "No. Record or archive the exact versions of the external programs and libraries you used, since a different version can give different results or fail to run.",
+    "Yes. Programs give the same results in every version."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Sandve and colleagues' rules for reproducible computational research include archiving the exact versions of all external programs used. Software changes over time, and an analysis that ran one way years ago may not run, or may give different answers, with today's versions.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Your results depend on their software too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-029",
+   "serial": 137,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-029",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "A long analysis runs in several stages, and only the final numbers are saved. A reviewer asks about a value partway through.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Tell the reviewer the intermediate values can't be known.",
+    "Save only the final numbers, since they are what the paper reports.",
+    "Estimate the value from memory.",
+    "In future, save intermediate results, in standard formats where possible, so each stage can be checked without rerunning everything."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Sandve and colleagues recommend recording intermediate results, when possible in standardized formats. Saved intermediate results make it possible to track down problems and to check a long analysis step by step.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Keep the steps, not just the answer.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-030",
+   "serial": 138,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-030",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "A sentence in a paper such as \"the method was faster on every dataset\" doesn't need to be traceable to the exact results behind it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Connect each statement in the text to the results that support it, so you and others can check it later.",
+    "Yes. Readers trust the authors' summary.",
+    "Yes, if the statement is in the discussion section.",
+    "No, but only statements with numbers in them."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Sandve and colleagues' rules include connecting textual statements to underlying results: keeping track of exactly which results support each claim in a paper. Otherwise, after a few revisions, no one can be sure a sentence still matches the analysis.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Every claim should point to the result that backs it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-031",
+   "serial": 139,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-031",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Sharing a paper's scripts and results publicly is optional extra work that adds little.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. The paper describes the method well enough.",
+    "No. Every file a researcher ever created should be published.",
+    "Yes, since others might find mistakes.",
+    "No. Public access to the scripts, runs and results lets others check, reuse and build on the work, and makes it more trustworthy."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The last of Sandve and colleagues' rules is to provide public access to scripts, runs and results. Doing so makes it possible for others to reproduce and examine the work, and encourages care in the first place.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Share the work behind the paper.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-032",
+   "serial": 140,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-032",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "A student keeps the only copy of a project's raw data on their laptop.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Fine, as long as the laptop is new.",
+    "Email the data to a friend and delete the original.",
+    "Back up the raw data in more than one place right away, since a lost or broken laptop would lose it for good.",
+    "Fine, since the results are already in the paper."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues' \"Good enough practices in scientific computing\" recommend backing up raw data in more than one location. Raw data are often impossible to collect again.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "One copy is no copy.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-033",
+   "serial": 141,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-033",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "A spreadsheet of measurements puts each day's results in its own column, uses colors to mark which samples were contaminated, and has notes typed into some of the number cells.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It should be split into one file per day.",
+    "Information hidden in colors, notes and layout is hard to analyze reliably; put one variable in each column and one observation in each row, with contamination as its own column.",
+    "Nothing: the colors make the problems easy to spot.",
+    "It needs more colors to mark more kinds of problems."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend creating the data you wish you had received: for example, a tidy layout with each column one variable and each row one observation. Meaning stored only in formatting or free-text notes is easily lost when the data are analyzed by a program.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Put every fact in a cell, not in a color.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-034",
+   "serial": 142,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-034",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Short names like x, tmp and data2 are fine in research code, since only you will read it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Every name should be a full sentence.",
+    "No. Give functions and variables meaningful names; others, and you in six months, need to understand the code to check it.",
+    "Yes, as long as the code runs.",
+    "Yes. Short names make code faster."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues' good enough practices for software include giving functions and variables meaningful names and placing a brief explanatory comment at the start of each program. Research code is read far more often than it is written, including by its author.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Name things so the code explains itself.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-035",
+   "serial": 143,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-035",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "To switch your analysis between two datasets, you comment out one block of code and uncomment another each time you run it.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Control the choice with a setting or a command-line option instead, so it is clear and recorded which version produced each result.",
+    "Keep doing it; it's quick.",
+    "Keep two copies of the whole program, one per dataset.",
+    "Write down in a notebook which lines were commented out each time."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend not commenting and uncommenting sections of code to control a program's behavior, and using settings or options instead. Hand edits like these are easy to forget, so it becomes unclear which code produced which result.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Make the choice visible, not a hidden edit.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-036",
+   "serial": 144,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-036",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Others will be able to run your analysis code as long as they have the code itself.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, if it is written in a popular language.",
+    "No. Make the requirements explicit, such as the packages and versions the code needs, so others can set up what it depends on.",
+    "Yes. Code is self-contained.",
+    "No. Others can never run someone else's code."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues' good enough practices for software include making dependencies and requirements explicit, for example in a file listing the packages a project needs. Without it, others must guess, and their results may differ.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "List what your code needs to run.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-037",
+   "serial": 145,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-037",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "You are about to post your project's code and data online for others to use, and haven't said anything about how they may be used.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Post it, and ask people to email you before using it.",
+    "Post it as it is; anything online is free to use.",
+    "Don't post it, since others might use it.",
+    "Add a license saying how others may use the work, and make it citable, for example with a DOI from a data or software repository."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend making a project's license explicit and making the project citable, and submitting data and code to a reputable repository that issues a DOI. Without a license, others can't be sure they are allowed to reuse the work.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Say how others may use your work, and how to cite it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-038",
+   "serial": 146,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-038",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "It doesn't matter where a project's files go, as long as you can find them.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Every file should go in one big folder.",
+    "Yes, if the project is small.",
+    "No. Keep each project in its own folder, with separate places for documents, raw data, results and code, and file names that say what they contain.",
+    "Yes. Search tools can find any file."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend putting each project in its own directory, with subdirectories for documents, raw data, generated results and source code, and naming files to reflect their content. A predictable layout helps others, and you, find and trust the right files.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "A tidy project is a checkable project.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-026",
+   "serial": 147,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-026",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "Some survey forms came back with questions left blank. To make the dataset look complete, a research assistant fills in the blanks with answers that seem likely.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Fine, if the assistant is careful.",
+    "Making up answers is fabrication; record the blanks as missing and handle them by a stated, reported method.",
+    "Fine, as long as only a few are filled in.",
+    "Fine, since the answers are probably right."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Office of Research Integrity defines fabrication as making up data or results and recording or reporting them. Missing data can be handled honestly, but only by methods that are stated and reported, never by inventing answers.",
+   "sources": [
+    {
+     "id": "ori-misconduct",
+     "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+     "url": "https://ori.hhs.gov/definition-research-misconduct",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "A blank is data too; an invented answer isn't.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-027",
+   "serial": 148,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-027",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Research misconduct only matters once a paper is published.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, unless the work is funded by the government.",
+    "Yes. Unpublished work doesn't count.",
+    "No, but only for experiments, not proposals.",
+    "No. Misconduct covers proposing, performing and reviewing research as well as reporting it, so it includes grant proposals and peer reviews."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Office of Research Integrity defines research misconduct as fabrication, falsification or plagiarism in proposing, performing or reviewing research, or in reporting research results. Copying ideas in a grant proposal or a review counts too.",
+   "sources": [
+    {
+     "id": "ori-misconduct",
+     "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+     "url": "https://ori.hhs.gov/definition-research-misconduct",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Integrity applies at every stage, not just publication.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-028",
+   "serial": 149,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-028",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "A trial measured pain on three different scales at four time points. The paper reports the one scale and time point that showed the clearest benefit, and doesn't mention the others.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The paper should average all twelve results instead of reporting any.",
+    "The trial should have measured only once.",
+    "Picking the most favorable of many measurements makes the benefit look surer than it is; all planned measurements should be reported.",
+    "Nothing: the clearest result is the most useful."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook's chapter on risk of bias includes bias in the selection of the reported result: when a result is chosen from several measurements or analyses because of what it showed. The Catalogue of Bias describes the same problem as outcome reporting bias.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    },
+    {
+     "id": "cob-outcome-reporting-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+    }
+   ],
+   "moral": "The measurements left out change what the one shown means.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-014",
+   "serial": 150,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-014",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "Each author of a paper is answerable only for the part they did themselves.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. No one can vouch for work they didn't do.",
+    "No. Every author must redo every part of the work.",
+    "Yes, unless they are the first author.",
+    "No. Under ICMJE's criteria, authors are accountable for their own part and should also know which co-authors did the other parts and have confidence in them."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's recommendations say that, besides being accountable for the parts they did, an author should be able to identify which co-authors are responsible for specific other parts of the work and have confidence in the integrity of their co-authors' contributions.",
+   "sources": [
+    {
+     "id": "icmje-authorship",
+     "citation": "International Committee of Medical Journal Editors. \"Defining the Role of Authors and Contributors.\" Recommendations, section II.A.",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Authors share responsibility for the whole paper.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-015",
+   "serial": 151,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-015",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "A team member made a substantial contribution to a study, but the paper was drafted and submitted without asking them to review or approve it.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Mention them only in a footnote.",
+    "List them as an author without asking them.",
+    "Leave them off, since they didn't help write it.",
+    "Give them the chance to review the draft and approve the final version, so they can meet the authorship criteria."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's recommendations say the authorship criteria are not meant to keep people who made substantial contributions from becoming authors by denying them the chance to meet the other criteria. Such people should be given the opportunity to take part in reviewing, drafting and final approval of the paper.",
+   "sources": [
+    {
+     "id": "icmje-authorship",
+     "citation": "International Committee of Medical Journal Editors. \"Defining the Role of Authors and Contributors.\" Recommendations, section II.A.",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Don't use the criteria to shut people out.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-016",
+   "serial": 152,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-016",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "A journal asks you to review a paper written by a close friend, whose competing work you also disagree with strongly.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Accept, and say nothing, since you can be objective.",
+    "Accept, and be extra kind to your friend.",
+    "Accept, but ask a colleague to write it under your name.",
+    "Tell the editor about the relationships that could bias your review, and decline if they are serious."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's recommendations ask reviewers to disclose to editors any relationships or activities that could bias their opinion of the manuscript, and to step aside from reviewing when appropriate.",
+   "sources": [
+    {
+     "id": "icmje-peer-review",
+     "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Tell the editor what could tilt your judgment.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-016",
+   "serial": 153,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-016",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "Choosing a journal is only about which one will publish your paper fastest.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, since readers can't tell journals apart.",
+    "No. Authors are responsible for checking a journal's integrity, history and practices before submitting, to avoid predatory or pseudo-journals.",
+    "No. Only the cheapest journal should be chosen.",
+    "Yes. Any journal that publishes quickly is fine."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's recommendations say authors have a responsibility to evaluate the integrity, history, practices and reputation of the journals they submit to, and warn about predatory or pseudo-journals that present themselves as scholarly but don't follow good practice.",
+   "sources": [
+    {
+     "id": "icmje-peer-review",
+     "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+     "checked": "2026-12-01"
+    },
+    {
+     "id": "predatory-2019",
+     "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+     "url": "https://doi.org/10.1038/d41586-019-03759-y"
+    }
+   ],
+   "moral": "Check the journal before you trust it with your work.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-017",
+   "serial": 154,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-017",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "You want to cite the finding that a method works. You know of a recent review article that mentions it, and of the original study that first reported it.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Cite only the review, since it is newer.",
+    "Cite the original study, and the review too if it helps, so credit goes to the work that first reported the finding.",
+    "Cite neither, since the finding is well known.",
+    "Cite whichever has more citations."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "DORA recommends that researchers, wherever appropriate, cite the primary literature in which observations were first reported rather than reviews, to give credit where it is due. Going to the original also lets you check what was actually found.",
+   "sources": [
+    {
+     "id": "dora-2012",
+     "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+     "url": "https://sfdora.org/read/"
+    }
+   ],
+   "moral": "Credit the study that found it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-034",
+   "serial": 155,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-034",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A p-value is the probability of getting exactly the data you observed, if the hypothesis being tested is true.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. That is the definition of a p-value.",
+    "No. It is the probability that the data are correct.",
+    "No. It is the probability that the hypothesis is true, given the data.",
+    "No. It is the probability of getting data at least as extreme as yours, if the test hypothesis and every assumption behind the test are true."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list this as a misinterpretation. A p-value refers to results as extreme as or more extreme than those observed, and it is computed assuming that the test hypothesis and all the other assumptions used in the test are correct.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "A p-value is about results at least this extreme, under a model.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-035",
+   "serial": 156,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-035",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A result with p = 0.05 and a result reported as p ≤ 0.05 tell you the same thing.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. p = 0.05 is stronger evidence than p ≤ 0.05.",
+    "Yes, since 0.05 is the cutoff.",
+    "Yes. Both mean the result is significant, which is all that matters.",
+    "No. p ≤ 0.05 covers everything from 0.05 down to tiny values, while p = 0.05 is one borderline result; reporting the exact value tells readers which."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list treating \"p = 0.05\" and \"p ≤ 0.05\" as the same as a common misinterpretation. A result just at the cutoff and one far below it are very different amounts of evidence against the test hypothesis.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "Report the p-value you got, not just the side of the line it fell on.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-036",
+   "serial": 157,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-036",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Statistical significance is a property of the thing being studied, and a statistical test detects it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Significance describes how a particular dataset relates to a particular test and cutoff; the same effect can be significant in a large study and not in a small one.",
+    "No. Significance is a property of the researcher's hypothesis.",
+    "Yes. Some effects are significant and some are not.",
+    "Yes, if the test is done correctly."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list this as a misinterpretation. Whether a result is \"significant\" depends on the data, the sample size, the test and the chosen cutoff, not only on the phenomenon itself. A real effect of the same size can cross the line in one study and not in another.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "Significance belongs to a test on some data, not to nature.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-037",
+   "serial": 158,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-037",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A report says: \"p < 0.05, so the hypothesis of no difference is false, and we reject it.\"",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: a p-value under 0.05 proves the hypothesis false.",
+    "The report should have said the hypothesis is probably true.",
+    "The report should have used p < 0.01 to prove it false.",
+    "A small p-value signals that the data fit poorly with the test model, but it can come from a violated assumption as well as from a real difference; it doesn't prove the hypothesis false."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list \"a significant test result means the test hypothesis is false\" as a misinterpretation. A small p-value flags that something in the model, the test hypothesis or one of its assumptions, may be wrong, without saying which.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "A small p-value says something's off; it doesn't say what.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-038",
+   "serial": 159,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-038",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "You are making a figure for a talk to first-year students. You start from the detailed figure you made for a specialist journal.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Leave out the figure, since students can't read charts.",
+    "Redesign it for this audience: fewer details, larger text, and only the point the students need to see.",
+    "Add more detail, so the students learn everything.",
+    "Use the journal figure as it is, since it is accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The first of Rougier and colleagues' rules for better figures is to know your audience. A figure for specialists, for students or for the public should differ, because each group brings different background to it.",
+   "sources": [
+    {
+     "id": "rougier-2014-figures",
+     "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+    }
+   ],
+   "moral": "Design a figure for the people who will read it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-039",
+   "serial": 160,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-039",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A good figure shows as much of the data as possible and lets readers find the message themselves.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Decide what the figure should say first, then design it so that message is easy to see.",
+    "Yes, as long as the axes are labeled.",
+    "No. A figure should show only one number.",
+    "Yes. Choosing a message would bias the figure."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Rougier and colleagues' rules for better figures include identifying your message: each figure should have a clear purpose, and its design should serve that purpose. A figure that tries to show everything often shows nothing clearly.",
+   "sources": [
+    {
+     "id": "rougier-2014-figures",
+     "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+    }
+   ],
+   "moral": "Know what your figure is for before you draw it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-040",
+   "serial": 161,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-040",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "You are moving a figure from your paper onto a poster that people will read from a few steps away.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Paste it in at the same size, since it worked in the paper.",
+    "Replace it with a table of the numbers.",
+    "Shrink it to fit more figures on the poster.",
+    "Adapt it to the poster: larger text and thicker lines, and simpler, so it reads at a distance."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Rougier and colleagues' rules for better figures include adapting the figure to its medium. A figure on a poster or a slide is seen differently from one on a printed page, so its sizes and level of detail should change.",
+   "sources": [
+    {
+     "id": "rougier-2014-figures",
+     "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+    }
+   ],
+   "moral": "The same figure needs a different design on a poster.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-041",
+   "serial": 162,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-041",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "When a figure has to choose between looking beautiful and showing its message clearly, beauty should win.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, in a talk, but not in a paper.",
+    "No. Figures should be as plain as possible, with no design at all.",
+    "Yes. Readers remember beautiful figures.",
+    "No. A figure exists to communicate; clarity of the message comes first, and style should support it."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "One of Rougier and colleagues' rules for better figures is that message trumps beauty. A striking design that hides or distorts the message makes a worse scientific figure than a plain one that shows it clearly.",
+   "sources": [
+    {
+     "id": "rougier-2014-figures",
+     "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+    }
+   ],
+   "moral": "A figure is for understanding first.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-042",
+   "serial": 163,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-042",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Any program that can draw a chart is good enough for any figure.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Different tools suit different jobs; choose one that can make the figure you need, rather than settling for what one tool does easily.",
+    "Yes, if it is the program you know best.",
+    "Yes. All charting programs make the same figures.",
+    "No. Figures should only be drawn by hand."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The last of Rougier and colleagues' rules for better figures is to get the right tool. The tool shapes what is easy to draw, so a figure can end up showing what the software makes convenient instead of what the message needs.",
+   "sources": [
+    {
+     "id": "rougier-2014-figures",
+     "citation": "Rougier, N. P., Droettboom, M., and Bourne, P. E. \"Ten Simple Rules for Better Figures.\" PLoS Computational Biology 10(9): e1003833, 2014.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833"
+    }
+   ],
+   "moral": "Pick the tool for the figure, not the figure for the tool.",
+   "review": "draft",
+   "puzzleVersion": 1
   }
  ]
 };

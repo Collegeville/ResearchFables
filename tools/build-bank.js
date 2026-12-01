@@ -17,7 +17,7 @@ const { join } = require('node:path');
 const Fables = require('../fables-core/fables.js');
 const { loadContent, ROOT } = require('./content.js');
 
-const LAUNCH_DAY = null; // 'YYYY-MM-DD', a Monday, once the game is ready to go live
+const LAUNCH_DAY = '2026-11-30'; // the Monday the game went live; never change it
 const PREVIEW_DAY = '2026-11-30'; // the preview's first day; afterwards the core replays the set
 const TIME_ZONE = 'America/Chicago';
 const SEED = 'researchfables';

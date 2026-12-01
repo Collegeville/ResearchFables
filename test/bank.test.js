@@ -45,9 +45,16 @@ test('the committed content passes every check', () => {
 });
 
 // A copy of the content with one question changed, to check that each rule catches its problem.
-function withQuestion(change) {
+function withQuestion(change, { unverify } = {}) {
   const root = mkdtempSync(join(tmpdir(), 'researchfables-'));
   cpSync(join(ROOT, 'content'), join(root, 'content'), { recursive: true });
+  if (unverify) {
+    // Mark one source unverified in the copy, as a new source would be before it is checked.
+    const sources = join(root, 'content', 'sources.yml');
+    const text = readFileSync(sources, 'utf8');
+    const at = text.indexOf(`- id: ${unverify}`);
+    writeFileSync(sources, text.slice(0, at) + text.slice(at).replace('verified: yes', 'verified: no'));
+  }
   const file = join(root, 'content', 'questions', 'extra.yml');
   const q = {
     id: 'extra-1', type: 'ai-in-research', style: 'scene', prompt: 'A situation.',
@@ -73,7 +80,7 @@ test('other content rules: one best answer, known type, reviewer named, sources 
   assert.ok(withQuestion((q) => ({ ...q, choices: [{ text: 'A', best: true }, { text: 'B', best: true }] })).some((e) => /exactly one choice/.test(e)));
   assert.ok(withQuestion((q) => ({ ...q, type: 'astrology' })).some((e) => /unknown type/.test(e)));
   assert.ok(withQuestion((q) => ({ ...q, review: 'reviewed' })).some((e) => /needs reviewed_by/.test(e)));
-  assert.ok(withQuestion((q) => ({ ...q, review: 'reviewed', reviewed_by: 'MAH', sources: ['cope-ai-2023'] })).some((e) => /not verified yet/.test(e)));
+  assert.ok(withQuestion((q) => ({ ...q, review: 'reviewed', reviewed_by: 'MAH', sources: ['cope-ai-2023'] }), { unverify: 'cope-ai-2023' }).some((e) => /not verified yet/.test(e)));
   assert.ok(withQuestion((q) => ({ ...q, prompt: 'It fabricates 40% of citations.' })).some((e) => /no percentages/.test(e)));
   assert.ok(withQuestion((q) => ({ ...q, prompt: 'A student asks ChatGPT for sources.' })).some((e) => /no AI tool names/.test(e)));
 });

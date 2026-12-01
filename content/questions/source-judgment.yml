@@ -215,3 +215,68 @@
   moral: Check the journal's policy, and be open about the preprint.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 drafts (2026-12-01), for Mike's review.
+
+- id: src-011
+  type: source-judgment
+  style: scene
+  prompt: >
+    A news story tells readers to change their diet because of a new study. You check the study:
+    it measured a substance in the blood and gave no advice about diet.
+  choices:
+    - text: "Treat the advice as going beyond the study: the study measured a blood level, and it didn't test whether changing your diet helps."
+      best: true
+    - text: "Follow the advice, since it is based on a study."
+    - text: "Follow the advice, since journalists check with the researchers."
+    - text: "Ignore the study entirely, since it gave no advice."
+  research_shows: >
+    Sumner and colleagues found that advice to readers that went beyond what a study showed was one
+    of the common kinds of exaggeration in health news, and that it often started in the press
+    release. A study that measured something in the blood hasn't shown that changing what you eat
+    makes a difference.
+  sources: [sumner-2014-exaggeration]
+  moral: Advice needs evidence about the advice.
+  review: draft
+  reviewed_by: ""
+
+- id: src-012
+  type: source-judgment
+  style: assumption-check
+  prompt: "Exaggerating a study in a press release is worth it, because exaggerated stories get much more news coverage."
+  choices:
+    - text: "No. A study of health press releases found little evidence that exaggeration increased news coverage."
+      best: true
+    - text: "Yes. Exaggeration is the main reason studies make the news."
+    - text: "Yes, as long as the paper itself is accurate."
+    - text: "No, because press releases are never read by journalists."
+  research_shows: >
+    Sumner and colleagues compared press releases with and without exaggeration and found little
+    evidence that the exaggerated ones were picked up by the news more often. Exaggeration in the
+    press release did, however, tend to show up in the news stories that followed.
+  sources: [sumner-2014-exaggeration]
+  moral: Exaggeration spreads the error more than the story.
+  review: draft
+  reviewed_by: ""
+
+- id: src-013
+  type: source-judgment
+  style: scene
+  prompt: >
+    A journal's website lists several well-known scientists on its editorial board. When you look
+    at one of their own pages, the journal isn't mentioned anywhere.
+  choices:
+    - text: "Be cautious: false or misleading information is a sign of a predatory journal, so check whether the board members really serve before trusting the journal."
+      best: true
+    - text: "Trust the journal, since well-known scientists are on its board."
+    - text: "Trust the journal, since scientists don't list every role on their own pages."
+    - text: "Report the scientists for joining a bad journal."
+  research_shows: >
+    The consensus definition published in Nature lists false or misleading information as one of
+    the marks of predatory journals and publishers. A board member's own page that doesn't mention
+    the journal is not proof, but it is a reason to check before submitting to or citing the
+    journal.
+  sources: [predatory-2019]
+  moral: A famous name on a website is a claim, not a credential.
+  review: draft
+  reviewed_by: ""

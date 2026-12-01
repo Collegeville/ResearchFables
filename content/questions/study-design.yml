@@ -238,3 +238,109 @@
   moral: People in a study have the right to know they are in it.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 drafts (2026-12-01), for Mike's review.
+
+- id: design-012
+  type: study-design
+  style: assumption-check
+  prompt: "In a double-blind study, the participants don't know who gets the treatment, but the researchers working with them do."
+  choices:
+    - text: "No. In a double-blind study, neither the participants nor the researchers working with them know who is getting which treatment."
+      best: true
+    - text: "Yes. That is what double-blind means."
+    - text: "No. Double-blind means two separate groups of participants are blinded."
+    - text: "No. It means the researchers don't know the hypothesis."
+  research_shows: >
+    OpenStax's section on experimental design explains that in a double-blind experiment, both the
+    subjects and the researchers who interact with them are kept unaware of who is in which group.
+    Blinding the researchers too keeps their expectations from shaping how they treat or assess
+    participants.
+  sources: [openstax-stats-1-4]
+  moral: Double-blind means the people giving the treatment don't know either.
+  review: draft
+  reviewed_by: ""
+
+- id: design-013
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    To learn how a common condition affects people in general, researchers study patients
+    attending a specialist hospital clinic for it, and report the results as true of everyone with
+    the condition.
+  choices:
+    - text: "Patients at a specialist clinic are likely to have more severe or complicated cases than people with the condition in general, so the results may not carry over."
+      best: true
+    - text: "Nothing: patients with the condition are patients with the condition."
+    - text: "The study should have used a smaller sample."
+    - text: "The hospital should have been a general hospital, which would fix any problem."
+  research_shows: >
+    The Catalogue of Bias describes selection bias: when the way people are chosen for a study
+    makes them systematically different from the people the results are meant to describe. People
+    who reach a specialist clinic have often been referred because their condition is harder to
+    treat.
+  sources: [cob-selection-bias]
+  moral: Ask how people got into the study before applying it to everyone.
+  review: draft
+  reviewed_by: ""
+
+- id: design-014
+  type: study-design
+  style: scene
+  prompt: >
+    An observational study finds that patients who received a new drug did worse than patients
+    who didn't. Doctors had tended to give the drug to their sickest patients.
+  choices:
+    - text: "Account for how sick the patients were before comparing: the sickest patients would be expected to do worse whatever they received."
+      best: true
+    - text: "Conclude that the drug is harmful."
+    - text: "Conclude that the drug works, since doctors chose it for the sickest patients."
+    - text: "Ignore how sick the patients were, since it isn't the drug."
+  research_shows: >
+    The Catalogue of Bias describes confounding: a factor linked both to the treatment and to the
+    outcome, here how sick the patients were, can make a treatment look harmful or helpful when it
+    isn't. In an observational study, who gets a treatment is decided for reasons that may
+    themselves affect the outcome.
+  sources: [cob-confounding]
+  moral: Ask why some people got the treatment, not just how they did.
+  review: draft
+  reviewed_by: ""
+
+- id: design-015
+  type: study-design
+  style: assumption-check
+  prompt: "An experiment doesn't need a control group if you measure everyone before and after the treatment."
+  choices:
+    - text: "No. Without a control group, you can't tell whether a change came from the treatment or from something else that happened over the same time."
+      best: true
+    - text: "Yes. Before and after shows exactly what the treatment did."
+    - text: "Yes, if the change is large."
+    - text: "No. A control group is only needed when the treatment is a pill."
+  research_shows: >
+    OpenStax's section on experimental design explains that a control group, often given a
+    placebo, guards against the power of suggestion, and that random assignment makes the treatment
+    the only difference imposed between the groups. Without a comparison group, there is nothing to
+    separate the treatment from everything else that changed over the same time.
+  sources: [openstax-stats-1-4]
+  moral: Before-and-after needs a without-to-compare.
+  review: draft
+  reviewed_by: ""
+
+- id: design-016
+  type: study-design
+  style: assumption-check
+  prompt: "If few people answer a survey, sending it to many more people fixes the problem."
+  choices:
+    - text: "No. If the people who answer differ from those who don't, more answers from the same kind of people still give a biased picture."
+      best: true
+    - text: "Yes. A bigger sample always fixes bias."
+    - text: "Yes, if the total number of answers reaches a thousand."
+    - text: "No. Surveys with low response should never be used."
+  research_shows: >
+    The Catalogue of Bias describes non-response bias: when the people who respond differ in
+    important ways from those who don't, the results are skewed, however many responses there are.
+    A larger sample makes an estimate more precise, not less biased.
+  sources: [cob-non-response-bias]
+  moral: More answers from the same people isn't a better picture of everyone.
+  review: draft
+  reviewed_by: ""

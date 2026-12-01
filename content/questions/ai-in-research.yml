@@ -327,3 +327,106 @@
   moral: Asking for accuracy is not the same as checking for it.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 drafts (2026-12-01), for Mike's review.
+
+- id: ai-016
+  type: ai-in-research
+  style: assumption-check
+  prompt: "AI tools can't be authors only because journal rules haven't caught up yet."
+  choices:
+    - text: "No. Authorship carries duties a tool can't meet: taking responsibility for the work, declaring conflicts of interest, and agreeing to copyright and license terms."
+      best: true
+    - text: "Yes. Once the tools are good enough, they will be listed as authors."
+    - text: "Yes. The rule is only about avoiding confusion over names."
+    - text: "No. AI tools can't be authors because they make mistakes."
+  research_shows: >
+    COPE's position statement says AI tools can't meet the requirements for authorship, because
+    they can't take responsibility for the submitted work, can't say whether they have conflicts of
+    interest, and can't manage copyright and license agreements. ICMJE gives the same reason about
+    responsibility for the work's accuracy and integrity.
+  sources: [cope-ai-2023, icmje-ai]
+  moral: An author is someone who can answer for the work.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-017
+  type: ai-in-research
+  style: scene
+  prompt: >
+    An AI tool gave you a clear explanation of a method, and you want to quote it in your paper,
+    citing the tool as its author.
+  choices:
+    - text: "Find, check and cite the original sources for the method, and disclose the tool's help as the journal asks; the tool isn't an author."
+      best: true
+    - text: "Cite the tool as the author, since it wrote the explanation."
+    - text: "Quote it without any citation, since the tool isn't a person."
+    - text: "Cite the company that makes the tool as the author."
+  research_shows: >
+    ICMJE's guidance says AI tools should not be listed as authors, because they can't be
+    responsible for the accuracy, integrity and originality of the work. The explanation's ideas
+    come from somewhere: the sources behind a method are what a reader needs, and they need
+    checking, since the tool can be wrong.
+  sources: [icmje-ai]
+  moral: Cite the source of the idea, not the tool that repeated it.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-018
+  type: ai-in-research
+  style: assumption-check
+  prompt: "Newer AI tools no longer make up citations, so their reference lists can be used as they are."
+  choices:
+    - text: "No. In a study comparing an older and a newer version of a chatbot, the newer one made up fewer citations but still made some up, so every citation needs checking."
+      best: true
+    - text: "Yes. Made-up citations were a problem only with early tools."
+    - text: "Yes, if the reference list is formatted correctly."
+    - text: "No, and the newer tools make up more citations than older ones."
+  research_shows: >
+    Walters and Wilder compared literature reviews written by an older and a newer version of a
+    chatbot. The newer version fabricated fewer citations, but it still produced some that didn't
+    exist, and errors in real citations remained. Improvement isn't the same as reliability.
+  sources: [walters-wilder-2023]
+  moral: Fewer made-up citations is still not none.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-019
+  type: ai-in-research
+  style: assumption-check
+  prompt: "AI summaries of research are more cautious than summaries written by people."
+  choices:
+    - text: "No. One study found AI summaries were far more likely than human-written summaries of the same research to state the findings more broadly than the evidence allowed."
+      best: true
+    - text: "Yes. AI tools are trained to avoid overstating."
+    - text: "Yes, because AI tools copy the study's own words."
+    - text: "No. AI summaries are always wrong, so they are no use at all."
+  research_shows: >
+    Peters and Chin-Yee compared AI-generated summaries of scientific studies with the original
+    texts and with summaries written by experts. The AI summaries were much more likely to
+    generalize the findings more broadly than the human-written summaries did.
+  sources: [peters-2025-generalization]
+  moral: Check an AI summary for claims bigger than the study's.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-020
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A study reports that a program "was effective for the participants in this trial". An AI
+    summary of it says the program "is effective".
+  choices:
+    - text: "The summary turns a finding about the people studied into a general claim about everyone, which the study didn't show."
+      best: true
+    - text: "Nothing: the two sentences mean the same thing."
+    - text: "The summary is better, since it is shorter."
+    - text: "The original is wrong to use the past tense."
+  research_shows: >
+    Peters and Chin-Yee found that one way AI summaries overgeneralized was by changing a careful,
+    past-tense statement about the people studied into a general, present-tense claim. Small
+    wording changes like this make a result sound as if it holds for everyone, always.
+  sources: [peters-2025-generalization]
+  moral: '"Was effective here" and "is effective" are different claims.'
+  review: draft
+  reviewed_by: ""

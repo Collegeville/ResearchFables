@@ -1,6 +1,7 @@
 # Every source a question may cite. A question names sources by `id`.
 #
-#   kind:      statement, guideline, consensus, policy, study, or textbook
+#   kind:      statement, guideline, consensus, policy, study, textbook, or course (Mike's own
+#              course material in Corpus, approved by Mike as a source on 2026-11-30)
 #   checked:   the date the link and the claims were last checked (required for policies)
 #   verified:  yes (link works and the claims were read), partial, or no. A reviewed question
 #              cannot cite a source marked no.
@@ -92,3 +93,49 @@
     the fabricated ones tend to look legitimate at first glance and name real journals and
     publishers, and the rate differed between the two model versions studied. Use it for the
     principle, never for rates.
+
+# ---------------------------------------------------------------- Corpus (Mike's course material)
+# Practical guidance from the research methods and communication course, published in Corpus.
+# Approved by Mike as a source on 2026-11-30. Good for "most sensible response" questions.
+
+- id: corpus-benchmarking
+  kind: course
+  citation: Heroux, M. A. "Benchmarking a New Tool." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-effective-reviews
+  kind: course
+  citation: Heroux, M. A. "Effective Reviews." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/effective-reviews/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-ai-assisted-reviewing
+  kind: course
+  citation: Heroux, M. A. "AI-Assisted Reviewing." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-predictions
+  kind: course
+  citation: Heroux, M. A. "Predictions That Work." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/predictions-that-work/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-abstracts
+  kind: course
+  citation: Heroux, M. A. "Titles and Abstracts That Work." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/
+  checked: 2026-11-30
+  verified: yes
+
+- id: corpus-ai-usage-policy
+  kind: course
+  citation: Heroux, M. A. "AI Usage Policy Development Kit." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/
+  checked: 2026-11-30
+  verified: yes

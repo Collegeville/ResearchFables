@@ -1,0 +1,80 @@
+# Peer Review: giving and judging reviews of other people's research. A new type (2026-11-30),
+# from Corpus.
+
+- id: rev-001
+  type: peer-review
+  style: assumption-check
+  prompt: "The main job of a peer review is to deliver a verdict on whether the paper is good."
+  choices:
+    - text: "Not mainly. A review is feedback to help the author improve the work, so it should give them something they can act on."
+      best: true
+    - text: "Yes. The editor needs a clear score, and nothing else."
+    - text: "Yes, and the shorter the verdict, the better."
+    - text: "No. A review should only list the typos."
+  research_shows: >
+    An article review is feedback to help an author improve their work before it is shared or
+    published, whether it comes from a colleague, a program committee, or a journal reviewer.
+    The goal is not to render a verdict but to give the author something they can act on.
+  sources: [corpus-effective-reviews]
+  moral: A good review leaves the author knowing what to do next.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-002
+  type: peer-review
+  style: assumption-check
+  prompt: "Opening a review with a summary of the paper wastes the author's time."
+  choices:
+    - text: "No. A short summary shows the author you understood the work, and if you misunderstood something, it makes that visible to you both."
+      best: true
+    - text: "Yes. The author already knows what they wrote."
+    - text: "Yes, unless the paper is very long."
+    - text: "No, because the summary is the place to list every flaw."
+  research_shows: >
+    A good review starts with a one- or two-paragraph summary of the paper. It shows the author
+    you read and understood it, and if you misread something, the summary reveals that to both of
+    you. Without it, the author cannot tell whether to trust the rest of your feedback.
+  sources: [corpus-effective-reviews]
+  moral: Show you understood before you suggest.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-003
+  type: peer-review
+  style: scene
+  prompt: >
+    Reviewing a colleague's draft, you notice that its evaluation leaves out an important kind of
+    case.
+  choices:
+    - text: "Say what adding that case would let readers judge, so the author knows exactly what to do next."
+      best: true
+    - text: "Write \"The evaluation is weak.\""
+    - text: "Say nothing: finding gaps is the author's job."
+    - text: "Recommend rejecting the draft."
+  research_shows: >
+    The skill in a review is turning an observed weakness into a positive, actionable statement:
+    not "this section is weak" but "this section would be stronger if it addressed this case,
+    because then readers could judge whether the result holds more widely."
+  sources: [corpus-effective-reviews]
+  moral: Name the gap, then name the bridge.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-004
+  type: peer-review
+  style: spot-the-flaw
+  prompt: "A reviewer's comments on a draft paper are all about grammar and word choice."
+  choices:
+    - text: "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
+      best: true
+    - text: "Nothing: clear wording is all a review needs to check."
+    - text: "It should have been shorter."
+    - text: "It should have rewritten the paper for the author."
+  research_shows: >
+    A useful review weighs the breadth and depth of the work, whether the prose says enough and
+    no more, and whether the story has a real beginning, middle and end. Reviewing only at the
+    sentence level, or only the structure, leaves out whether the technical content is sound.
+  sources: [corpus-effective-reviews]
+  moral: Check the argument, not just the sentences.
+  review: draft
+  reviewed_by: ""

@@ -25,6 +25,10 @@ window.RESEARCHFABLES_BANK = {
   "ai-in-research": {
    "name": "AI in Research",
    "badge": "🤖"
+  },
+  "peer-review": {
+   "name": "Peer Review",
+   "badge": "📝"
   }
  },
  "styles": {

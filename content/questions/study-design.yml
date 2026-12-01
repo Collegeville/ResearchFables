@@ -1,3 +1,24 @@
 # Study Design: how studies are built, and what a design can and cannot show.
-# Waiting for the textbook Mike names (sampling, confounding, observational versus experimental).
-[]
+# Sampling, confounding, and observational versus experimental designs wait for the textbook Mike
+# names. design-001 comes from Corpus.
+
+- id: design-001
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    A study tests a new caching method on three read-heavy workloads, finds lower delays on all
+    three, and concludes that the method is better in general.
+  choices:
+    - text: "The conclusion reaches beyond the evidence: testing a write-heavy workload too would show whether the improvement holds outside the cases studied."
+      best: true
+    - text: "Nothing: three workloads are enough to show it works everywhere."
+    - text: "It should test just one workload, to keep the comparison simple."
+    - text: "Read-heavy workloads are unrealistic, so the result means nothing."
+  research_shows: >
+    A conclusion should say how far its results reach: general, possibly generalizable, or
+    specific to the cases studied. When an evaluation covers only one kind of case, the helpful
+    next step is to test another kind, so readers can judge whether the result holds beyond it.
+  sources: [corpus-abstracts, corpus-effective-reviews]
+  moral: A result covers the cases you tested; say which ones those were.
+  review: draft
+  reviewed_by: ""

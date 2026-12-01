@@ -49,3 +49,113 @@
   moral: Tools do not take responsibility; authors do.
   review: reviewed
   reviewed_by: MAH
+
+# ---------------------------------------------------------------- From Corpus (added 2026-11-30)
+
+- id: ai-003
+  type: ai-in-research
+  style: scene
+  prompt: >
+    A graduate student is about to start relying on a new AI coding tool to build the software
+    for their thesis project.
+  choices:
+    - text: "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
+      best: true
+    - text: "Start straight away on the real project, and learn the tool as they go."
+    - text: "Try the tool on a small version of the thesis project itself."
+    - text: "Avoid the tool until someone else has proved it works."
+  research_shows: >
+    Before a new tool has to carry real work, run it through a small, self-contained challenge
+    with a clear, checkable answer, early enough to change course if the tool turns out to be a
+    poor fit. A small version of the real project is not a good test: it should be separate
+    enough that a bad result costs nothing real.
+  sources: [corpus-benchmarking]
+  moral: Learn a tool's limits where mistakes are cheap.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-004
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If a new tool does well on one test task, you can trust it on the real project."
+  choices:
+    - text: "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails."
+      best: true
+    - text: "Yes. One success shows the tool works."
+    - text: "Yes, as long as the test task was hard."
+    - text: "No. Tests on small tasks tell you nothing about a tool."
+  research_shows: >
+    Treating a single run as conclusive is a common mistake when trying out a new tool. The value
+    of a test task comes from using the tool enough to notice its failure modes, not from one
+    lucky result, and a small test with a checkable answer is still well worth doing.
+  sources: [corpus-benchmarking]
+  moral: One success is a sample, not a verdict.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-005
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A student uses an AI coding tool to build a card-game simulator, plays thousands of games,
+    and reports a win rate far above the range that published estimates give, without comment.
+  choices:
+    - text: "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it."
+      best: true
+    - text: "Report it: thousands of games is plenty of data."
+    - text: "Run even more games, to make the estimate more precise."
+    - text: "Report it, but round it down to look more reasonable."
+  research_shows: >
+    A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known
+    range, so an absurd result is a visible red flag that something in the code is wrong. Playing
+    more games makes a wrong answer more precise, not more right.
+  sources: [corpus-benchmarking]
+  moral: A precise answer can still be precisely wrong.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-006
+  type: ai-in-research
+  style: scene
+  also: [peer-review]
+  prompt: >
+    You have been asked to review a paper. An AI tool gives you a fluent summary and a list of
+    the paper's strengths and weaknesses in seconds.
+  choices:
+    - text: "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed."
+      best: true
+    - text: "Submit it: the tool read the paper faster than you could."
+    - text: "Submit it after fixing the grammar."
+    - text: "Ask the tool a second time, and submit whichever answer is longer."
+  research_shows: >
+    An AI-written summary can be a useful starting point for a review, but it is a first pass,
+    not a finished review. Assess it yourself against the actual paper, add, remove or correct
+    what it got wrong, and keep the tool's draft, your assessment, and your final review as
+    separate parts, so the record shows what you contributed.
+  note: >
+    Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations
+    include a section on it. Check them before you start.
+  sources: [corpus-ai-assisted-reviewing]
+  moral: An AI draft of a review is something to check, not something to sign.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-007
+  type: ai-in-research
+  style: assumption-check
+  prompt: "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy."
+  choices:
+    - text: "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it."
+      best: true
+    - text: "Yes. Honesty covers everything a policy needs."
+    - text: "Yes, as long as your school or workplace has its own policy."
+    - text: "No. The only safe policy is never to use AI at all."
+  research_shows: >
+    Answering every policy question with some version of "I'll be honest" or "I'll be careful"
+    gives a value statement with no practice attached. A personal AI policy answers five
+    questions with specific practices: transparency, boundaries, verification, privacy, and
+    disclosure. It is also worth revisiting as tools and your own judgment change.
+  sources: [corpus-ai-usage-policy]
+  moral: A value becomes a policy when it says what you will actually do.
+  review: draft
+  reviewed_by: ""

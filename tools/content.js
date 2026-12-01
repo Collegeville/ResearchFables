@@ -16,7 +16,7 @@ const { parseYaml } = require('./yaml.js');
 
 const ROOT = join(__dirname, '..');
 const REVIEW = ['draft', 'reviewed'];
-const KINDS = ['statement', 'guideline', 'consensus', 'policy', 'study', 'textbook'];
+const KINDS = ['statement', 'guideline', 'consensus', 'policy', 'study', 'textbook', 'course'];
 const VERIFIED = ['yes', 'partial', 'no'];
 // Names of AI tools that must not appear in AI in Research questions (rule 4 of the spec).
 const TOOL_NAMES = /\b(ChatGPT|GPT-?\d|Claude|Gemini|Bard|Copilot|Llama|Mistral|Perplexity|DeepSeek|Grok)\b/i;

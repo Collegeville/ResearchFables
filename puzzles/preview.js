@@ -25,6 +25,10 @@ window.RESEARCHFABLES_PREVIEW = {
   "ai-in-research": {
    "name": "AI in Research",
    "badge": "🤖"
+  },
+  "peer-review": {
+   "name": "Peer Review",
+   "badge": "📝"
   }
  },
  "styles": {
@@ -208,6 +212,74 @@ window.RESEARCHFABLES_PREVIEW = {
     },
     {
      "id": "rf-d-0002b",
+     "qid": "design-001",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "A study tests a new caching method on three read-heavy workloads, finds lower delays on all three, and concludes that the method is better in general.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should test just one workload, to keep the comparison simple.",
+      "The conclusion reaches beyond the evidence: testing a write-heavy workload too would show whether the improvement holds outside the cases studied.",
+      "Nothing: three workloads are enough to show it works everywhere.",
+      "Read-heavy workloads are unrealistic, so the result means nothing."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A conclusion should say how far its results reach: general, possibly generalizable, or specific to the cases studied. When an evaluation covers only one kind of case, the helpful next step is to test another kind, so readers can judge whether the result holds beyond it.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      },
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "A result covers the cases you tested; say which ones those were.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0002c",
+     "qid": "src-002",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "spot-the-flaw",
+     "label": "Source Judgment",
+     "lead": "The study",
+     "prompt": "An abstract says a new method gives \"a significant improvement\" over the standard one, and gives no numbers.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Dismiss the paper: an abstract without numbers means there are no results.",
+      "Cite it as a major advance.",
+      "Look in the results for the actual numbers before judging the claim: \"significant\" alone does not tell you how big the improvement is.",
+      "Accept it: \"significant\" means the improvement was tested and is large."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A strong abstract states its results in numbers a reader can evaluate, not vague qualifiers such as \"very\" or \"significant\". And in the statistical sense, significance does not measure the size of an effect or its importance, so the numbers are what let you judge the claim.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      },
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "Ask \"by how much?\" whenever you read \"significant\".",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0002d",
      "qid": "ai-002",
      "kind": "choice",
      "type": "ai-in-research",
@@ -242,9 +314,49 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Tools do not take responsibility; authors do.",
      "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 3
+  },
+  {
+   "id": "rf-d-0003",
+   "serial": 3,
+   "date": "2026-12-02",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0003a",
+     "qid": "rev-001",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "The main job of a peer review is to deliver a verdict on whether the paper is good.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A review should only list the typos.",
+      "Not mainly. A review is feedback to help the author improve the work, so it should give them something they can act on.",
+      "Yes, and the shorter the verdict, the better.",
+      "Yes. The editor needs a clear score, and nothing else."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "An article review is feedback to help an author improve their work before it is shared or published, whether it comes from a colleague, a program committee, or a journal reviewer. The goal is not to render a verdict but to give the author something they can act on.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "A good review leaves the author knowing what to do next.",
+     "review": "draft"
     },
     {
-     "id": "rf-d-0002c",
+     "id": "rf-d-0003b",
      "qid": "stat-003",
      "kind": "choice",
      "type": "statistics",
@@ -271,9 +383,333 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "The results you leave out change what the ones you keep can mean.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0003c",
+     "qid": "ai-003",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "A graduate student is about to start relying on a new AI coding tool to build the software for their thesis project.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Try the tool on a small version of the thesis project itself.",
+      "Start straight away on the real project, and learn the tool as they go.",
+      "Avoid the tool until someone else has proved it works.",
+      "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Before a new tool has to carry real work, run it through a small, self-contained challenge with a clear, checkable answer, early enough to change course if the tool turns out to be a poor fit. A small version of the real project is not a good test: it should be separate enough that a bad result costs nothing real.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "Learn a tool's limits where mistakes are cheap.",
+     "review": "draft"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0004",
+   "serial": 4,
+   "date": "2026-12-03",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0004a",
+     "qid": "rev-002",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "Opening a review with a summary of the paper wastes the author's time.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, unless the paper is very long.",
+      "No, because the summary is the place to list every flaw.",
+      "Yes. The author already knows what they wrote.",
+      "No. A short summary shows the author you understood the work, and if you misunderstood something, it makes that visible to you both."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A good review starts with a one- or two-paragraph summary of the paper. It shows the author you read and understood it, and if you misread something, the summary reveals that to both of you. Without it, the author cannot tell whether to trust the rest of your feedback.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Show you understood before you suggest.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0004b",
+     "qid": "stat-004",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A report notes that a lab's data storage needs doubled every year for the last three years, and predicts they will keep doubling every year for the next ten.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It extends the trend without checking it against known limits, such as budget or physical capacity. A trend that cannot continue will stop.",
+      "Nothing: a steady trend can be extended as far as needed.",
+      "It should ignore the trend and rely on intuition instead.",
+      "It should use only the year with the fastest growth."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A grounded prediction draws on observed data, trends over time, known constraints, mathematical models, and expert opinion. Extending a trend without checking it against the hard limits it cannot cross is a classic mistake, captured in Herbert Stein's law: if a trend cannot continue, it will stop.",
+     "sources": [
+      {
+       "id": "corpus-predictions",
+       "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+      }
+     ],
+     "moral": "Every trend runs into something eventually; find out what.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0004c",
+     "qid": "ai-004",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If a new tool does well on one test task, you can trust it on the real project.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails.",
+      "Yes. One success shows the tool works.",
+      "No. Tests on small tasks tell you nothing about a tool.",
+      "Yes, as long as the test task was hard."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Treating a single run as conclusive is a common mistake when trying out a new tool. The value of a test task comes from using the tool enough to notice its failure modes, not from one lucky result, and a small test with a checkable answer is still well worth doing.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "One success is a sample, not a verdict.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0005",
+   "serial": 5,
+   "date": "2026-12-04",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0005a",
+     "qid": "rev-003",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "Reviewing a colleague's draft, you notice that its evaluation leaves out an important kind of case.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Say what adding that case would let readers judge, so the author knows exactly what to do next.",
+      "Say nothing: finding gaps is the author's job.",
+      "Write \"The evaluation is weak.\"",
+      "Recommend rejecting the draft."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The skill in a review is turning an observed weakness into a positive, actionable statement: not \"this section is weak\" but \"this section would be stronger if it addressed this case, because then readers could judge whether the result holds more widely.\"",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Name the gap, then name the bridge.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0005b",
+     "qid": "stat-005",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "One month of strong growth shows a trend.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, once it is plotted on a graph.",
+      "Yes, if the growth was large enough.",
+      "No. A trend is data observed over time; a single data point cannot show one.",
+      "No. Only expert opinion can establish a trend."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Observed data and observed trends are different kinds of evidence: a trend is data watched over time, not a single snapshot. Presenting one data point as though it were a trend is a common mistake in predictions.",
+     "sources": [
+      {
+       "id": "corpus-predictions",
+       "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+      }
+     ],
+     "moral": "One point is a moment, not a direction.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0005c",
+     "qid": "ai-005",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Report it: thousands of games is plenty of data.",
+      "Run even more games, to make the estimate more precise.",
+      "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
+      "Report it, but round it down to look more reasonable."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "A precise answer can still be precisely wrong.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0006",
+   "serial": 6,
+   "date": "2026-12-05",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0006a",
+     "qid": "rev-004",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should have been shorter.",
+      "It should have rewritten the paper for the author.",
+      "Nothing: clear wording is all a review needs to check.",
+      "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Check the argument, not just the sentences.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0006b",
+     "qid": "ai-006",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "You have been asked to review a paper. An AI tool gives you a fluent summary and a list of the paper's strengths and weaknesses in seconds.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed.",
+      "Submit it: the tool read the paper faster than you could.",
+      "Submit it after fixing the grammar.",
+      "Ask the tool a second time, and submit whichever answer is longer."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "An AI-written summary can be a useful starting point for a review, but it is a first pass, not a finished review. Assess it yourself against the actual paper, add, remove or correct what it got wrong, and keep the tool's draft, your assessment, and your final review as separate parts, so the record shows what you contributed.",
+     "note": "Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations include a section on it. Check them before you start.",
+     "sources": [
+      {
+       "id": "corpus-ai-assisted-reviewing",
+       "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
+      }
+     ],
+     "moral": "An AI draft of a review is something to check, not something to sign.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0006c",
+     "qid": "ai-007",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as your school or workplace has its own policy.",
+      "Yes. Honesty covers everything a policy needs.",
+      "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it.",
+      "No. The only safe policy is never to use AI at all."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Answering every policy question with some version of \"I'll be honest\" or \"I'll be careful\" gives a value statement with no practice attached. A personal AI policy answers five questions with specific practices: transparency, boundaries, verification, privacy, and disclosure. It is also worth revisiting as tools and your own judgment change.",
+     "sources": [
+      {
+       "id": "corpus-ai-usage-policy",
+       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+      }
+     ],
+     "moral": "A value becomes a policy when it says what you will actually do.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -522,6 +958,459 @@ window.RESEARCHFABLES_PREVIEW = {
    "moral": "The results you leave out change what the ones you keep can mean.",
    "review": "reviewed",
    "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-003",
+   "serial": 8,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-003",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "A graduate student is about to start relying on a new AI coding tool to build the software for their thesis project.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Try the tool on a small version of the thesis project itself.",
+    "Start straight away on the real project, and learn the tool as they go.",
+    "Avoid the tool until someone else has proved it works.",
+    "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Before a new tool has to carry real work, run it through a small, self-contained challenge with a clear, checkable answer, early enough to change course if the tool turns out to be a poor fit. A small version of the real project is not a good test: it should be separate enough that a bad result costs nothing real.",
+   "sources": [
+    {
+     "id": "corpus-benchmarking",
+     "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+    }
+   ],
+   "moral": "Learn a tool's limits where mistakes are cheap.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-004",
+   "serial": 9,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-004",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "If a new tool does well on one test task, you can trust it on the real project.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails.",
+    "Yes. One success shows the tool works.",
+    "No. Tests on small tasks tell you nothing about a tool.",
+    "Yes, as long as the test task was hard."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Treating a single run as conclusive is a common mistake when trying out a new tool. The value of a test task comes from using the tool enough to notice its failure modes, not from one lucky result, and a small test with a checkable answer is still well worth doing.",
+   "sources": [
+    {
+     "id": "corpus-benchmarking",
+     "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+    }
+   ],
+   "moral": "One success is a sample, not a verdict.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-005",
+   "serial": 10,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-005",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Report it: thousands of games is plenty of data.",
+    "Run even more games, to make the estimate more precise.",
+    "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
+    "Report it, but round it down to look more reasonable."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
+   "sources": [
+    {
+     "id": "corpus-benchmarking",
+     "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+    }
+   ],
+   "moral": "A precise answer can still be precisely wrong.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-006",
+   "serial": 11,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-006",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "You have been asked to review a paper. An AI tool gives you a fluent summary and a list of the paper's strengths and weaknesses in seconds.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed.",
+    "Submit it: the tool read the paper faster than you could.",
+    "Submit it after fixing the grammar.",
+    "Ask the tool a second time, and submit whichever answer is longer."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "An AI-written summary can be a useful starting point for a review, but it is a first pass, not a finished review. Assess it yourself against the actual paper, add, remove or correct what it got wrong, and keep the tool's draft, your assessment, and your final review as separate parts, so the record shows what you contributed.",
+   "note": "Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations include a section on it. Check them before you start.",
+   "sources": [
+    {
+     "id": "corpus-ai-assisted-reviewing",
+     "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
+    }
+   ],
+   "moral": "An AI draft of a review is something to check, not something to sign.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-007",
+   "serial": 12,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-007",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as your school or workplace has its own policy.",
+    "Yes. Honesty covers everything a policy needs.",
+    "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it.",
+    "No. The only safe policy is never to use AI at all."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Answering every policy question with some version of \"I'll be honest\" or \"I'll be careful\" gives a value statement with no practice attached. A personal AI policy answers five questions with specific practices: transparency, boundaries, verification, privacy, and disclosure. It is also worth revisiting as tools and your own judgment change.",
+   "sources": [
+    {
+     "id": "corpus-ai-usage-policy",
+     "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+    }
+   ],
+   "moral": "A value becomes a policy when it says what you will actually do.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-001",
+   "serial": 13,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-001",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "A study tests a new caching method on three read-heavy workloads, finds lower delays on all three, and concludes that the method is better in general.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It should test just one workload, to keep the comparison simple.",
+    "The conclusion reaches beyond the evidence: testing a write-heavy workload too would show whether the improvement holds outside the cases studied.",
+    "Nothing: three workloads are enough to show it works everywhere.",
+    "Read-heavy workloads are unrealistic, so the result means nothing."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A conclusion should say how far its results reach: general, possibly generalizable, or specific to the cases studied. When an evaluation covers only one kind of case, the helpful next step is to test another kind, so readers can judge whether the result holds beyond it.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    },
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "A result covers the cases you tested; say which ones those were.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-001",
+   "serial": 14,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-001",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "The main job of a peer review is to deliver a verdict on whether the paper is good.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. A review should only list the typos.",
+    "Not mainly. A review is feedback to help the author improve the work, so it should give them something they can act on.",
+    "Yes, and the shorter the verdict, the better.",
+    "Yes. The editor needs a clear score, and nothing else."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "An article review is feedback to help an author improve their work before it is shared or published, whether it comes from a colleague, a program committee, or a journal reviewer. The goal is not to render a verdict but to give the author something they can act on.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "A good review leaves the author knowing what to do next.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-002",
+   "serial": 15,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-002",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "Opening a review with a summary of the paper wastes the author's time.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, unless the paper is very long.",
+    "No, because the summary is the place to list every flaw.",
+    "Yes. The author already knows what they wrote.",
+    "No. A short summary shows the author you understood the work, and if you misunderstood something, it makes that visible to you both."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A good review starts with a one- or two-paragraph summary of the paper. It shows the author you read and understood it, and if you misread something, the summary reveals that to both of you. Without it, the author cannot tell whether to trust the rest of your feedback.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "Show you understood before you suggest.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-003",
+   "serial": 16,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-003",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "Reviewing a colleague's draft, you notice that its evaluation leaves out an important kind of case.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Say what adding that case would let readers judge, so the author knows exactly what to do next.",
+    "Say nothing: finding gaps is the author's job.",
+    "Write \"The evaluation is weak.\"",
+    "Recommend rejecting the draft."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The skill in a review is turning an observed weakness into a positive, actionable statement: not \"this section is weak\" but \"this section would be stronger if it addressed this case, because then readers could judge whether the result holds more widely.\"",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "Name the gap, then name the bridge.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-004",
+   "serial": 17,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-004",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It should have been shorter.",
+    "It should have rewritten the paper for the author.",
+    "Nothing: clear wording is all a review needs to check.",
+    "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "Check the argument, not just the sentences.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-002",
+   "serial": 18,
+   "concept": "source-judgment",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "src-002",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "spot-the-flaw",
+   "label": "Source Judgment",
+   "lead": "The study",
+   "prompt": "An abstract says a new method gives \"a significant improvement\" over the standard one, and gives no numbers.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Dismiss the paper: an abstract without numbers means there are no results.",
+    "Cite it as a major advance.",
+    "Look in the results for the actual numbers before judging the claim: \"significant\" alone does not tell you how big the improvement is.",
+    "Accept it: \"significant\" means the improvement was tested and is large."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A strong abstract states its results in numbers a reader can evaluate, not vague qualifiers such as \"very\" or \"significant\". And in the statistical sense, significance does not measure the size of an effect or its importance, so the numbers are what let you judge the claim.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    },
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "Ask \"by how much?\" whenever you read \"significant\".",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-004",
+   "serial": 19,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-004",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A report notes that a lab's data storage needs doubled every year for the last three years, and predicts they will keep doubling every year for the next ten.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It extends the trend without checking it against known limits, such as budget or physical capacity. A trend that cannot continue will stop.",
+    "Nothing: a steady trend can be extended as far as needed.",
+    "It should ignore the trend and rely on intuition instead.",
+    "It should use only the year with the fastest growth."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "A grounded prediction draws on observed data, trends over time, known constraints, mathematical models, and expert opinion. Extending a trend without checking it against the hard limits it cannot cross is a classic mistake, captured in Herbert Stein's law: if a trend cannot continue, it will stop.",
+   "sources": [
+    {
+     "id": "corpus-predictions",
+     "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+    }
+   ],
+   "moral": "Every trend runs into something eventually; find out what.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-005",
+   "serial": 20,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-005",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "One month of strong growth shows a trend.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, once it is plotted on a graph.",
+    "Yes, if the growth was large enough.",
+    "No. A trend is data observed over time; a single data point cannot show one.",
+    "No. Only expert opinion can establish a trend."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Observed data and observed trends are different kinds of evidence: a trend is data watched over time, not a single snapshot. Presenting one data point as though it were a trend is a common mistake in predictions.",
+   "sources": [
+    {
+     "id": "corpus-predictions",
+     "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+    }
+   ],
+   "moral": "One point is a moment, not a direction.",
+   "review": "draft",
+   "puzzleVersion": 1
   }
  ]
 };

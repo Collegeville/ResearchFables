@@ -20,3 +20,7 @@
   name: AI in Research
   badge: "🤖"
   about: AI's role in research, anchored in skills that last.
+- id: peer-review
+  name: Peer Review
+  badge: "📝"
+  about: Giving and judging reviews of other people's research.

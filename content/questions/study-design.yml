@@ -564,3 +564,223 @@
   moral: Leave a map for whoever comes next, including you.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
+
+- id: design-028
+  type: study-design
+  style: assumption-check
+  prompt: "To reproduce an analysis later, it's enough to save your own scripts; the versions of the programs and libraries they used don't matter."
+  choices:
+    - text: "No. Record or archive the exact versions of the external programs and libraries you used, since a different version can give different results or fail to run."
+      best: true
+    - text: "Yes. Programs give the same results in every version."
+    - text: "Yes, as long as the scripts are under version control."
+    - text: "No, so you should never update any software."
+  research_shows: >
+    Sandve and colleagues' rules for reproducible computational research include archiving the
+    exact versions of all external programs used. Software changes over time, and an analysis
+    that ran one way years ago may not run, or may give different answers, with today's versions.
+  sources: [sandve-2013-reproducible]
+  moral: Your results depend on their software too.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-029
+  type: study-design
+  style: scene
+  prompt: >
+    A long analysis runs in several stages, and only the final numbers are saved. A reviewer asks
+    about a value partway through.
+  choices:
+    - text: "In future, save intermediate results, in standard formats where possible, so each stage can be checked without rerunning everything."
+      best: true
+    - text: "Tell the reviewer the intermediate values can't be known."
+    - text: "Estimate the value from memory."
+    - text: "Save only the final numbers, since they are what the paper reports."
+  research_shows: >
+    Sandve and colleagues recommend recording intermediate results, when possible in standardized
+    formats. Saved intermediate results make it possible to track down problems and to check a
+    long analysis step by step.
+  sources: [sandve-2013-reproducible]
+  moral: Keep the steps, not just the answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-030
+  type: study-design
+  style: assumption-check
+  prompt: "A sentence in a paper such as \"the method was faster on every dataset\" doesn't need to be traceable to the exact results behind it."
+  choices:
+    - text: "No. Connect each statement in the text to the results that support it, so you and others can check it later."
+      best: true
+    - text: "Yes. Readers trust the authors' summary."
+    - text: "Yes, if the statement is in the discussion section."
+    - text: "No, but only statements with numbers in them."
+  research_shows: >
+    Sandve and colleagues' rules include connecting textual statements to underlying results:
+    keeping track of exactly which results support each claim in a paper. Otherwise, after a few
+    revisions, no one can be sure a sentence still matches the analysis.
+  sources: [sandve-2013-reproducible]
+  moral: Every claim should point to the result that backs it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-031
+  type: study-design
+  style: assumption-check
+  prompt: "Sharing a paper's scripts and results publicly is optional extra work that adds little."
+  choices:
+    - text: "No. Public access to the scripts, runs and results lets others check, reuse and build on the work, and makes it more trustworthy."
+      best: true
+    - text: "Yes. The paper describes the method well enough."
+    - text: "Yes, since others might find mistakes."
+    - text: "No. Every file a researcher ever created should be published."
+  research_shows: >
+    The last of Sandve and colleagues' rules is to provide public access to scripts, runs and
+    results. Doing so makes it possible for others to reproduce and examine the work, and
+    encourages care in the first place.
+  sources: [sandve-2013-reproducible]
+  moral: Share the work behind the paper.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-032
+  type: study-design
+  style: scene
+  prompt: >
+    A student keeps the only copy of a project's raw data on their laptop.
+  choices:
+    - text: "Back up the raw data in more than one place right away, since a lost or broken laptop would lose it for good."
+      best: true
+    - text: "Fine, as long as the laptop is new."
+    - text: "Fine, since the results are already in the paper."
+    - text: "Email the data to a friend and delete the original."
+  research_shows: >
+    Wilson and colleagues' "Good enough practices in scientific computing" recommend backing up
+    raw data in more than one location. Raw data are often impossible to collect again.
+  sources: [wilson-2017-good-enough]
+  moral: One copy is no copy.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-033
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    A spreadsheet of measurements puts each day's results in its own column, uses colors to mark
+    which samples were contaminated, and has notes typed into some of the number cells.
+  choices:
+    - text: "Information hidden in colors, notes and layout is hard to analyze reliably; put one variable in each column and one observation in each row, with contamination as its own column."
+      best: true
+    - text: "Nothing: the colors make the problems easy to spot."
+    - text: "It needs more colors to mark more kinds of problems."
+    - text: "It should be split into one file per day."
+  research_shows: >
+    Wilson and colleagues recommend creating the data you wish you had received: for example, a
+    tidy layout with each column one variable and each row one observation. Meaning stored only in
+    formatting or free-text notes is easily lost when the data are analyzed by a program.
+  sources: [wilson-2017-good-enough]
+  moral: Put every fact in a cell, not in a color.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-034
+  type: study-design
+  style: assumption-check
+  prompt: "Short names like x, tmp and data2 are fine in research code, since only you will read it."
+  choices:
+    - text: "No. Give functions and variables meaningful names; others, and you in six months, need to understand the code to check it."
+      best: true
+    - text: "Yes. Short names make code faster."
+    - text: "Yes, as long as the code runs."
+    - text: "No. Every name should be a full sentence."
+  research_shows: >
+    Wilson and colleagues' good enough practices for software include giving functions and
+    variables meaningful names and placing a brief explanatory comment at the start of each
+    program. Research code is read far more often than it is written, including by its author.
+  sources: [wilson-2017-good-enough]
+  moral: Name things so the code explains itself.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-035
+  type: study-design
+  style: scene
+  prompt: >
+    To switch your analysis between two datasets, you comment out one block of code and uncomment
+    another each time you run it.
+  choices:
+    - text: "Control the choice with a setting or a command-line option instead, so it is clear and recorded which version produced each result."
+      best: true
+    - text: "Keep doing it; it's quick."
+    - text: "Keep two copies of the whole program, one per dataset."
+    - text: "Write down in a notebook which lines were commented out each time."
+  research_shows: >
+    Wilson and colleagues recommend not commenting and uncommenting sections of code to control a
+    program's behavior, and using settings or options instead. Hand edits like these are easy to
+    forget, so it becomes unclear which code produced which result.
+  sources: [wilson-2017-good-enough]
+  moral: Make the choice visible, not a hidden edit.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-036
+  type: study-design
+  style: assumption-check
+  prompt: "Others will be able to run your analysis code as long as they have the code itself."
+  choices:
+    - text: "No. Make the requirements explicit, such as the packages and versions the code needs, so others can set up what it depends on."
+      best: true
+    - text: "Yes. Code is self-contained."
+    - text: "Yes, if it is written in a popular language."
+    - text: "No. Others can never run someone else's code."
+  research_shows: >
+    Wilson and colleagues' good enough practices for software include making dependencies and
+    requirements explicit, for example in a file listing the packages a project needs. Without
+    it, others must guess, and their results may differ.
+  sources: [wilson-2017-good-enough]
+  moral: List what your code needs to run.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-037
+  type: study-design
+  style: scene
+  prompt: >
+    You are about to post your project's code and data online for others to use, and haven't said
+    anything about how they may be used.
+  choices:
+    - text: "Add a license saying how others may use the work, and make it citable, for example with a DOI from a data or software repository."
+      best: true
+    - text: "Post it as it is; anything online is free to use."
+    - text: "Post it, and ask people to email you before using it."
+    - text: "Don't post it, since others might use it."
+  research_shows: >
+    Wilson and colleagues recommend making a project's license explicit and making the project
+    citable, and submitting data and code to a reputable repository that issues a DOI. Without a
+    license, others can't be sure they are allowed to reuse the work.
+  sources: [wilson-2017-good-enough]
+  moral: Say how others may use your work, and how to cite it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-038
+  type: study-design
+  style: assumption-check
+  prompt: "It doesn't matter where a project's files go, as long as you can find them."
+  choices:
+    - text: "No. Keep each project in its own folder, with separate places for documents, raw data, results and code, and file names that say what they contain."
+      best: true
+    - text: "Yes. Search tools can find any file."
+    - text: "Yes, if the project is small."
+    - text: "No. Every file should go in one big folder."
+  research_shows: >
+    Wilson and colleagues recommend putting each project in its own directory, with
+    subdirectories for documents, raw data, generated results and source code, and naming files
+    to reflect their content. A predictable layout helps others, and you, find and trust the
+    right files.
+  sources: [wilson-2017-good-enough]
+  moral: A tidy project is a checkable project.
+  review: reviewed
+  reviewed_by: MAH

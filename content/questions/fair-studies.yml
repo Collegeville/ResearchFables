@@ -530,3 +530,66 @@
   moral: Credit the idea, not just the sentence.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
+
+- id: fair-026
+  type: fair-studies
+  style: scene
+  prompt: >
+    Some survey forms came back with questions left blank. To make the dataset look complete, a
+    research assistant fills in the blanks with answers that seem likely.
+  choices:
+    - text: "Making up answers is fabrication; record the blanks as missing and handle them by a stated, reported method."
+      best: true
+    - text: "Fine, since the answers are probably right."
+    - text: "Fine, as long as only a few are filled in."
+    - text: "Fine, if the assistant is careful."
+  research_shows: >
+    The Office of Research Integrity defines fabrication as making up data or results and
+    recording or reporting them. Missing data can be handled honestly, but only by methods that are
+    stated and reported, never by inventing answers.
+  sources: [ori-misconduct]
+  moral: A blank is data too; an invented answer isn't.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-027
+  type: fair-studies
+  style: assumption-check
+  prompt: "Research misconduct only matters once a paper is published."
+  choices:
+    - text: "No. Misconduct covers proposing, performing and reviewing research as well as reporting it, so it includes grant proposals and peer reviews."
+      best: true
+    - text: "Yes. Unpublished work doesn't count."
+    - text: "Yes, unless the work is funded by the government."
+    - text: "No, but only for experiments, not proposals."
+  research_shows: >
+    The Office of Research Integrity defines research misconduct as fabrication, falsification or
+    plagiarism in proposing, performing or reviewing research, or in reporting research results.
+    Copying ideas in a grant proposal or a review counts too.
+  sources: [ori-misconduct]
+  moral: Integrity applies at every stage, not just publication.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-028
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    A trial measured pain on three different scales at four time points. The paper reports the one
+    scale and time point that showed the clearest benefit, and doesn't mention the others.
+  choices:
+    - text: "Picking the most favorable of many measurements makes the benefit look surer than it is; all planned measurements should be reported."
+      best: true
+    - text: "Nothing: the clearest result is the most useful."
+    - text: "The paper should average all twelve results instead of reporting any."
+    - text: "The trial should have measured only once."
+  research_shows: >
+    The Cochrane Handbook's chapter on risk of bias includes bias in the selection of the reported
+    result: when a result is chosen from several measurements or analyses because of what it
+    showed. The Catalogue of Bias describes the same problem as outcome reporting bias.
+  sources: [cochrane-rob-ch8, cob-outcome-reporting-bias]
+  moral: The measurements left out change what the one shown means.
+  review: reviewed
+  reviewed_by: MAH

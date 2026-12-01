@@ -455,3 +455,24 @@
   moral: Ask before a confidential manuscript goes anywhere, including into a tool.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
+
+- id: ai-022
+  type: ai-in-research
+  style: assumption-check
+  prompt: "Text an AI tool writes for a paper only needs a quick read for typos, since it sounds authoritative."
+  choices:
+    - text: "No. However fluent it reads, AI output can be incorrect, incomplete or biased, so authors should carefully review and edit it."
+      best: true
+    - text: "Yes. Fluent text is usually correct."
+    - text: "Yes, if the journal allows AI use."
+    - text: "No. AI-written text should never be used at all."
+  research_shows: >
+    ICMJE's guidance on AI use says authors should carefully review and edit what AI tools produce,
+    because the output can be incorrect, incomplete or biased. Fluent writing is no guarantee of
+    accuracy, and the authors remain responsible for all of it.
+  sources: [icmje-ai]
+  moral: Reading well is not the same as being right.
+  review: reviewed
+  reviewed_by: MAH

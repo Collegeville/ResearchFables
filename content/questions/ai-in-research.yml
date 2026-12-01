@@ -1,8 +1,8 @@
 # AI in Research: anchored in skills that last (verify that a citation exists). Anything about
 # disclosure rules cites named policies with checked dates. No percentages or tool names in
 # questions about citation fabrication or AI performance: rates vary and go stale.
-# AI-written summaries that overstate a study, and whether an AI-run analysis fits the data,
-# wait for a source.
+# AI summaries that overstate cite Peters and Chin-Yee (2025); whether an analysis fits the data
+# cites the ASA's Ethical Guidelines (2022).
 
 - id: ai-001
   type: ai-in-research
@@ -157,5 +157,87 @@
     disclosure. It is also worth revisiting as tools and your own judgment change.
   sources: [corpus-ai-usage-policy]
   moral: A value becomes a policy when it says what you will actually do.
+  review: draft
+  reviewed_by: ""
+
+# ---------------------------------------------------------------- From approved sources (added 2026-11-30)
+
+- id: ai-008
+  type: ai-in-research
+  style: assumption-check
+  prompt: "An AI summary of a study is safe to quote as long as it reads clearly."
+  choices:
+    - text: "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it."
+      best: true
+    - text: "Yes. Clear writing means the summary is accurate."
+    - text: "Yes, if you asked the tool to be accurate."
+    - text: "No, so AI summaries should never be read."
+  research_shows: >
+    A 2025 study compared AI-written summaries of scientific research with the original texts.
+    Most of the models tested produced broader generalizations than the originals, even when
+    asked to be accurate. The original study is the place to check how far its findings reach.
+  sources: [peters-2025-generalization]
+  moral: A smooth summary can still say more than the study did.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-009
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You asked an AI tool to summarize a research paper for your report. The summary says the
+    finding applies to "people in general".
+  choices:
+    - text: "Check the paper for who was studied, where and when, and narrow the summary to match what the paper actually supports."
+      best: true
+    - text: "Keep it: \"people in general\" is simpler for readers."
+    - text: "Ask the tool again until the wording sounds more confident."
+    - text: "Drop the paper from the report."
+  research_shows: >
+    AI summaries of research have been found to generalize beyond the original findings, for
+    example turning a result about a specific group into a statement about everyone. Checking
+    the scope against the paper keeps the summary faithful.
+  sources: [peters-2025-generalization]
+  moral: Match the claim to the people actually studied.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-010
+  type: ai-in-research
+  style: scene
+  prompt: >
+    An AI tool ran a statistical analysis of your data and produced a polished table of results
+    in seconds.
+  choices:
+    - text: "Check that the method fits your data and your question, and that its assumptions hold, before you use the results: they are your responsibility."
+      best: true
+    - text: "Use the table as it is: the tool chose the method."
+    - text: "Use it, but mention that a tool produced it, so any errors are the tool's."
+    - text: "Throw it away: tools can't do statistics."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to use methods
+    and data that are valid, relevant and appropriate, to be open about their assumptions, and
+    to accept full responsibility for their work, whatever tools they use.
+  sources: [asa-ethics-2022]
+  moral: A tool can run an analysis; only you can vouch for it.
+  review: draft
+  reviewed_by: ""
+
+- id: ai-011
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours."
+  choices:
+    - text: "No. The people who do and submit the work remain responsible for it, including the methods a tool chose."
+      best: true
+    - text: "Yes. The tool made the choice."
+    - text: "Yes, as long as you disclosed that you used it."
+    - text: "No, the journal is responsible for catching it."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to accept full
+    responsibility for their own work and to use appropriate methods. The ICMJE Recommendations
+    likewise say humans are responsible for submitted work that used AI-assisted technologies.
+  sources: [asa-ethics-2022, icmje-ai]
+  moral: Disclosure explains how the work was done; it doesn't hand off responsibility.
   review: draft
   reviewed_by: ""

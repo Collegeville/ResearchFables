@@ -246,6 +246,46 @@ window.RESEARCHFABLES_PREVIEW = {
     },
     {
      "id": "rf-d-0002c",
+     "qid": "fair-002",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If people feel better after starting a new treatment, the treatment worked.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Feeling better is the proof.",
+      "No. Feeling better never has anything to do with treatment.",
+      "Not necessarily. Expecting to improve can itself make people feel better, which is why fair tests compare with a control group given a placebo.",
+      "Yes, if they started feeling better within a week."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The power of suggestion can strongly affect the outcome of an experiment: a participant's expectation can matter as much as the treatment itself. A control group given a placebo lets researchers separate the effect of the treatment from the effect of taking part.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "Better than before is not the same as better than without.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 4
+  },
+  {
+   "id": "rf-d-0003",
+   "serial": 3,
+   "date": "2026-12-02",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0003a",
      "qid": "src-002",
      "kind": "choice",
      "type": "source-judgment",
@@ -279,7 +319,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "draft"
     },
     {
-     "id": "rf-d-0002d",
+     "id": "rf-d-0003b",
      "qid": "ai-002",
      "kind": "choice",
      "type": "ai-in-research",
@@ -314,20 +354,9 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Tools do not take responsibility; authors do.",
      "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 3
-  },
-  {
-   "id": "rf-d-0003",
-   "serial": 3,
-   "date": "2026-12-02",
-   "difficulty": 3,
-   "capstone": false,
-   "level": 3,
-   "parts": [
+    },
     {
-     "id": "rf-d-0003a",
+     "id": "rf-d-0003c",
      "qid": "rev-001",
      "kind": "choice",
      "type": "peer-review",
@@ -354,9 +383,20 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "A good review leaves the author knowing what to do next.",
      "review": "draft"
-    },
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0004",
+   "serial": 4,
+   "date": "2026-12-03",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
     {
-     "id": "rf-d-0003b",
+     "id": "rf-d-0004a",
      "qid": "stat-003",
      "kind": "choice",
      "type": "statistics",
@@ -385,7 +425,121 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0003c",
+     "id": "rf-d-0004b",
+     "qid": "design-002",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "An observational study can show cause and effect just as well as an experiment, if it is big enough.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A bigger observational study still compares groups that chose themselves; random assignment is what spreads the other differences evenly between groups.",
+      "Yes, as long as it runs for several years.",
+      "No. Observational studies never tell us anything useful.",
+      "Yes. Size makes up for everything."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "In an experiment, randomly assigning subjects to groups spreads the lurking variables evenly, so the only planned difference between groups is the treatment, and a difference in outcome can be traced to it. More people in an observational study shrink chance error, but not those other differences. Observational studies are still valuable for what they can show.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      },
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Size reduces chance, not confounding.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0004c",
+     "qid": "fair-003",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "In a trial of a new teaching method, the researcher decides which volunteers go into the new method and which stay with the usual one, based on who seems keenest.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Use random allocation that the researcher can't predict or influence, so the groups differ only in the teaching method.",
+      "Let the volunteers choose their own group.",
+      "Put the keenest volunteers in both groups equally, by the researcher's judgment.",
+      "Keep the researcher's choices: they know the volunteers best."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Allocation bias arises from systematic differences in how participants are assigned to groups, for example when investigators know or can predict which treatment the next participant will get. Random assignment spreads the differences between people evenly across the groups.",
+     "sources": [
+      {
+       "id": "cob-allocation-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/allocation-bias/"
+      },
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      },
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "Let chance pick the groups, not the person hoping for a result.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0005",
+   "serial": 5,
+   "date": "2026-12-04",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0005a",
+     "qid": "src-003",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "A paper posted on a preprint server has been checked through peer review.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, so preprints are never worth reading.",
+      "Yes, if it has a DOI.",
+      "No. Preprints are shared before or without peer review, and preprint servers are expected to label them as not peer reviewed.",
+      "Yes. Every server checks papers before posting them."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ICMJE Recommendations ask preprint servers to clearly identify preprints as work that has not been peer reviewed, and ask journals to state their own policies on posting and citing preprints. A preprint can be valuable early work, read with that in mind.",
+     "sources": [
+      {
+       "id": "icmje-preprints",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Early is not the same as checked.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0005b",
      "qid": "ai-003",
      "kind": "choice",
      "type": "ai-in-research",
@@ -412,20 +566,9 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Learn a tool's limits where mistakes are cheap.",
      "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0004",
-   "serial": 4,
-   "date": "2026-12-03",
-   "difficulty": 4,
-   "capstone": false,
-   "level": 4,
-   "parts": [
+    },
     {
-     "id": "rf-d-0004a",
+     "id": "rf-d-0005c",
      "qid": "rev-002",
      "kind": "choice",
      "type": "peer-review",
@@ -452,9 +595,20 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Show you understood before you suggest.",
      "review": "draft"
-    },
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0006",
+   "serial": 6,
+   "date": "2026-12-05",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
     {
-     "id": "rf-d-0004b",
+     "id": "rf-d-0006a",
      "qid": "stat-004",
      "kind": "choice",
      "type": "statistics",
@@ -483,7 +637,121 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "draft"
     },
     {
-     "id": "rf-d-0004c",
+     "id": "rf-d-0006b",
+     "qid": "design-003",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A college wants to know whether a new tutoring program raises grades, and has more students who want it than places available.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Give places to the strongest students, so the program has the best chance to succeed.",
+      "Randomly choose which of the interested students get a place, and compare their grades with the interested students who didn't.",
+      "Compare this year's grades with last year's, before the program existed.",
+      "Give places to the students who ask first, and compare them with students who never asked."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Random assignment makes the groups alike in every way except the program, so a difference in grades can be traced to the program. Letting students choose, or picking them, mixes in other differences, and comparing with another year mixes in everything else that changed.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      },
+      {
+       "id": "cob-allocation-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/allocation-bias/"
+      }
+     ],
+     "moral": "When places are limited, a fair lottery is also a good experiment.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0006c",
+     "qid": "fair-004",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "In a trial of a pill, participants in the treatment group are told they are getting the real pill, and participants in the control group are told they are getting nothing.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The trial should run for longer.",
+      "The control group should be larger.",
+      "Knowing which group they are in can change how participants feel and report results; the control group should get a placebo, and participants shouldn't know which they got.",
+      "Nothing: participants have a right to know, so this is the fairest design."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Blinding aims to reduce bias that comes from knowing which treatment, or control, a participant receives. When people know they are taking an inactive pill, the power of suggestion is no longer balanced between the groups. The Cochrane Handbook treats blinding as part of judging a trial's risk of bias.",
+     "sources": [
+      {
+       "id": "cob-lack-of-blinding",
+       "citation": "Catalogue of Bias Collaboration. \"Lack of blinding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/lack-of-blinding/"
+      },
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      },
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "What people know about their treatment can become part of the result.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0007",
+   "serial": 7,
+   "date": "2026-12-06",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0007a",
+     "qid": "src-004",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A news story reports a striking new finding, and its link goes to a preprint. You want to mention the finding in a class presentation.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Leave it out entirely: preprints are worthless.",
+      "Mention it as a preprint that has not yet been peer reviewed, and present it as an early, unconfirmed result.",
+      "Cite the news story instead of the preprint.",
+      "Present it as an established finding: it made the news."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Preprints are posted before peer review, and the ICMJE Recommendations ask that they be clearly identified as not peer reviewed. Saying so when you cite one lets your audience weigh the finding accordingly.",
+     "sources": [
+      {
+       "id": "icmje-preprints",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Pass on the status of a finding along with the finding.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0007b",
      "qid": "ai-004",
      "kind": "choice",
      "type": "ai-in-research",
@@ -510,20 +778,9 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "One success is a sample, not a verdict.",
      "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0005",
-   "serial": 5,
-   "date": "2026-12-04",
-   "difficulty": 5,
-   "capstone": false,
-   "level": 5,
-   "parts": [
+    },
     {
-     "id": "rf-d-0005a",
+     "id": "rf-d-0007c",
      "qid": "rev-003",
      "kind": "choice",
      "type": "peer-review",
@@ -550,9 +807,20 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Name the gap, then name the bridge.",
      "review": "draft"
-    },
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0008",
+   "serial": 8,
+   "date": "2026-12-07",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
     {
-     "id": "rf-d-0005b",
+     "id": "rf-d-0008a",
      "qid": "stat-005",
      "kind": "choice",
      "type": "statistics",
@@ -581,7 +849,115 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "draft"
     },
     {
-     "id": "rf-d-0005c",
+     "id": "rf-d-0008b",
+     "qid": "design-004",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "To learn what students on campus think about a new library policy, a club posts a survey on its own social media page and reports the results as \"what students think\".",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The people who saw and chose to answer may differ systematically from students as a whole, so the results may not represent them.",
+      "The survey should have had more questions.",
+      "Nothing: anyone was free to answer.",
+      "The results should be rounded to whole numbers."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Selection bias arises when the people in a study differ systematically from the population of interest. Volunteers, in particular, tend to differ from the general population, and a club's followers are not a random sample of students.",
+     "sources": [
+      {
+       "id": "cob-selection-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/selection-bias/"
+      },
+      {
+       "id": "cob-volunteer-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Volunteer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/volunteer-bias/"
+      }
+     ],
+     "moral": "Ask who answered before you ask what they said.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0008c",
+     "qid": "fair-005",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "In a study of a new therapy, the researcher who designed it also rates how much each participant improved, and knows which participants received it.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The person rating improvement should not know who received which treatment; otherwise expectations can creep into the ratings.",
+      "Only the participants who improved should be rated.",
+      "The ratings should be done faster.",
+      "Nothing: the designer knows best what improvement looks like."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Observer bias is a systematic gap between the truth and what is observed and recorded. It is a form of detection bias, and keeping outcome assessors unaware of each participant's group is one of the protections that risk-of-bias assessments look for.",
+     "sources": [
+      {
+       "id": "cob-observer-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Observer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/observer-bias/"
+      },
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "The person who measures should not know what they hope to see.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0009",
+   "serial": 9,
+   "date": "2026-12-08",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0009a",
+     "qid": "src-005",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ignore the study: all health news is wrong.",
+      "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
+      "Trust the headline: journalists check with the scientists.",
+      "Trust the university's press release, since it comes from the researchers."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
+     "sources": [
+      {
+       "id": "sumner-2014-exaggeration",
+       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+      }
+     ],
+     "moral": "Go to the source of the claim, not the story about it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0009b",
      "qid": "ai-005",
      "kind": "choice",
      "type": "ai-in-research",
@@ -608,20 +984,9 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "A precise answer can still be precisely wrong.",
      "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0006",
-   "serial": 6,
-   "date": "2026-12-05",
-   "difficulty": 6,
-   "capstone": false,
-   "level": 6,
-   "parts": [
+    },
     {
-     "id": "rf-d-0006a",
+     "id": "rf-d-0009c",
      "qid": "rev-004",
      "kind": "choice",
      "type": "peer-review",
@@ -648,9 +1013,123 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Check the argument, not just the sentences.",
      "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0010",
+   "serial": 10,
+   "date": "2026-12-09",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0010a",
+     "qid": "stat-006",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A bar chart compares two groups. One bar looks about four times as tall as the other, but the numbers printed on the bars differ by only a fifth: the vertical axis starts far above zero.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: the numbers printed on the bars are correct.",
+      "The bars should be drawn in three dimensions to show the difference better.",
+      "The picture exaggerates the difference: the size of what is drawn should be in proportion to the numbers it shows.",
+      "The chart should leave out the numbers, so the bars speak for themselves."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Edward Tufte's principle of graphical integrity is that the size of a quantity as drawn should be in proportion to the number it represents. He measures the distortion with a \"lie factor\": the size of an effect shown in the graphic divided by its size in the data. Correct numbers drawn out of proportion still mislead the eye.",
+     "sources": [
+      {
+       "id": "tufte-vdqi",
+       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+      }
+     ],
+     "moral": "Read the axis before you believe the bars.",
+     "review": "draft"
     },
     {
-     "id": "rf-d-0006b",
+     "id": "rf-d-0010b",
+     "qid": "design-005",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "A company sends a satisfaction survey to all its employees. A small share respond, and the report presents their answers as the views of the whole workforce.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The people who responded may differ in meaningful ways from those who didn't, so their answers may not speak for everyone.",
+      "The survey should have been longer, to get more detail.",
+      "Nothing: everyone had the same chance to respond.",
+      "The report should only include the most positive answers."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Non-response bias occurs when the people who don't respond differ in meaningful ways from those who do. It is a serious concern in surveys: sending the survey to everyone doesn't guarantee that the answers represent everyone.",
+     "sources": [
+      {
+       "id": "cob-non-response-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Non-response bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/non-response-bias/"
+      }
+     ],
+     "moral": "A survey sent to everyone still only hears from those who answer.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0010c",
+     "qid": "fair-006",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "It's fine to decide which outcomes to analyze after seeing the data, as long as you report the results honestly.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Looking at data after collecting it is never allowed.",
+      "Not as a test of a prediction. Preregistration sets the questions and the analysis plan before the outcomes are seen, which keeps predictions apart from explanations found afterward.",
+      "Yes, as long as the final p-value is small.",
+      "Yes. Seeing the data first shows you what's worth analyzing."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Preregistration means defining the research questions and analysis plan before observing the outcomes. It separates analyses that test predictions from those found after seeing the data. Exploring data afterward is still useful; it just needs to be labeled as exploration.",
+     "sources": [
+      {
+       "id": "nosek-2018-preregistration",
+       "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+      },
+      {
+       "id": "cob-outcome-reporting-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+      }
+     ],
+     "moral": "Say what you're looking for before you look.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0011",
+   "serial": 11,
+   "date": "2026-12-10",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0011a",
      "qid": "ai-006",
      "kind": "choice",
      "type": "ai-in-research",
@@ -680,7 +1159,105 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "draft"
     },
     {
-     "id": "rf-d-0006c",
+     "id": "rf-d-0011b",
+     "qid": "stat-007",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A chart made from accurate numbers can't be misleading.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "It can, but only if the chart uses color.",
+      "True. If the data are right, the chart is right.",
+      "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data.",
+      "True, as long as the chart has a title."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A chart can distort accurate data through scale, area or perspective. Edward Tufte's \"lie factor\" compares the size of an effect as drawn with its size in the data; anything far from one means the picture is telling a different story from the numbers.",
+     "sources": [
+      {
+       "id": "tufte-vdqi",
+       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+      }
+     ],
+     "moral": "Check the drawing against the data, not just the data.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0011c",
+     "qid": "design-006",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A study of a new vaccine enrolled healthy young adults. You are deciding whether its results apply to older people with several health conditions.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Apply the results directly: a vaccine works the same for everyone.",
+      "Assume the vaccine works even better in older people.",
+      "Ignore the study entirely: it tells you nothing.",
+      "Be cautious: the people studied differ from the group you care about, so the results may not carry over to them."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias gives this very example: participants in a vaccine trial may be healthy young adults, while the people most likely to receive it in practice may be older, with other health conditions. When study participants differ systematically from the population of interest, the results may not apply to that population.",
+     "sources": [
+      {
+       "id": "cob-selection-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/selection-bias/"
+      }
+     ],
+     "moral": "Ask whether the people studied are the people you care about.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0012",
+   "serial": 12,
+   "date": "2026-12-11",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0012a",
+     "qid": "fair-007",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If you can't find any published studies showing that a treatment fails, it probably works.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Failures would have been published.",
+      "Not necessarily. Whether a study gets published can depend on its findings, so studies showing no effect are more likely to be missing.",
+      "No. Published studies are never reliable.",
+      "Yes, if you searched more than one database."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Publication bias is when the likelihood of a study being published is affected by its findings, for example by their direction or strength. The studies that never appear distort the picture, so the evidence you can find may look more favorable than the evidence that exists.",
+     "sources": [
+      {
+       "id": "cob-publication-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/publication-bias/"
+      }
+     ],
+     "moral": "The missing studies count too.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0012b",
      "qid": "ai-007",
      "kind": "choice",
      "type": "ai-in-research",
@@ -706,6 +1283,252 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A value becomes a policy when it says what you will actually do.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0012c",
+     "qid": "stat-008",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A survey finds that students who use a particular study app earn higher grades than students who don't. A blog post concludes that the app raises grades.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The grades should have been averaged differently.",
+      "The survey should have included more students; then the conclusion would follow.",
+      "Nothing: higher grades among app users show the app works.",
+      "Students who choose the app may differ in other ways, such as motivation or time to study, so the comparison can't show that the app caused the higher grades."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "When people choose for themselves, the groups differ in more than the one thing being compared. Introductory statistics texts call the extra differences lurking variables: they can cloud the comparison, so an observed difference does not prove cause. Random assignment to groups is what spreads them evenly.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      },
+      {
+       "id": "cob-confounding",
+       "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/confounding/"
+      }
+     ],
+     "moral": "Who chose the treatment can matter as much as the treatment.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0013",
+   "serial": 13,
+   "date": "2026-12-12",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0013a",
+     "qid": "fair-008",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "Before a trial began, its registration named one main outcome. The published paper highlights a different outcome that showed a benefit, and doesn't mention the registered one.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: researchers should report whatever turned out to be interesting.",
+      "The registered outcome was probably too hard to measure, so it doesn't matter.",
+      "This looks like selective reporting: compare the paper with the registration, and treat the highlighted result with caution.",
+      "The paper should have been shorter."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A trial's outcomes should be specified before it starts. Outcome reporting bias is the selective reporting of those pre-specified outcomes in published trials, and selection of the reported result is one of the domains in the Cochrane risk-of-bias assessment.",
+     "sources": [
+      {
+       "id": "cob-outcome-reporting-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+      },
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "Check what a study promised to measure, not just what it reports.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0013b",
+     "qid": "ai-008",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "An AI summary of a study is safe to quote as long as it reads clearly.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it.",
+      "No, so AI summaries should never be read.",
+      "Yes, if you asked the tool to be accurate.",
+      "Yes. Clear writing means the summary is accurate."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A 2025 study compared AI-written summaries of scientific research with the original texts. Most of the models tested produced broader generalizations than the originals, even when asked to be accurate. The original study is the place to check how far its findings reach.",
+     "sources": [
+      {
+       "id": "peters-2025-generalization",
+       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+      }
+     ],
+     "moral": "A smooth summary can still say more than the study did.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0013c",
+     "qid": "stat-009",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "If two things rise and fall together, one must be causing the other.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Moving together is what causation means.",
+      "Not necessarily. A third factor linked to both can make them move together, suggesting a cause where there is none.",
+      "Yes, as long as the pattern holds for several years.",
+      "No. Things that move together are never causally related."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias describes confounding: a factor connected to both the exposure and the outcome can suggest an association where none exists, or hide a real one. Introductory statistics texts make the same point with lurking variables. Showing cause takes a design, such as a randomized experiment, that rules them out.",
+     "sources": [
+      {
+       "id": "cob-confounding",
+       "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/confounding/"
+      },
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "Together is not the same as because.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0014",
+   "serial": 14,
+   "date": "2026-12-13",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0014a",
+     "qid": "ai-009",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "You asked an AI tool to summarize a research paper for your report. The summary says the finding applies to \"people in general\".",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask the tool again until the wording sounds more confident.",
+      "Drop the paper from the report.",
+      "Keep it: \"people in general\" is simpler for readers.",
+      "Check the paper for who was studied, where and when, and narrow the summary to match what the paper actually supports."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "AI summaries of research have been found to generalize beyond the original findings, for example turning a result about a specific group into a statement about everyone. Checking the scope against the paper keeps the summary faithful.",
+     "sources": [
+      {
+       "id": "peters-2025-generalization",
+       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+      }
+     ],
+     "moral": "Match the claim to the people actually studied.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0014b",
+     "qid": "ai-010",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "An AI tool ran a statistical analysis of your data and produced a polished table of results in seconds.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Use it, but mention that a tool produced it, so any errors are the tool's.",
+      "Throw it away: tools can't do statistics.",
+      "Check that the method fits your data and your question, and that its assumptions hold, before you use the results: they are your responsibility.",
+      "Use the table as it is: the tool chose the method."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The American Statistical Association's ethical guidelines ask practitioners to use methods and data that are valid, relevant and appropriate, to be open about their assumptions, and to accept full responsibility for their work, whatever tools they use.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "A tool can run an analysis; only you can vouch for it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0014c",
+     "qid": "ai-011",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. The people who do and submit the work remain responsible for it, including the methods a tool chose.",
+      "Yes, as long as you disclosed that you used it.",
+      "No, the journal is responsible for catching it.",
+      "Yes. The tool made the choice."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The American Statistical Association's ethical guidelines ask practitioners to accept full responsibility for their own work and to use appropriate methods. The ICMJE Recommendations likewise say humans are responsible for submitted work that used AI-assisted technologies.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      },
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Disclosure explains how the work was done; it doesn't hand off responsibility.",
      "review": "draft"
     }
    ],
@@ -1409,6 +2232,856 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One point is a moment, not a direction.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-008",
+   "serial": 21,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-008",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "An AI summary of a study is safe to quote as long as it reads clearly.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it.",
+    "No, so AI summaries should never be read.",
+    "Yes, if you asked the tool to be accurate.",
+    "Yes. Clear writing means the summary is accurate."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "A 2025 study compared AI-written summaries of scientific research with the original texts. Most of the models tested produced broader generalizations than the originals, even when asked to be accurate. The original study is the place to check how far its findings reach.",
+   "sources": [
+    {
+     "id": "peters-2025-generalization",
+     "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+    }
+   ],
+   "moral": "A smooth summary can still say more than the study did.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-009",
+   "serial": 22,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-009",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "You asked an AI tool to summarize a research paper for your report. The summary says the finding applies to \"people in general\".",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask the tool again until the wording sounds more confident.",
+    "Drop the paper from the report.",
+    "Keep it: \"people in general\" is simpler for readers.",
+    "Check the paper for who was studied, where and when, and narrow the summary to match what the paper actually supports."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "AI summaries of research have been found to generalize beyond the original findings, for example turning a result about a specific group into a statement about everyone. Checking the scope against the paper keeps the summary faithful.",
+   "sources": [
+    {
+     "id": "peters-2025-generalization",
+     "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+    }
+   ],
+   "moral": "Match the claim to the people actually studied.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-010",
+   "serial": 23,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-010",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "An AI tool ran a statistical analysis of your data and produced a polished table of results in seconds.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Use it, but mention that a tool produced it, so any errors are the tool's.",
+    "Throw it away: tools can't do statistics.",
+    "Check that the method fits your data and your question, and that its assumptions hold, before you use the results: they are your responsibility.",
+    "Use the table as it is: the tool chose the method."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The American Statistical Association's ethical guidelines ask practitioners to use methods and data that are valid, relevant and appropriate, to be open about their assumptions, and to accept full responsibility for their work, whatever tools they use.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "A tool can run an analysis; only you can vouch for it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-011",
+   "serial": 24,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-011",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. The people who do and submit the work remain responsible for it, including the methods a tool chose.",
+    "Yes, as long as you disclosed that you used it.",
+    "No, the journal is responsible for catching it.",
+    "Yes. The tool made the choice."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The American Statistical Association's ethical guidelines ask practitioners to accept full responsibility for their own work and to use appropriate methods. The ICMJE Recommendations likewise say humans are responsible for submitted work that used AI-assisted technologies.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    },
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Disclosure explains how the work was done; it doesn't hand off responsibility.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-002",
+   "serial": 25,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-002",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "An observational study can show cause and effect just as well as an experiment, if it is big enough.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. A bigger observational study still compares groups that chose themselves; random assignment is what spreads the other differences evenly between groups.",
+    "Yes, as long as it runs for several years.",
+    "No. Observational studies never tell us anything useful.",
+    "Yes. Size makes up for everything."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "In an experiment, randomly assigning subjects to groups spreads the lurking variables evenly, so the only planned difference between groups is the treatment, and a difference in outcome can be traced to it. More people in an observational study shrink chance error, but not those other differences. Observational studies are still valuable for what they can show.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Size reduces chance, not confounding.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-003",
+   "serial": 26,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-003",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "A college wants to know whether a new tutoring program raises grades, and has more students who want it than places available.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Give places to the strongest students, so the program has the best chance to succeed.",
+    "Randomly choose which of the interested students get a place, and compare their grades with the interested students who didn't.",
+    "Compare this year's grades with last year's, before the program existed.",
+    "Give places to the students who ask first, and compare them with students who never asked."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Random assignment makes the groups alike in every way except the program, so a difference in grades can be traced to the program. Letting students choose, or picking them, mixes in other differences, and comparing with another year mixes in everything else that changed.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "id": "cob-allocation-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/allocation-bias/"
+    }
+   ],
+   "moral": "When places are limited, a fair lottery is also a good experiment.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-004",
+   "serial": 27,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-004",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "To learn what students on campus think about a new library policy, a club posts a survey on its own social media page and reports the results as \"what students think\".",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The people who saw and chose to answer may differ systematically from students as a whole, so the results may not represent them.",
+    "The survey should have had more questions.",
+    "Nothing: anyone was free to answer.",
+    "The results should be rounded to whole numbers."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Selection bias arises when the people in a study differ systematically from the population of interest. Volunteers, in particular, tend to differ from the general population, and a club's followers are not a random sample of students.",
+   "sources": [
+    {
+     "id": "cob-selection-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/selection-bias/"
+    },
+    {
+     "id": "cob-volunteer-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Volunteer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/volunteer-bias/"
+    }
+   ],
+   "moral": "Ask who answered before you ask what they said.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-005",
+   "serial": 28,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-005",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "A company sends a satisfaction survey to all its employees. A small share respond, and the report presents their answers as the views of the whole workforce.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The people who responded may differ in meaningful ways from those who didn't, so their answers may not speak for everyone.",
+    "The survey should have been longer, to get more detail.",
+    "Nothing: everyone had the same chance to respond.",
+    "The report should only include the most positive answers."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Non-response bias occurs when the people who don't respond differ in meaningful ways from those who do. It is a serious concern in surveys: sending the survey to everyone doesn't guarantee that the answers represent everyone.",
+   "sources": [
+    {
+     "id": "cob-non-response-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Non-response bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/non-response-bias/"
+    }
+   ],
+   "moral": "A survey sent to everyone still only hears from those who answer.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-006",
+   "serial": 29,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-006",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "A study of a new vaccine enrolled healthy young adults. You are deciding whether its results apply to older people with several health conditions.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Apply the results directly: a vaccine works the same for everyone.",
+    "Assume the vaccine works even better in older people.",
+    "Ignore the study entirely: it tells you nothing.",
+    "Be cautious: the people studied differ from the group you care about, so the results may not carry over to them."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias gives this very example: participants in a vaccine trial may be healthy young adults, while the people most likely to receive it in practice may be older, with other health conditions. When study participants differ systematically from the population of interest, the results may not apply to that population.",
+   "sources": [
+    {
+     "id": "cob-selection-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/selection-bias/"
+    }
+   ],
+   "moral": "Ask whether the people studied are the people you care about.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-002",
+   "serial": 30,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-002",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If people feel better after starting a new treatment, the treatment worked.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Feeling better is the proof.",
+    "No. Feeling better never has anything to do with treatment.",
+    "Not necessarily. Expecting to improve can itself make people feel better, which is why fair tests compare with a control group given a placebo.",
+    "Yes, if they started feeling better within a week."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The power of suggestion can strongly affect the outcome of an experiment: a participant's expectation can matter as much as the treatment itself. A control group given a placebo lets researchers separate the effect of the treatment from the effect of taking part.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "Better than before is not the same as better than without.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-003",
+   "serial": 31,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-003",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "In a trial of a new teaching method, the researcher decides which volunteers go into the new method and which stay with the usual one, based on who seems keenest.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Use random allocation that the researcher can't predict or influence, so the groups differ only in the teaching method.",
+    "Let the volunteers choose their own group.",
+    "Put the keenest volunteers in both groups equally, by the researcher's judgment.",
+    "Keep the researcher's choices: they know the volunteers best."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Allocation bias arises from systematic differences in how participants are assigned to groups, for example when investigators know or can predict which treatment the next participant will get. Random assignment spreads the differences between people evenly across the groups.",
+   "sources": [
+    {
+     "id": "cob-allocation-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/allocation-bias/"
+    },
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "Let chance pick the groups, not the person hoping for a result.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-004",
+   "serial": 32,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-004",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "In a trial of a pill, participants in the treatment group are told they are getting the real pill, and participants in the control group are told they are getting nothing.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The trial should run for longer.",
+    "The control group should be larger.",
+    "Knowing which group they are in can change how participants feel and report results; the control group should get a placebo, and participants shouldn't know which they got.",
+    "Nothing: participants have a right to know, so this is the fairest design."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Blinding aims to reduce bias that comes from knowing which treatment, or control, a participant receives. When people know they are taking an inactive pill, the power of suggestion is no longer balanced between the groups. The Cochrane Handbook treats blinding as part of judging a trial's risk of bias.",
+   "sources": [
+    {
+     "id": "cob-lack-of-blinding",
+     "citation": "Catalogue of Bias Collaboration. \"Lack of blinding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/lack-of-blinding/"
+    },
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "What people know about their treatment can become part of the result.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-005",
+   "serial": 33,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-005",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "In a study of a new therapy, the researcher who designed it also rates how much each participant improved, and knows which participants received it.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The person rating improvement should not know who received which treatment; otherwise expectations can creep into the ratings.",
+    "Only the participants who improved should be rated.",
+    "The ratings should be done faster.",
+    "Nothing: the designer knows best what improvement looks like."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Observer bias is a systematic gap between the truth and what is observed and recorded. It is a form of detection bias, and keeping outcome assessors unaware of each participant's group is one of the protections that risk-of-bias assessments look for.",
+   "sources": [
+    {
+     "id": "cob-observer-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Observer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/observer-bias/"
+    },
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "The person who measures should not know what they hope to see.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-006",
+   "serial": 34,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-006",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "It's fine to decide which outcomes to analyze after seeing the data, as long as you report the results honestly.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Looking at data after collecting it is never allowed.",
+    "Not as a test of a prediction. Preregistration sets the questions and the analysis plan before the outcomes are seen, which keeps predictions apart from explanations found afterward.",
+    "Yes, as long as the final p-value is small.",
+    "Yes. Seeing the data first shows you what's worth analyzing."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Preregistration means defining the research questions and analysis plan before observing the outcomes. It separates analyses that test predictions from those found after seeing the data. Exploring data afterward is still useful; it just needs to be labeled as exploration.",
+   "sources": [
+    {
+     "id": "nosek-2018-preregistration",
+     "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+    },
+    {
+     "id": "cob-outcome-reporting-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+    }
+   ],
+   "moral": "Say what you're looking for before you look.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-007",
+   "serial": 35,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-007",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If you can't find any published studies showing that a treatment fails, it probably works.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Failures would have been published.",
+    "Not necessarily. Whether a study gets published can depend on its findings, so studies showing no effect are more likely to be missing.",
+    "No. Published studies are never reliable.",
+    "Yes, if you searched more than one database."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Publication bias is when the likelihood of a study being published is affected by its findings, for example by their direction or strength. The studies that never appear distort the picture, so the evidence you can find may look more favorable than the evidence that exists.",
+   "sources": [
+    {
+     "id": "cob-publication-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/publication-bias/"
+    }
+   ],
+   "moral": "The missing studies count too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-008",
+   "serial": 36,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-008",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "Before a trial began, its registration named one main outcome. The published paper highlights a different outcome that showed a benefit, and doesn't mention the registered one.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: researchers should report whatever turned out to be interesting.",
+    "The registered outcome was probably too hard to measure, so it doesn't matter.",
+    "This looks like selective reporting: compare the paper with the registration, and treat the highlighted result with caution.",
+    "The paper should have been shorter."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A trial's outcomes should be specified before it starts. Outcome reporting bias is the selective reporting of those pre-specified outcomes in published trials, and selection of the reported result is one of the domains in the Cochrane risk-of-bias assessment.",
+   "sources": [
+    {
+     "id": "cob-outcome-reporting-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+    },
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "Check what a study promised to measure, not just what it reports.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-003",
+   "serial": 37,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-003",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "A paper posted on a preprint server has been checked through peer review.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, so preprints are never worth reading.",
+    "Yes, if it has a DOI.",
+    "No. Preprints are shared before or without peer review, and preprint servers are expected to label them as not peer reviewed.",
+    "Yes. Every server checks papers before posting them."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ICMJE Recommendations ask preprint servers to clearly identify preprints as work that has not been peer reviewed, and ask journals to state their own policies on posting and citing preprints. A preprint can be valuable early work, read with that in mind.",
+   "sources": [
+    {
+     "id": "icmje-preprints",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Early is not the same as checked.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-004",
+   "serial": 38,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-004",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A news story reports a striking new finding, and its link goes to a preprint. You want to mention the finding in a class presentation.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Leave it out entirely: preprints are worthless.",
+    "Mention it as a preprint that has not yet been peer reviewed, and present it as an early, unconfirmed result.",
+    "Cite the news story instead of the preprint.",
+    "Present it as an established finding: it made the news."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Preprints are posted before peer review, and the ICMJE Recommendations ask that they be clearly identified as not peer reviewed. Saying so when you cite one lets your audience weigh the finding accordingly.",
+   "sources": [
+    {
+     "id": "icmje-preprints",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Pass on the status of a finding along with the finding.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-005",
+   "serial": 39,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-005",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ignore the study: all health news is wrong.",
+    "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
+    "Trust the headline: journalists check with the scientists.",
+    "Trust the university's press release, since it comes from the researchers."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
+   "sources": [
+    {
+     "id": "sumner-2014-exaggeration",
+     "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+    }
+   ],
+   "moral": "Go to the source of the claim, not the story about it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-006",
+   "serial": 40,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-006",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A bar chart compares two groups. One bar looks about four times as tall as the other, but the numbers printed on the bars differ by only a fifth: the vertical axis starts far above zero.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: the numbers printed on the bars are correct.",
+    "The bars should be drawn in three dimensions to show the difference better.",
+    "The picture exaggerates the difference: the size of what is drawn should be in proportion to the numbers it shows.",
+    "The chart should leave out the numbers, so the bars speak for themselves."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Edward Tufte's principle of graphical integrity is that the size of a quantity as drawn should be in proportion to the number it represents. He measures the distortion with a \"lie factor\": the size of an effect shown in the graphic divided by its size in the data. Correct numbers drawn out of proportion still mislead the eye.",
+   "sources": [
+    {
+     "id": "tufte-vdqi",
+     "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+     "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+    }
+   ],
+   "moral": "Read the axis before you believe the bars.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-007",
+   "serial": 41,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-007",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A chart made from accurate numbers can't be misleading.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "It can, but only if the chart uses color.",
+    "True. If the data are right, the chart is right.",
+    "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data.",
+    "True, as long as the chart has a title."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A chart can distort accurate data through scale, area or perspective. Edward Tufte's \"lie factor\" compares the size of an effect as drawn with its size in the data; anything far from one means the picture is telling a different story from the numbers.",
+   "sources": [
+    {
+     "id": "tufte-vdqi",
+     "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+     "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+    }
+   ],
+   "moral": "Check the drawing against the data, not just the data.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-008",
+   "serial": 42,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-008",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A survey finds that students who use a particular study app earn higher grades than students who don't. A blog post concludes that the app raises grades.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The grades should have been averaged differently.",
+    "The survey should have included more students; then the conclusion would follow.",
+    "Nothing: higher grades among app users show the app works.",
+    "Students who choose the app may differ in other ways, such as motivation or time to study, so the comparison can't show that the app caused the higher grades."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "When people choose for themselves, the groups differ in more than the one thing being compared. Introductory statistics texts call the extra differences lurking variables: they can cloud the comparison, so an observed difference does not prove cause. Random assignment to groups is what spreads them evenly.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "id": "cob-confounding",
+     "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/confounding/"
+    }
+   ],
+   "moral": "Who chose the treatment can matter as much as the treatment.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-009",
+   "serial": 43,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-009",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "If two things rise and fall together, one must be causing the other.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Moving together is what causation means.",
+    "Not necessarily. A third factor linked to both can make them move together, suggesting a cause where there is none.",
+    "Yes, as long as the pattern holds for several years.",
+    "No. Things that move together are never causally related."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias describes confounding: a factor connected to both the exposure and the outcome can suggest an association where none exists, or hide a real one. Introductory statistics texts make the same point with lurking variables. Showing cause takes a design, such as a randomized experiment, that rules them out.",
+   "sources": [
+    {
+     "id": "cob-confounding",
+     "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/confounding/"
+    },
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "Together is not the same as because.",
    "review": "draft",
    "puzzleVersion": 1
   }

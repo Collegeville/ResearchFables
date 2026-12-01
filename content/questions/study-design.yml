@@ -128,3 +128,113 @@
   moral: Ask whether the people studied are the people you care about.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 drafts (2026-12-01), for Mike's review.
+
+- id: design-007
+  type: study-design
+  style: assumption-check
+  prompt: "People who volunteer for a health study are a fair picture of everyone."
+  choices:
+    - text: "No. Volunteers tend to differ from people who don't volunteer, for example by being healthier or more health-conscious, so results may not carry over to everyone."
+      best: true
+    - text: "Yes. Anyone can volunteer, so volunteers represent everyone."
+    - text: "Yes, if there are enough of them."
+    - text: "No. Volunteers are usually sicker than everyone else, so they make treatments look worse."
+  research_shows: >
+    The Catalogue of Bias describes volunteer bias: people who choose to take part in a study often
+    differ in systematic ways from those who don't, for instance in health, education or interest in
+    the topic. A large number of volunteers doesn't fix this, because the difference lies in who
+    chooses to come forward.
+  sources: [cob-volunteer-bias]
+  moral: Who chooses to take part shapes what a study can say about everyone else.
+  review: draft
+  reviewed_by: ""
+
+- id: design-008
+  type: study-design
+  style: scene
+  prompt: >
+    An observational study finds that people who drink a lot of coffee have higher rates of lung
+    disease than people who drink little. You are asked what this shows.
+  choices:
+    - text: "Look first for a confounder, such as smoking, that might be linked both to drinking coffee and to lung disease."
+      best: true
+    - text: "Coffee damages the lungs, since the link is clear."
+    - text: "Nothing, since observational studies can never be useful."
+    - text: "Lung disease makes people drink more coffee."
+  research_shows: >
+    The Catalogue of Bias describes confounding: a third factor linked to both the exposure and the
+    outcome can create, hide or distort an apparent link between them. OpenStax calls such a factor
+    a lurking variable. Observational studies can still be valuable, but they need to measure and
+    account for likely confounders before suggesting a cause.
+  sources: [cob-confounding, openstax-stats-1-4]
+  moral: Before blaming the coffee, ask what else coffee drinkers have in common.
+  review: draft
+  reviewed_by: ""
+
+- id: design-009
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    To test a new textbook, a school gives it to one class and the old textbook to another. The two
+    classes have different teachers. The class with the new textbook scores higher.
+  choices:
+    - text: "The teacher changes along with the textbook, so the study can't tell which one made the difference."
+      best: true
+    - text: "Nothing: the class with the new book scored higher."
+    - text: "The study should have used three classes instead of two."
+    - text: "The tests should have been harder."
+  research_shows: >
+    OpenStax's section on experimental design explains that a lurking variable, here the teacher,
+    can make it impossible to tell whether the treatment caused the difference. Randomly assigning
+    students to the textbooks, and keeping other conditions such as the teacher the same, is how an
+    experiment separates the treatment's effect from everything else.
+  sources: [openstax-stats-1-4, cob-confounding]
+  moral: If two things change at once, you can't credit either one.
+  review: draft
+  reviewed_by: ""
+
+- id: design-010
+  type: study-design
+  style: assumption-check
+  prompt: "Assigning people to groups at random is mostly about fairness to the participants, not about the results."
+  choices:
+    - text: "No. Random assignment tends to balance the groups on factors, known and unknown, that could affect the outcome, so a difference can be credited to the treatment."
+      best: true
+    - text: "Yes. It only makes sure everyone has the same chance of getting the new treatment."
+    - text: "Yes. A careful researcher can balance the groups just as well by choosing."
+    - text: "No. Random assignment guarantees the groups are identical."
+  research_shows: >
+    OpenStax explains that random assignment of subjects to treatments is what lets an experiment
+    attribute differences in the response to the treatment. The Catalogue of Bias describes
+    allocation bias: when people, rather than chance, decide who gets which treatment, the groups
+    can differ in ways that affect the results. Randomization balances groups on average; it does
+    not make them identical.
+  sources: [openstax-stats-1-4, cob-allocation-bias]
+  moral: Chance balances what you can't see; choosing doesn't.
+  review: draft
+  reviewed_by: ""
+
+- id: design-011
+  type: study-design
+  style: scene
+  prompt: >
+    A student wants to study how classmates' sleep affects their grades, and plans to start
+    collecting their information next week without telling them it is for a study, so they won't
+    change their habits.
+  choices:
+    - text: "Get the study approved by the institution's review board first, and get participants' informed consent before collecting their information."
+      best: true
+    - text: "Go ahead, since telling people would spoil the results."
+    - text: "Go ahead, but keep the names private."
+    - text: "Ask a teacher for permission instead of the classmates."
+  research_shows: >
+    OpenStax's section on experimental design and ethics explains that research with people needs
+    the informed consent of participants and review by an institutional review board, which checks
+    that risks are reasonable and that participants are protected. Keeping data private matters,
+    but it does not replace consent and review.
+  sources: [openstax-stats-1-4]
+  moral: People in a study have the right to know they are in it.
+  review: draft
+  reviewed_by: ""

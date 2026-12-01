@@ -286,117 +286,6 @@ window.RESEARCHFABLES_BANK = {
    "parts": [
     {
      "id": "rf-d-0003a",
-     "qid": "src-002",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "spot-the-flaw",
-     "label": "Source Judgment",
-     "lead": "The study",
-     "prompt": "An abstract says a new method gives \"a significant improvement\" over the standard one, and gives no numbers.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "Dismiss the paper: an abstract without numbers means there are no results.",
-      "Cite it as a major advance.",
-      "Look in the results for the actual numbers before judging the claim: \"significant\" alone does not tell you how big the improvement is.",
-      "Accept it: \"significant\" means the improvement was tested and is large."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "A strong abstract states its results in numbers a reader can evaluate, not vague qualifiers such as \"very\" or \"significant\". And in the statistical sense, significance does not measure the size of an effect or its importance, so the numbers are what let you judge the claim.",
-     "sources": [
-      {
-       "id": "corpus-abstracts",
-       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
-      },
-      {
-       "id": "asa-2016",
-       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
-       "url": "https://doi.org/10.1080/00031305.2016.1154108"
-      }
-     ],
-     "moral": "Ask \"by how much?\" whenever you read \"significant\".",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0003b",
-     "qid": "ai-002",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "assumption-check",
-     "label": "AI in Research",
-     "lead": "Common belief",
-     "prompt": "An AI tool that did most of the analysis can be listed as a co-author.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "No. Major editor and publisher policies, such as ICMJE and COPE, say AI tools cannot be authors. Authors should disclose how they used AI and remain responsible for the work.",
-      "No, and since it is not an author, its use does not need to be mentioned.",
-      "Yes, if it did most of the work.",
-      "Yes, as long as its use is disclosed."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "The ICMJE Recommendations say AI tools such as chatbots should not be listed as authors, because they cannot be responsible for the accuracy, integrity and originality of the work. Authors should disclose whether and how they used AI, and the people who submit the work remain responsible for it. COPE's position statement on authorship and AI tools takes the same position on authorship and disclosure.",
-     "note": "Individual journals word their policies differently, so check the instructions of the journal you are writing for. The policies above were checked on the date shown with each source.",
-     "sources": [
-      {
-       "id": "icmje-ai",
-       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
-       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
-       "checked": "2026-11-30"
-      },
-      {
-       "id": "cope-ai-2023",
-       "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
-       "url": "https://publicationethics.org/cope-position-statements/ai-author",
-       "checked": "2026-11-30"
-      }
-     ],
-     "moral": "Tools do not take responsibility; authors do.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0003c",
-     "qid": "rev-001",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "assumption-check",
-     "label": "Peer Review",
-     "lead": "Common belief",
-     "prompt": "The main job of a peer review is to deliver a verdict on whether the paper is good.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "No. A review should only list the typos.",
-      "Not mainly. A review is feedback to help the author improve the work, so it should give them something they can act on.",
-      "Yes, and the shorter the verdict, the better.",
-      "Yes. The editor needs a clear score, and nothing else."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "An article review is feedback to help an author improve their work before it is shared or published, whether it comes from a colleague, a program committee, or a journal reviewer. The goal is not to render a verdict but to give the author something they can act on.",
-     "sources": [
-      {
-       "id": "corpus-effective-reviews",
-       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
-      }
-     ],
-     "moral": "A good review leaves the author knowing what to do next.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0004",
-   "serial": 4,
-   "date": "2026-12-03",
-   "difficulty": 4,
-   "capstone": false,
-   "level": 4,
-   "parts": [
-    {
-     "id": "rf-d-0004a",
      "qid": "stat-003",
      "kind": "choice",
      "type": "statistics",
@@ -425,7 +314,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0004b",
+     "id": "rf-d-0003b",
      "qid": "design-002",
      "kind": "choice",
      "type": "study-design",
@@ -459,7 +348,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0004c",
+     "id": "rf-d-0003c",
      "qid": "fair-003",
      "kind": "choice",
      "type": "fair-studies",
@@ -498,7 +387,118 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0004",
+   "serial": 4,
+   "date": "2026-12-03",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0004a",
+     "qid": "src-002",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "spot-the-flaw",
+     "label": "Source Judgment",
+     "lead": "The study",
+     "prompt": "An abstract says a new method gives \"a significant improvement\" over the standard one, and gives no numbers.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Dismiss the paper: an abstract without numbers means there are no results.",
+      "Cite it as a major advance.",
+      "Look in the results for the actual numbers before judging the claim: \"significant\" alone does not tell you how big the improvement is.",
+      "Accept it: \"significant\" means the improvement was tested and is large."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A strong abstract states its results in numbers a reader can evaluate, not vague qualifiers such as \"very\" or \"significant\". And in the statistical sense, significance does not measure the size of an effect or its importance, so the numbers are what let you judge the claim.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      },
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "Ask \"by how much?\" whenever you read \"significant\".",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0004b",
+     "qid": "ai-002",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "An AI tool that did most of the analysis can be listed as a co-author.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Major editor and publisher policies, such as ICMJE and COPE, say AI tools cannot be authors. Authors should disclose how they used AI and remain responsible for the work.",
+      "No, and since it is not an author, its use does not need to be mentioned.",
+      "Yes, if it did most of the work.",
+      "Yes, as long as its use is disclosed."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The ICMJE Recommendations say AI tools such as chatbots should not be listed as authors, because they cannot be responsible for the accuracy, integrity and originality of the work. Authors should disclose whether and how they used AI, and the people who submit the work remain responsible for it. COPE's position statement on authorship and AI tools takes the same position on authorship and disclosure.",
+     "note": "Individual journals word their policies differently, so check the instructions of the journal you are writing for. The policies above were checked on the date shown with each source.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      },
+      {
+       "id": "cope-ai-2023",
+       "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
+       "url": "https://publicationethics.org/cope-position-statements/ai-author",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Tools do not take responsibility; authors do.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0004c",
+     "qid": "rev-001",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "The main job of a peer review is to deliver a verdict on whether the paper is good.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A review should only list the typos.",
+      "Not mainly. A review is feedback to help the author improve the work, so it should give them something they can act on.",
+      "Yes, and the shorter the verdict, the better.",
+      "Yes. The editor needs a clear score, and nothing else."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "An article review is feedback to help an author improve their work before it is shared or published, whether it comes from a colleague, a program committee, or a journal reviewer. The goal is not to render a verdict but to give the author something they can act on.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "A good review leaves the author knowing what to do next.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0005",
@@ -510,105 +510,6 @@ window.RESEARCHFABLES_BANK = {
    "parts": [
     {
      "id": "rf-d-0005a",
-     "qid": "src-003",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "assumption-check",
-     "label": "Source Judgment",
-     "lead": "Common belief",
-     "prompt": "A paper posted on a preprint server has been checked through peer review.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "No, so preprints are never worth reading.",
-      "Yes, if it has a DOI.",
-      "No. Preprints are shared before or without peer review, and preprint servers are expected to label them as not peer reviewed.",
-      "Yes. Every server checks papers before posting them."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "The ICMJE Recommendations ask preprint servers to clearly identify preprints as work that has not been peer reviewed, and ask journals to state their own policies on posting and citing preprints. A preprint can be valuable early work, read with that in mind.",
-     "sources": [
-      {
-       "id": "icmje-preprints",
-       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
-       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
-       "checked": "2026-11-30"
-      }
-     ],
-     "moral": "Early is not the same as checked.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0005b",
-     "qid": "ai-003",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "scene",
-     "label": "AI in Research",
-     "lead": "The situation",
-     "prompt": "A graduate student is about to start relying on a new AI coding tool to build the software for their thesis project.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Try the tool on a small version of the thesis project itself.",
-      "Start straight away on the real project, and learn the tool as they go.",
-      "Avoid the tool until someone else has proved it works.",
-      "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "Before a new tool has to carry real work, run it through a small, self-contained challenge with a clear, checkable answer, early enough to change course if the tool turns out to be a poor fit. A small version of the real project is not a good test: it should be separate enough that a bad result costs nothing real.",
-     "sources": [
-      {
-       "id": "corpus-benchmarking",
-       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
-      }
-     ],
-     "moral": "Learn a tool's limits where mistakes are cheap.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0005c",
-     "qid": "rev-002",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "assumption-check",
-     "label": "Peer Review",
-     "lead": "Common belief",
-     "prompt": "Opening a review with a summary of the paper wastes the author's time.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "Yes, unless the paper is very long.",
-      "No, because the summary is the place to list every flaw.",
-      "Yes. The author already knows what they wrote.",
-      "No. A short summary shows the author you understood the work, and if you misunderstood something, it makes that visible to you both."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "A good review starts with a one- or two-paragraph summary of the paper. It shows the author you read and understood it, and if you misread something, the summary reveals that to both of you. Without it, the author cannot tell whether to trust the rest of your feedback.",
-     "sources": [
-      {
-       "id": "corpus-effective-reviews",
-       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
-      }
-     ],
-     "moral": "Show you understood before you suggest.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0006",
-   "serial": 6,
-   "date": "2026-12-05",
-   "difficulty": 6,
-   "capstone": false,
-   "level": 6,
-   "parts": [
-    {
-     "id": "rf-d-0006a",
      "qid": "stat-004",
      "kind": "choice",
      "type": "statistics",
@@ -637,7 +538,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0006b",
+     "id": "rf-d-0005b",
      "qid": "design-003",
      "kind": "choice",
      "type": "study-design",
@@ -671,7 +572,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0006c",
+     "id": "rf-d-0005c",
      "qid": "fair-004",
      "kind": "choice",
      "type": "fair-studies",
@@ -710,7 +611,106 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0006",
+   "serial": 6,
+   "date": "2026-12-05",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0006a",
+     "qid": "src-003",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "A paper posted on a preprint server has been checked through peer review.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, so preprints are never worth reading.",
+      "Yes, if it has a DOI.",
+      "No. Preprints are shared before or without peer review, and preprint servers are expected to label them as not peer reviewed.",
+      "Yes. Every server checks papers before posting them."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ICMJE Recommendations ask preprint servers to clearly identify preprints as work that has not been peer reviewed, and ask journals to state their own policies on posting and citing preprints. A preprint can be valuable early work, read with that in mind.",
+     "sources": [
+      {
+       "id": "icmje-preprints",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Early is not the same as checked.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0006b",
+     "qid": "ai-003",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "A graduate student is about to start relying on a new AI coding tool to build the software for their thesis project.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Try the tool on a small version of the thesis project itself.",
+      "Start straight away on the real project, and learn the tool as they go.",
+      "Avoid the tool until someone else has proved it works.",
+      "First try the tool on a small, separate task with an answer that can be checked, to learn what it does well and badly before the real project depends on it."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Before a new tool has to carry real work, run it through a small, self-contained challenge with a clear, checkable answer, early enough to change course if the tool turns out to be a poor fit. A small version of the real project is not a good test: it should be separate enough that a bad result costs nothing real.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "Learn a tool's limits where mistakes are cheap.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0006c",
+     "qid": "rev-002",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "Opening a review with a summary of the paper wastes the author's time.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, unless the paper is very long.",
+      "No, because the summary is the place to list every flaw.",
+      "Yes. The author already knows what they wrote.",
+      "No. A short summary shows the author you understood the work, and if you misunderstood something, it makes that visible to you both."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A good review starts with a one- or two-paragraph summary of the paper. It shows the author you read and understood it, and if you misread something, the summary reveals that to both of you. Without it, the author cannot tell whether to trust the rest of your feedback.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Show you understood before you suggest.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0007",
@@ -722,105 +722,6 @@ window.RESEARCHFABLES_BANK = {
    "parts": [
     {
      "id": "rf-d-0007a",
-     "qid": "src-004",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "scene",
-     "label": "Source Judgment",
-     "lead": "The situation",
-     "prompt": "A news story reports a striking new finding, and its link goes to a preprint. You want to mention the finding in a class presentation.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Leave it out entirely: preprints are worthless.",
-      "Mention it as a preprint that has not yet been peer reviewed, and present it as an early, unconfirmed result.",
-      "Cite the news story instead of the preprint.",
-      "Present it as an established finding: it made the news."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "Preprints are posted before peer review, and the ICMJE Recommendations ask that they be clearly identified as not peer reviewed. Saying so when you cite one lets your audience weigh the finding accordingly.",
-     "sources": [
-      {
-       "id": "icmje-preprints",
-       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
-       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
-       "checked": "2026-11-30"
-      }
-     ],
-     "moral": "Pass on the status of a finding along with the finding.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0007b",
-     "qid": "ai-004",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "assumption-check",
-     "label": "AI in Research",
-     "lead": "Common belief",
-     "prompt": "If a new tool does well on one test task, you can trust it on the real project.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails.",
-      "Yes. One success shows the tool works.",
-      "No. Tests on small tasks tell you nothing about a tool.",
-      "Yes, as long as the test task was hard."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "Treating a single run as conclusive is a common mistake when trying out a new tool. The value of a test task comes from using the tool enough to notice its failure modes, not from one lucky result, and a small test with a checkable answer is still well worth doing.",
-     "sources": [
-      {
-       "id": "corpus-benchmarking",
-       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
-      }
-     ],
-     "moral": "One success is a sample, not a verdict.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0007c",
-     "qid": "rev-003",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "scene",
-     "label": "Peer Review",
-     "lead": "The situation",
-     "prompt": "Reviewing a colleague's draft, you notice that its evaluation leaves out an important kind of case.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Say what adding that case would let readers judge, so the author knows exactly what to do next.",
-      "Say nothing: finding gaps is the author's job.",
-      "Write \"The evaluation is weak.\"",
-      "Recommend rejecting the draft."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "The skill in a review is turning an observed weakness into a positive, actionable statement: not \"this section is weak\" but \"this section would be stronger if it addressed this case, because then readers could judge whether the result holds more widely.\"",
-     "sources": [
-      {
-       "id": "corpus-effective-reviews",
-       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
-      }
-     ],
-     "moral": "Name the gap, then name the bridge.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0008",
-   "serial": 8,
-   "date": "2026-12-07",
-   "difficulty": 1,
-   "capstone": false,
-   "level": 1,
-   "parts": [
-    {
-     "id": "rf-d-0008a",
      "qid": "stat-005",
      "kind": "choice",
      "type": "statistics",
@@ -849,7 +750,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0008b",
+     "id": "rf-d-0007b",
      "qid": "design-004",
      "kind": "choice",
      "type": "study-design",
@@ -883,7 +784,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0008c",
+     "id": "rf-d-0007c",
      "qid": "fair-005",
      "kind": "choice",
      "type": "fair-studies",
@@ -917,7 +818,106 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0008",
+   "serial": 8,
+   "date": "2026-12-07",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0008a",
+     "qid": "src-004",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A news story reports a striking new finding, and its link goes to a preprint. You want to mention the finding in a class presentation.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Leave it out entirely: preprints are worthless.",
+      "Mention it as a preprint that has not yet been peer reviewed, and present it as an early, unconfirmed result.",
+      "Cite the news story instead of the preprint.",
+      "Present it as an established finding: it made the news."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Preprints are posted before peer review, and the ICMJE Recommendations ask that they be clearly identified as not peer reviewed. Saying so when you cite one lets your audience weigh the finding accordingly.",
+     "sources": [
+      {
+       "id": "icmje-preprints",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations, Section III.D.3, \"Preprints.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Pass on the status of a finding along with the finding.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0008b",
+     "qid": "ai-004",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If a new tool does well on one test task, you can trust it on the real project.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Not yet. One good result can be luck; what builds judgment is using the tool enough to see how it fails.",
+      "Yes. One success shows the tool works.",
+      "No. Tests on small tasks tell you nothing about a tool.",
+      "Yes, as long as the test task was hard."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Treating a single run as conclusive is a common mistake when trying out a new tool. The value of a test task comes from using the tool enough to notice its failure modes, not from one lucky result, and a small test with a checkable answer is still well worth doing.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "One success is a sample, not a verdict.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0008c",
+     "qid": "rev-003",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "Reviewing a colleague's draft, you notice that its evaluation leaves out an important kind of case.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Say what adding that case would let readers judge, so the author knows exactly what to do next.",
+      "Say nothing: finding gaps is the author's job.",
+      "Write \"The evaluation is weak.\"",
+      "Recommend rejecting the draft."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The skill in a review is turning an observed weakness into a positive, actionable statement: not \"this section is weak\" but \"this section would be stronger if it addressed this case, because then readers could judge whether the result holds more widely.\"",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Name the gap, then name the bridge.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0009",
@@ -929,104 +929,6 @@ window.RESEARCHFABLES_BANK = {
    "parts": [
     {
      "id": "rf-d-0009a",
-     "qid": "src-005",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "scene",
-     "label": "Source Judgment",
-     "lead": "The situation",
-     "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Ignore the study: all health news is wrong.",
-      "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
-      "Trust the headline: journalists check with the scientists.",
-      "Trust the university's press release, since it comes from the researchers."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
-     "sources": [
-      {
-       "id": "sumner-2014-exaggeration",
-       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
-      }
-     ],
-     "moral": "Go to the source of the claim, not the story about it.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0009b",
-     "qid": "ai-005",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "spot-the-flaw",
-     "label": "AI in Research",
-     "lead": "The study",
-     "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "Report it: thousands of games is plenty of data.",
-      "Run even more games, to make the estimate more precise.",
-      "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
-      "Report it, but round it down to look more reasonable."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
-     "sources": [
-      {
-       "id": "corpus-benchmarking",
-       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
-      }
-     ],
-     "moral": "A precise answer can still be precisely wrong.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0009c",
-     "qid": "rev-004",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "spot-the-flaw",
-     "label": "Peer Review",
-     "lead": "The study",
-     "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "It should have been shorter.",
-      "It should have rewritten the paper for the author.",
-      "Nothing: clear wording is all a review needs to check.",
-      "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
-     "sources": [
-      {
-       "id": "corpus-effective-reviews",
-       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
-      }
-     ],
-     "moral": "Check the argument, not just the sentences.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0010",
-   "serial": 10,
-   "date": "2026-12-09",
-   "difficulty": 3,
-   "capstone": false,
-   "level": 3,
-   "parts": [
-    {
-     "id": "rf-d-0010a",
      "qid": "stat-006",
      "kind": "choice",
      "type": "statistics",
@@ -1055,7 +957,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0010b",
+     "id": "rf-d-0009b",
      "qid": "design-005",
      "kind": "choice",
      "type": "study-design",
@@ -1084,7 +986,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0010c",
+     "id": "rf-d-0009c",
      "qid": "fair-006",
      "kind": "choice",
      "type": "fair-studies",
@@ -1118,7 +1020,105 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0010",
+   "serial": 10,
+   "date": "2026-12-09",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0010a",
+     "qid": "src-005",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ignore the study: all health news is wrong.",
+      "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
+      "Trust the headline: journalists check with the scientists.",
+      "Trust the university's press release, since it comes from the researchers."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
+     "sources": [
+      {
+       "id": "sumner-2014-exaggeration",
+       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+      }
+     ],
+     "moral": "Go to the source of the claim, not the story about it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0010b",
+     "qid": "ai-005",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Report it: thousands of games is plenty of data.",
+      "Run even more games, to make the estimate more precise.",
+      "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
+      "Report it, but round it down to look more reasonable."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "A precise answer can still be precisely wrong.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0010c",
+     "qid": "rev-004",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should have been shorter.",
+      "It should have rewritten the paper for the author.",
+      "Nothing: clear wording is all a review needs to check.",
+      "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Check the argument, not just the sentences.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0011",
@@ -1130,6 +1130,104 @@ window.RESEARCHFABLES_BANK = {
    "parts": [
     {
      "id": "rf-d-0011a",
+     "qid": "stat-007",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A chart made from accurate numbers can't be misleading.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "It can, but only if the chart uses color.",
+      "True. If the data are right, the chart is right.",
+      "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data.",
+      "True, as long as the chart has a title."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A chart can distort accurate data through scale, area or perspective. Edward Tufte's \"lie factor\" compares the size of an effect as drawn with its size in the data; anything far from one means the picture is telling a different story from the numbers.",
+     "sources": [
+      {
+       "id": "tufte-vdqi",
+       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+      }
+     ],
+     "moral": "Check the drawing against the data, not just the data.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0011b",
+     "qid": "design-006",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A study of a new vaccine enrolled healthy young adults. You are deciding whether its results apply to older people with several health conditions.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Apply the results directly: a vaccine works the same for everyone.",
+      "Assume the vaccine works even better in older people.",
+      "Ignore the study entirely: it tells you nothing.",
+      "Be cautious: the people studied differ from the group you care about, so the results may not carry over to them."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias gives this very example: participants in a vaccine trial may be healthy young adults, while the people most likely to receive it in practice may be older, with other health conditions. When study participants differ systematically from the population of interest, the results may not apply to that population.",
+     "sources": [
+      {
+       "id": "cob-selection-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/selection-bias/"
+      }
+     ],
+     "moral": "Ask whether the people studied are the people you care about.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0011c",
+     "qid": "fair-007",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If you can't find any published studies showing that a treatment fails, it probably works.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Failures would have been published.",
+      "Not necessarily. Whether a study gets published can depend on its findings, so studies showing no effect are more likely to be missing.",
+      "No. Published studies are never reliable.",
+      "Yes, if you searched more than one database."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Publication bias is when the likelihood of a study being published is affected by its findings, for example by their direction or strength. The studies that never appear distort the picture, so the evidence you can find may look more favorable than the evidence that exists.",
+     "sources": [
+      {
+       "id": "cob-publication-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/publication-bias/"
+      }
+     ],
+     "moral": "The missing studies count too.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0012",
+   "serial": 12,
+   "date": "2026-12-11",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0012a",
      "qid": "ai-006",
      "kind": "choice",
      "type": "ai-in-research",
@@ -1159,134 +1257,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0011b",
-     "qid": "stat-007",
-     "kind": "choice",
-     "type": "statistics",
-     "style": "assumption-check",
-     "label": "Statistics",
-     "lead": "Common belief",
-     "prompt": "A chart made from accurate numbers can't be misleading.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "It can, but only if the chart uses color.",
-      "True. If the data are right, the chart is right.",
-      "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data.",
-      "True, as long as the chart has a title."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "A chart can distort accurate data through scale, area or perspective. Edward Tufte's \"lie factor\" compares the size of an effect as drawn with its size in the data; anything far from one means the picture is telling a different story from the numbers.",
-     "sources": [
-      {
-       "id": "tufte-vdqi",
-       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
-       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
-      }
-     ],
-     "moral": "Check the drawing against the data, not just the data.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0011c",
-     "qid": "design-006",
-     "kind": "choice",
-     "type": "study-design",
-     "style": "scene",
-     "label": "Study Design",
-     "lead": "The situation",
-     "prompt": "A study of a new vaccine enrolled healthy young adults. You are deciding whether its results apply to older people with several health conditions.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Apply the results directly: a vaccine works the same for everyone.",
-      "Assume the vaccine works even better in older people.",
-      "Ignore the study entirely: it tells you nothing.",
-      "Be cautious: the people studied differ from the group you care about, so the results may not carry over to them."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "The Catalogue of Bias gives this very example: participants in a vaccine trial may be healthy young adults, while the people most likely to receive it in practice may be older, with other health conditions. When study participants differ systematically from the population of interest, the results may not apply to that population.",
-     "sources": [
-      {
-       "id": "cob-selection-bias",
-       "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
-       "url": "https://catalogofbias.org/biases/selection-bias/"
-      }
-     ],
-     "moral": "Ask whether the people studied are the people you care about.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0012",
-   "serial": 12,
-   "date": "2026-12-11",
-   "difficulty": 5,
-   "capstone": false,
-   "level": 5,
-   "parts": [
-    {
-     "id": "rf-d-0012a",
-     "qid": "fair-007",
-     "kind": "choice",
-     "type": "fair-studies",
-     "style": "assumption-check",
-     "label": "Fair Studies",
-     "lead": "Common belief",
-     "prompt": "If you can't find any published studies showing that a treatment fails, it probably works.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "Yes. Failures would have been published.",
-      "Not necessarily. Whether a study gets published can depend on its findings, so studies showing no effect are more likely to be missing.",
-      "No. Published studies are never reliable.",
-      "Yes, if you searched more than one database."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "Publication bias is when the likelihood of a study being published is affected by its findings, for example by their direction or strength. The studies that never appear distort the picture, so the evidence you can find may look more favorable than the evidence that exists.",
-     "sources": [
-      {
-       "id": "cob-publication-bias",
-       "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
-       "url": "https://catalogofbias.org/biases/publication-bias/"
-      }
-     ],
-     "moral": "The missing studies count too.",
-     "review": "reviewed"
-    },
-    {
      "id": "rf-d-0012b",
-     "qid": "ai-007",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "assumption-check",
-     "label": "AI in Research",
-     "lead": "Common belief",
-     "prompt": "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "Yes, as long as your school or workplace has its own policy.",
-      "Yes. Honesty covers everything a policy needs.",
-      "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it.",
-      "No. The only safe policy is never to use AI at all."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "Answering every policy question with some version of \"I'll be honest\" or \"I'll be careful\" gives a value statement with no practice attached. A personal AI policy answers five questions with specific practices: transparency, boundaries, verification, privacy, and disclosure. It is also worth revisiting as tools and your own judgment change.",
-     "sources": [
-      {
-       "id": "corpus-ai-usage-policy",
-       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
-      }
-     ],
-     "moral": "A value becomes a policy when it says what you will actually do.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0012c",
      "qid": "stat-008",
      "kind": "choice",
      "type": "statistics",
@@ -1318,20 +1289,9 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Who chose the treatment can matter as much as the treatment.",
      "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0013",
-   "serial": 13,
-   "date": "2026-12-12",
-   "difficulty": 6,
-   "capstone": false,
-   "level": 6,
-   "parts": [
+    },
     {
-     "id": "rf-d-0013a",
+     "id": "rf-d-0012c",
      "qid": "fair-008",
      "kind": "choice",
      "type": "fair-studies",
@@ -1363,38 +1323,49 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Check what a study promised to measure, not just what it reports.",
      "review": "reviewed"
-    },
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0013",
+   "serial": 13,
+   "date": "2026-12-12",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
     {
-     "id": "rf-d-0013b",
-     "qid": "ai-008",
+     "id": "rf-d-0013a",
+     "qid": "ai-007",
      "kind": "choice",
      "type": "ai-in-research",
      "style": "assumption-check",
      "label": "AI in Research",
      "lead": "Common belief",
-     "prompt": "An AI summary of a study is safe to quote as long as it reads clearly.",
+     "prompt": "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy.",
      "ask": "Which statement matches what the research or standard says?",
      "choices": [
-      "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it.",
-      "No, so AI summaries should never be read.",
-      "Yes, if you asked the tool to be accurate.",
-      "Yes. Clear writing means the summary is accurate."
+      "Yes, as long as your school or workplace has its own policy.",
+      "Yes. Honesty covers everything a policy needs.",
+      "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it.",
+      "No. The only safe policy is never to use AI at all."
      ],
-     "answer": 0,
+     "answer": 2,
      "maxAttempts": 2,
-     "researchShows": "A 2025 study compared AI-written summaries of scientific research with the original texts. Most of the models tested produced broader generalizations than the originals, even when asked to be accurate. The original study is the place to check how far its findings reach.",
+     "researchShows": "Answering every policy question with some version of \"I'll be honest\" or \"I'll be careful\" gives a value statement with no practice attached. A personal AI policy answers five questions with specific practices: transparency, boundaries, verification, privacy, and disclosure. It is also worth revisiting as tools and your own judgment change.",
      "sources": [
       {
-       "id": "peters-2025-generalization",
-       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+       "id": "corpus-ai-usage-policy",
+       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
       }
      ],
-     "moral": "A smooth summary can still say more than the study did.",
+     "moral": "A value becomes a policy when it says what you will actually do.",
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0013c",
+     "id": "rf-d-0013b",
      "qid": "stat-009",
      "kind": "choice",
      "type": "statistics",
@@ -1426,9 +1397,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Together is not the same as because.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0013c",
+     "qid": "ai-008",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "An AI summary of a study is safe to quote as long as it reads clearly.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. AI summaries have been found to make broader claims than the original studies, so check the summary against the study before quoting it.",
+      "No, so AI summaries should never be read.",
+      "Yes, if you asked the tool to be accurate.",
+      "Yes. Clear writing means the summary is accurate."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A 2025 study compared AI-written summaries of scientific research with the original texts. Most of the models tested produced broader generalizations than the originals, even when asked to be accurate. The original study is the place to check how far its findings reach.",
+     "sources": [
+      {
+       "id": "peters-2025-generalization",
+       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+      }
+     ],
+     "moral": "A smooth summary can still say more than the study did.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0014",

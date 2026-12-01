@@ -78,3 +78,50 @@
   moral: Check the argument, not just the sentences.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 drafts (2026-12-01), for Mike's review.
+
+- id: rev-005
+  type: peer-review
+  style: scene
+  also: [fair-studies]
+  prompt: >
+    You are reviewing the report of a randomized trial. The paper reports several outcomes and
+    gives a trial registration number.
+  choices:
+    - text: "Compare the outcomes in the paper with those named in the registration, and ask the authors to explain any that were added, dropped or changed."
+      best: true
+    - text: "Skip the registration, since the paper is what is being reviewed."
+    - text: "Check only that the registration number is in the right format."
+    - text: "Ask the authors to remove any outcome that didn't show a benefit."
+  research_shows: >
+    CONSORT asks trial reports to give the trial registration and to report important changes made
+    after the trial began, including any outcomes or analyses that were not prespecified. The Catalogue of Bias describes
+    outcome reporting bias: results are reported or left out depending on what they show. Checking
+    the paper against the registration is one of the few ways a reviewer can catch it.
+  sources: [consort-2025, cob-outcome-reporting-bias]
+  moral: Check what was promised against what was reported.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-006
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A trial report you are reviewing gives results for 180 participants. It never says how many
+    were randomized, or whether anyone dropped out.
+  choices:
+    - text: "Ask for the flow of participants: how many were randomized to each group, how many were lost and why, and how many were analyzed."
+      best: true
+    - text: "Nothing: 180 participants is plenty."
+    - text: "Ask the authors to recruit more participants."
+    - text: "Assume no one dropped out, since none are mentioned."
+  research_shows: >
+    CONSORT asks every trial report to show the flow of participants through the phases of the
+    trial, usually in a diagram, and to say who was included in each analysis and how missing data
+    were handled. Without it, readers can't tell whether dropouts might have biased the
+    comparison.
+  sources: [consort-2025]
+  moral: Ask where everyone went, not just how many are left.
+  review: draft
+  reviewed_by: ""

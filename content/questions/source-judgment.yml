@@ -109,3 +109,109 @@
   moral: Go to the source of the claim, not the story about it.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 drafts (2026-12-01), for Mike's review.
+
+- id: src-006
+  type: source-judgment
+  style: scene
+  prompt: >
+    You get a flattering email inviting you to publish in a new journal that covers every field of
+    science. It promises a decision within days and asks for a fee once your paper is accepted.
+  choices:
+    - text: "Be cautious: check what the journal says about its editors and peer review, whether that information is accurate, and how open it is about its practices."
+      best: true
+    - text: "Accept, since a fast decision saves time."
+    - text: "Accept, since a journal that charges a fee must be well funded."
+    - text: "Ignore all journal invitations, since every one is a scam."
+  research_shows: >
+    A consensus definition, reached by researchers, publishers and librarians and published in
+    Nature, describes predatory journals as putting self-interest ahead of scholarship. Their signs
+    include false or misleading information, departures from good editorial and publishing
+    practice, a lack of transparency, and aggressive, indiscriminate requests for submissions.
+  sources: [predatory-2019]
+  moral: Flattery and speed are not peer review.
+  review: draft
+  reviewed_by: ""
+
+- id: src-007
+  type: source-judgment
+  style: assumption-check
+  prompt: "A journal that charges authors a fee to publish must be predatory."
+  choices:
+    - text: "No. Many legitimate open-access journals charge fees; what marks a predatory journal is misleading information, poor editorial practice, a lack of transparency and aggressive solicitation."
+      best: true
+    - text: "Yes. Real journals never charge authors."
+    - text: "Yes, if the fee is more than a few hundred dollars."
+    - text: "No. A journal that charges a fee is always peer reviewed."
+  research_shows: >
+    The consensus definition published in Nature describes predatory journals by their behavior:
+    false or misleading information, deviation from best editorial and publishing practice, a lack
+    of transparency, and aggressive, indiscriminate solicitation. Charging a publication fee is
+    common among legitimate open-access journals and is not, by itself, one of the signs.
+  sources: [predatory-2019]
+  moral: Judge a journal by how it behaves, not by whether it charges.
+  review: draft
+  reviewed_by: ""
+
+- id: src-008
+  type: source-judgment
+  style: assumption-check
+  prompt: "When a news story exaggerates a study, the exaggeration usually starts with the journalist."
+  choices:
+    - text: "No. A study of health news found that exaggeration often already appears in the press release from the researchers' own institution."
+      best: true
+    - text: "Yes. Press releases are written by the researchers, so they are always accurate."
+    - text: "Yes. Journalists add exaggeration to make stories more exciting."
+    - text: "No. Exaggeration usually comes from readers sharing the story."
+  research_shows: >
+    Sumner and colleagues compared academic press releases with the studies behind them and the
+    news stories that followed. When news stories exaggerated, for example by giving advice the
+    study didn't support or by claiming cause from a correlation, the exaggeration was often
+    already in the press release. Press releases with exaggeration did not get noticeably more news
+    coverage.
+  sources: [sumner-2014-exaggeration]
+  moral: Check the study, not just the story or the press release.
+  review: draft
+  reviewed_by: ""
+
+- id: src-009
+  type: source-judgment
+  style: scene
+  prompt: >
+    A university press release says a new study shows a common food "improves memory". When you
+    read the paper, you find the study was done in mice.
+  choices:
+    - text: "Describe it as a finding in mice: results in animals often don't carry over to people, and the paper itself doesn't show a benefit in humans."
+      best: true
+    - text: "Repeat the press release, since the university wrote it."
+    - text: "Describe it as a finding in people, since mice are used because they are similar to people."
+    - text: "Ignore the study, since animal research is never useful."
+  research_shows: >
+    Sumner and colleagues found that one common kind of exaggeration in press releases and news is
+    drawing conclusions about people from research in animals or cells. Animal studies are useful
+    steps in research, but a claim about people needs evidence from people.
+  sources: [sumner-2014-exaggeration]
+  moral: Ask who, or what, the study was done on.
+  review: draft
+  reviewed_by: ""
+
+- id: src-010
+  type: source-judgment
+  style: assumption-check
+  prompt: "Posting a paper as a preprint means a journal will refuse to publish it later."
+  choices:
+    - text: "Not necessarily. Journals set their own preprint policies, so check the journal's policy, and tell the journal about the preprint, with its link, when you submit."
+      best: true
+    - text: "Yes. Every journal treats a preprint as already published."
+    - text: "No, and there's no need to mention the preprint to the journal."
+    - text: "Yes, unless the preprint is deleted first."
+  research_shows: >
+    The ICMJE recommendations on overlapping publications discuss preprints: journals should make
+    their preprint policies clear, and authors should tell the journal when a submitted paper has
+    been posted as a preprint and give its link. A journal can still consider a paper that was
+    posted as a preprint, though the preprint may affect its interest in the work.
+  sources: [icmje-preprints]
+  moral: Check the journal's policy, and be open about the preprint.
+  review: draft
+  reviewed_by: ""

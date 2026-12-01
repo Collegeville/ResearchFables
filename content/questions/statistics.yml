@@ -215,7 +215,7 @@
     The ASA statement on p-values says that a relatively large p-value does not imply evidence in
     favor of the null hypothesis: many other hypotheses may be equally or more consistent with the
     data. A study that is small or noisy can produce a large p-value even when an effect exists.
-  sources: [asa-2016]
+  sources: [asa-2016, greenland-2016]
   moral: Not finding an effect is not the same as finding no effect.
   review: reviewed
   reviewed_by: MAH
@@ -237,7 +237,7 @@
     sample size or the measurement precision is high enough. A small p-value says the data are hard
     to square with a model of no difference; it does not say the difference is big enough to
     matter. That is a separate question about the size of the effect.
-  sources: [asa-2016]
+  sources: [asa-2016, greenland-2016]
   moral: Huge samples make tiny differences significant; ask how big the difference is.
   review: reviewed
   reviewed_by: MAH
@@ -281,7 +281,7 @@
     p-values, sometimes called data dredging or p-hacking, makes the reported p-values essentially
     uninterpretable. The ASA's ethical guidelines also ask practitioners to report the methods they
     used and not to select results to reach a predetermined conclusion.
-  sources: [asa-2016, asa-ethics-2022]
+  sources: [asa-2016, asa-ethics-2022, greenland-2016]
   moral: Count the analyses you tried, not just the one you kept.
   review: reviewed
   reviewed_by: MAH
@@ -367,7 +367,7 @@
     the data with the model being tested, provided the assumptions behind the p-value hold. That
     incompatibility can cast doubt on the model or on its assumptions; other explanations besides
     the researcher's own hypothesis may still fit the data.
-  sources: [asa-2016]
+  sources: [asa-2016, greenland-2016]
   moral: Ruling out one model doesn't prove your favorite one.
   review: reviewed
   reviewed_by: MAH
@@ -390,7 +390,7 @@
     the number of hypotheses explored, all analyses conducted, and all p-values computed. Checking
     repeatedly and stopping at a favorable moment gives chance many tries to produce a small
     p-value, and readers can't allow for that if it isn't reported.
-  sources: [asa-2016]
+  sources: [asa-2016, greenland-2016]
   moral: When you stopped collecting is part of the result.
   review: reviewed
   reviewed_by: MAH
@@ -474,5 +474,227 @@
     your own is not.
   sources: [asa-ethics-2022]
   moral: Build on others' work, and say whose work it was.
+  review: reviewed
+  reviewed_by: MAH
+
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: Greenland et al. 2016
+# and Rougier et al. 2014.
+
+- id: stat-023
+  type: statistics
+  style: assumption-check
+  prompt: "A 95% confidence interval has a 95% chance of containing the true value."
+  choices:
+    - text: "No. The 95% describes the method: over many studies, intervals made this way would contain the true value 95% of the time. Any one interval either contains it or doesn't."
+      best: true
+    - text: "Yes. That is what 95% confidence means."
+    - text: "Yes, if the study was randomized."
+    - text: "No. It means 95% of the data fall inside the interval."
+  research_shows: >
+    Greenland and colleagues list this among the common misinterpretations of confidence intervals.
+    The 95% refers to how often the method would capture the true value if it were used again and
+    again with valid assumptions, not to the probability that one particular interval is right.
+  sources: [greenland-2016]
+  moral: The confidence belongs to the method, not to one interval.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-024
+  type: statistics
+  style: assumption-check
+  prompt: "If the 95% confidence intervals for two groups overlap, the difference between the groups can't be statistically significant."
+  choices:
+    - text: "No. Two intervals can overlap while the difference between the groups is still significant; the difference needs its own test or interval."
+      best: true
+    - text: "Yes. Overlap always means no significant difference."
+    - text: "Yes, if the overlap is more than a little."
+    - text: "No. Overlapping intervals always mean a significant difference."
+  research_shows: >
+    Greenland and colleagues explain that overlapping confidence intervals for two groups do not
+    show that the difference between them is non-significant. Judging a difference by eye from two
+    separate intervals is a common mistake; the difference has its own estimate and interval.
+  sources: [greenland-2016]
+  moral: Test the difference, not the overlap.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-025
+  type: statistics
+  style: assumption-check
+  prompt: "If you reject a hypothesis because p is below 0.05, there is a 5% chance you are wrong."
+  choices:
+    - text: "No. The 0.05 cutoff controls how often you would wrongly reject a true hypothesis over many tests; it isn't the chance that this particular rejection is a mistake."
+      best: true
+    - text: "Yes. That is what the 0.05 cutoff means."
+    - text: "Yes, if the study was large."
+    - text: "No. The chance you are wrong is exactly the p-value."
+  research_shows: >
+    Greenland and colleagues list this as a misinterpretation. The 5% describes how often the
+    testing procedure would wrongly reject a true hypothesis if used over and over; it does not
+    refer to your single use of the test.
+  sources: [greenland-2016]
+  moral: The error rate belongs to the procedure, not to one decision.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-026
+  type: statistics
+  style: scene
+  prompt: >
+    A study finds no significant difference between two treatments. The estimated difference is 5
+    points, with a 95% confidence interval from -1 to 11 points. A difference of 8 points would
+    matter to patients.
+  choices:
+    - text: "The study doesn't show the treatments are the same: the interval includes differences large enough to matter, as well as no difference."
+      best: true
+    - text: "The treatments are the same, since the result isn't significant."
+    - text: "The new treatment is better by 5 points, since that is the estimate."
+    - text: "The study is useless, since the interval includes zero."
+  research_shows: >
+    Greenland and colleagues explain that a confidence interval shows a range of effect sizes that
+    are reasonably compatible with the data. An interval that includes zero but also includes
+    important effects means the study can't tell them apart: it is not evidence of no effect.
+  sources: [greenland-2016]
+  moral: Read the whole interval, not just whether it touches zero.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-027
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A results table reports each comparison only as "p < 0.05" or "NS" (not significant), with no
+    exact p-values, effect sizes or confidence intervals.
+  choices:
+    - text: "Reporting only which side of 0.05 each result fell on throws away information; give the estimated effects with their confidence intervals, and the exact p-values."
+      best: true
+    - text: "Nothing: readers only need to know which results were significant."
+    - text: "The table should use 0.01 instead of 0.05."
+    - text: "The non-significant results should be removed."
+  research_shows: >
+    Greenland and colleagues list reporting P values as inequalities, such as "p < 0.05", as a
+    misinterpretation of good practice. A p of 0.049 and one of 0.0001 are very different, and
+    neither says how big the effect was. Estimates with confidence intervals tell readers far more.
+  sources: [greenland-2016]
+  moral: Significant or not is the least informative way to report a result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-028
+  type: statistics
+  style: assumption-check
+  prompt: "If several studies of the same question all find non-significant results, together they are evidence against the effect."
+  choices:
+    - text: "No. Several studies that each fall short of significance can, when combined, show a clear effect, especially if they point the same way."
+      best: true
+    - text: "Yes. Each study found nothing, so together they found nothing."
+    - text: "Yes, if there are at least three studies."
+    - text: "No. Non-significant studies should never be combined."
+  research_shows: >
+    Greenland and colleagues explain that a set of non-significant results does not add up to
+    evidence of no effect. If the studies' estimates mostly point the same way, combining them can
+    give a precise estimate that shows an effect none of them could show alone.
+  sources: [greenland-2016]
+  moral: Small studies can add up to a clear answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-029
+  type: statistics
+  style: scene
+  prompt: >
+    A study finds no significant effect. The authors calculate the study's power after the fact,
+    using the effect they observed, and conclude that the study simply lacked power.
+  choices:
+    - text: "Look at the confidence interval instead: power calculated from the observed effect adds nothing new, while the interval shows which effects the data still allow."
+      best: true
+    - text: "Accept the conclusion, since low power explains everything."
+    - text: "Conclude there is no effect, since the study was powered after the fact."
+    - text: "Recalculate power until it is high enough."
+  research_shows: >
+    Greenland and colleagues explain that power describes a study before it is run. Power computed
+    afterward from the observed effect is just another way of restating the p-value, and it can
+    mislead. A confidence interval is the better guide to what the study can and can't rule out.
+  sources: [greenland-2016]
+  moral: After the study, ask what the interval rules out, not what the power was.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-030
+  type: statistics
+  style: assumption-check
+  prompt: "The default settings in charting software are a safe choice for a figure in a paper."
+  choices:
+    - text: "No. Defaults are made for no one in particular; adjust each figure so it shows its message clearly to its audience."
+      best: true
+    - text: "Yes. Software makers choose the best settings."
+    - text: "Yes, as long as the data are correct."
+    - text: "No. Charting software should never be used for papers."
+  research_shows: >
+    Rougier and colleagues' "Ten Simple Rules for Better Figures" includes not trusting the
+    defaults: default settings are a compromise for every possible use, so a good figure usually
+    needs its scales, labels, line widths and colors chosen for its own purpose.
+  sources: [rougier-2014-figures]
+  moral: Defaults fit everyone a little and your figure not at all.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-031
+  type: statistics
+  style: scene
+  prompt: >
+    You are preparing a figure for a report. It looks clear to you, and you plan to put it in
+    without a caption to save space.
+  choices:
+    - text: "Write a caption that explains what the figure shows and how to read it; readers often look at figures before, or instead of, the text."
+      best: true
+    - text: "Leave it without a caption, since the figure is clear."
+    - text: "Put the explanation only in the main text."
+    - text: "Add a title with the figure's file name."
+  research_shows: >
+    One of Rougier and colleagues' rules for better figures is that captions are not optional. The
+    caption is where readers learn what they are looking at and how to read the figure.
+  sources: [rougier-2014-figures]
+  moral: A figure without a caption leaves readers guessing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-032
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A bar chart compares four numbers. To look impressive, it adds 3D bars, a shaded background,
+    gridlines in bright colors, and a picture behind the bars.
+  choices:
+    - text: "The decoration distracts from the four numbers and can distort them; remove anything that doesn't help the reader understand the data."
+      best: true
+    - text: "Nothing: decoration makes readers pay attention."
+    - text: "It needs more colors to tell the bars apart."
+    - text: "It should be a pie chart instead."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include avoiding chartjunk: decoration that
+    adds nothing to the data. Their rule against misleading the reader also warns against 3D
+    charts for comparing quantities, since they make values harder to read accurately.
+  sources: [rougier-2014-figures]
+  moral: Every mark on a chart should help show the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-033
+  type: statistics
+  style: assumption-check
+  prompt: "Using as many different colors as possible makes a figure easier to read."
+  choices:
+    - text: "No. Color works best when it is used on purpose, to separate or highlight what matters; too many colors make a figure harder to read."
+      best: true
+    - text: "Yes. More colors give the reader more information."
+    - text: "Yes, especially bright ones."
+    - text: "No. Scientific figures should never use color."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include using color effectively: color should
+    carry meaning, such as marking groups or drawing the eye to the main result. Colors chosen only
+    for variety compete for attention and hide the message.
+  sources: [rougier-2014-figures]
+  moral: Use color to say something.
   review: reviewed
   reviewed_by: MAH

@@ -344,3 +344,223 @@
   moral: More answers from the same people isn't a better picture of everyone.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: STROBE 2007, Sandve et
+# al. 2013, Wilson et al. 2017.
+
+- id: design-017
+  type: study-design
+  style: assumption-check
+  prompt: "A report of an observational study doesn't need to say how its participants were chosen."
+  choices:
+    - text: "No. Readers need to know who was eligible and how participants were selected, to judge who the results apply to."
+      best: true
+    - text: "Yes. The results are what matter."
+    - text: "Yes, if the study is large."
+    - text: "No, but only randomized trials need to say how many took part."
+  research_shows: >
+    The STROBE statement, a reporting guideline for observational studies, asks reports to give the
+    eligibility criteria and the sources and methods of selecting participants. Without them,
+    readers can't tell whether the people studied resemble the people they care about.
+  sources: [strobe-2007]
+  moral: Who was studied decides who the results describe.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-018
+  type: study-design
+  style: assumption-check
+  prompt: "A study that ticks every item on a reporting checklist such as STROBE must be a good study."
+  choices:
+    - text: "No. A reporting checklist makes sure a study is described clearly and completely; it isn't a score of how well the study was done."
+      best: true
+    - text: "Yes. The checklist is a measure of quality."
+    - text: "Yes, if the checklist was published with the paper."
+    - text: "No. Reporting checklists are only paperwork."
+  research_shows: >
+    The STROBE statement says it is a guide to reporting observational studies, not a tool for
+    judging their quality. A complete report lets readers judge the study's strengths and
+    weaknesses for themselves; a weak study can be reported very clearly.
+  sources: [strobe-2007]
+  moral: Clear reporting shows the flaws; it doesn't remove them.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-019
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    An observational study reports results only for the participants who had complete data. It
+    doesn't say how many were left out, or why.
+  choices:
+    - text: "The report should say how many participants had missing data and how missing data were handled, since those left out may differ from those who remained."
+      best: true
+    - text: "Nothing: participants with missing data can't be analyzed anyway."
+    - text: "The study should have guessed the missing values without saying so."
+    - text: "The study should have enrolled more participants."
+  research_shows: >
+    STROBE asks observational study reports to give the number of participants with missing data
+    for each variable and to explain how missing data were addressed. Dropping incomplete records
+    quietly can change who the results describe.
+  sources: [strobe-2007]
+  moral: Say who is missing, not just who is left.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-020
+  type: study-design
+  style: scene
+  prompt: >
+    An observational study reports an "adjusted" link between a habit and a health outcome, but
+    doesn't say what it adjusted for or what the unadjusted result was.
+  choices:
+    - text: "Look for which confounders were adjusted for, and for the unadjusted estimate alongside the adjusted one; without them you can't judge the result."
+      best: true
+    - text: "Trust it, since adjusted results are always correct."
+    - text: "Ignore it, since adjustment always hides the truth."
+    - text: "Use the adjusted result, since the authors chose the right adjustments."
+  research_shows: >
+    STROBE asks reports to give unadjusted estimates and, where relevant, confounder-adjusted
+    estimates with their precision, and to make clear which confounders were adjusted for and why.
+    Seeing both lets readers tell how much the adjustment changed the picture.
+  sources: [strobe-2007]
+  moral: An adjusted result means little until you know what it was adjusted for.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-021
+  type: study-design
+  style: scene
+  prompt: >
+    Before analyzing a dataset, a student fixes a few odd-looking values by hand in a spreadsheet,
+    and keeps no record of what was changed.
+  choices:
+    - text: "Make every change in a script, or at least record it, so anyone can see and repeat exactly how the data got from raw to analyzed."
+      best: true
+    - text: "Fine, as long as the changes look reasonable."
+    - text: "Fine, since the odd values were probably errors."
+    - text: "Delete the odd rows instead, since that needs no record."
+  research_shows: >
+    Sandve and colleagues' "Ten Simple Rules for Reproducible Computational Research" include
+    keeping track of how every result was produced and avoiding manual data manipulation steps.
+    Unrecorded hand edits can't be checked or repeated, even by the person who made them.
+  sources: [sandve-2013-reproducible]
+  moral: If you can't repeat a change, no one can check it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-022
+  type: study-design
+  style: assumption-check
+  prompt: "Results from a simulation that uses random numbers can't be reproduced exactly."
+  choices:
+    - text: "No. Recording the random seed lets the same random numbers, and so the same results, be produced again."
+      best: true
+    - text: "Yes. Random means it can never be repeated."
+    - text: "Yes, so there's no point saving the code."
+    - text: "No, but only if the simulation is run on the same day."
+  research_shows: >
+    One of Sandve and colleagues' rules for reproducible computational research is to record the
+    random number seeds used in analyses that include randomness. With the seed, the exact same
+    results can be produced again and checked.
+  sources: [sandve-2013-reproducible]
+  moral: Save the seed and chance becomes repeatable.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-023
+  type: study-design
+  style: assumption-check
+  prompt: "Once a figure is finished, the data behind it don't need to be kept."
+  choices:
+    - text: "No. Keep the data behind each plot, so the figure can be checked, redrawn or examined more closely later."
+      best: true
+    - text: "Yes. The figure shows everything."
+    - text: "Yes, if the figure is in a paper."
+    - text: "No, but only the raw data, never the processed numbers."
+  research_shows: >
+    Sandve and colleagues recommend always storing the raw data behind plots, so that a figure can
+    be regenerated or its details inspected without rerunning the whole analysis. A picture alone
+    can't be checked.
+  sources: [sandve-2013-reproducible]
+  moral: Keep the numbers, not just the picture.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-024
+  type: study-design
+  style: assumption-check
+  prompt: "Version control is only worth it for large software projects, not for the scripts in a research project."
+  choices:
+    - text: "No. Keeping research scripts under version control records what changed and when, and lets you get back the exact code behind any result."
+      best: true
+    - text: "Yes. Small scripts don't change enough to need it."
+    - text: "Yes, since the final version is all that matters."
+    - text: "No, but only code that other people will use."
+  research_shows: >
+    Sandve and colleagues recommend version control for all custom scripts, and Wilson and
+    colleagues' "Good enough practices in scientific computing" also recommend tracking changes to
+    a project's code. Without it, matching a result to the code that produced it can be impossible.
+  sources: [sandve-2013-reproducible, wilson-2017-good-enough]
+  moral: Know which version of the code made which result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-025
+  type: study-design
+  style: assumption-check
+  prompt: "It's fine to clean raw data in place, overwriting the original file, to save space."
+  choices:
+    - text: "No. Keep the raw data exactly as they came, and save cleaned versions separately, so you can always go back and redo the cleaning."
+      best: true
+    - text: "Yes. The cleaned data are the useful version."
+    - text: "Yes, if a backup is made sometime later."
+    - text: "No. Raw data should never be cleaned."
+  research_shows: >
+    Wilson and colleagues' "Good enough practices in scientific computing" recommend saving raw
+    data as originally received and never modifying it, creating new files for cleaned or derived
+    data. A mistake in cleaning can then be fixed by going back to the original.
+  sources: [wilson-2017-good-enough]
+  moral: Never overwrite the only copy of the truth.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-026
+  type: study-design
+  style: scene
+  prompt: >
+    Your analysis script contains the same block of code copied five times, each with a small
+    change for a different dataset.
+  choices:
+    - text: "Put the shared steps in one function and call it for each dataset, so a fix only needs to be made once."
+      best: true
+    - text: "Leave it: copying is quicker than writing a function."
+    - text: "Copy it a sixth time for the next dataset."
+    - text: "Delete four copies and analyze only one dataset."
+  research_shows: >
+    Wilson and colleagues recommend eliminating duplication in research code, for example by
+    turning repeated steps into functions. When the same code is copied, a mistake fixed in one
+    copy can survive in the others.
+  sources: [wilson-2017-good-enough]
+  moral: Write it once, use it many times.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: design-027
+  type: study-design
+  style: assumption-check
+  prompt: "A research project's files don't need a written overview if the code is clear."
+  choices:
+    - text: "No. A short overview file saying what the project is, who to contact and how to run it helps others, and your future self, use it."
+      best: true
+    - text: "Yes. Clear code explains itself."
+    - text: "Yes, since only the author will use the project."
+    - text: "No. Every file needs its own long manual."
+  research_shows: >
+    Wilson and colleagues' "Good enough practices in scientific computing" recommend a README file
+    at the top of each project giving its title, a brief description, up-to-date contact
+    information, and examples of how to run its main tasks.
+  sources: [wilson-2017-good-enough]
+  moral: Leave a map for whoever comes next, including you.
+  review: reviewed
+  reviewed_by: MAH

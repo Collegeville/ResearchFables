@@ -241,3 +241,89 @@
   moral: Disclosure explains how the work was done; it doesn't hand off responsibility.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
+
+- id: ai-012
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You used an AI tool to help draft parts of the methods section of a paper you are about to
+    submit.
+  choices:
+    - text: "Say in the paper how you used the tool, as the journal asks, and check every sentence yourself, since you are responsible for all of it."
+      best: true
+    - text: "Say nothing, since the tool only helped with wording."
+    - text: "List the tool as a co-author, since it wrote part of the paper."
+    - text: "Say you used it, and leave responsibility for those sections with the tool's maker."
+  research_shows: >
+    Major editor and publisher policies such as ICMJE's and COPE's ask authors to disclose how they
+    used AI tools; ICMJE asks for it in both the cover letter and the paper itself. They say
+    AI tools can't be authors, because they can't take responsibility for the work, and that the
+    human authors are responsible for everything in the paper, including what the tool produced.
+  sources: [icmje-ai, cope-ai-2023]
+  moral: Disclose the help, and own every word.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-013
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool wrote a passage, the author isn't responsible for any plagiarism in it."
+  choices:
+    - text: "No. Authors are responsible for everything they submit, including making sure text produced with an AI tool isn't plagiarized and its sources are properly credited."
+      best: true
+    - text: "Yes. The tool produced the text, so any plagiarism is the tool's."
+    - text: "Yes, as long as the author said an AI tool was used."
+    - text: "No, but only if the plagiarism is more than a few sentences."
+  research_shows: >
+    ICMJE's guidance on AI use says humans are responsible for any submitted material that included
+    the use of AI tools, and that authors should make sure there is no plagiarism in their paper,
+    including in text and images produced by AI, with every source properly attributed.
+  sources: [icmje-ai]
+  moral: Disclosing the tool doesn't hand over the responsibility.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-014
+  type: ai-in-research
+  style: assumption-check
+  prompt: "When an AI tool cites a paper that really exists, the details it gives about that paper will be right."
+  choices:
+    - text: "No. Researchers checking AI-generated citations found errors in citations to real papers too, so check the details against the paper itself."
+      best: true
+    - text: "Yes. Only made-up citations have mistakes."
+    - text: "Yes, if the citation has a DOI."
+    - text: "No, so citations to real papers are as unreliable as made-up ones and can't be used."
+  research_shows: >
+    Walters and Wilder checked the citations that AI chatbots produced for short literature reviews.
+    Besides citations to papers that don't exist, they found that citations to real papers often
+    had errors in details such as the authors, the year, the pages or the DOI. Checking each
+    citation against the paper itself catches both problems.
+  sources: [walters-wilder-2023]
+  moral: A real paper can still come with wrong details.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-015
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You ask an AI tool to summarize a study and add "be accurate" to your request, hoping that will
+    stop it from overstating the findings.
+  choices:
+    - text: "Still compare the summary with the paper: in tests, asking AI tools for accuracy made them more likely, not less, to broaden the findings beyond what the study showed."
+      best: true
+    - text: "Trust the summary, since you asked for accuracy."
+    - text: "Trust the summary if it is short."
+    - text: "Ask for the summary again until two versions agree, then trust it."
+  research_shows: >
+    Peters and Chin-Yee tested how AI tools summarize scientific studies and found that the
+    summaries often generalized the findings more broadly than the original studies did. Asking
+    the tools for accuracy made such overgeneralization more likely, not less. Checking the summary's claims against the
+    study, especially who was studied and how firmly the authors stated their conclusion, is still
+    needed.
+  sources: [peters-2025-generalization]
+  moral: Asking for accuracy is not the same as checking for it.
+  review: reviewed
+  reviewed_by: MAH

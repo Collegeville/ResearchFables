@@ -170,3 +170,153 @@
   moral: Check what a study promised to measure, not just what it reports.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
+
+- id: fair-009
+  type: fair-studies
+  style: assumption-check
+  prompt: "If some participants drop out of a trial, analyzing only the ones who finished gives the clearest answer."
+  choices:
+    - text: "No. People who drop out often differ from those who stay, so leaving them out can bias the comparison; a fair report shows who dropped out and how missing data were handled."
+      best: true
+    - text: "Yes. Only people who finished can show whether the treatment works."
+    - text: "Yes, as long as about the same number dropped out of each group."
+    - text: "No. A trial with any dropouts should be thrown out."
+  research_shows: >
+    The Cochrane Handbook's chapter on risk of bias treats missing outcome data as one of the main
+    ways a randomized trial can be biased, especially when the reasons for dropping out are linked
+    to the treatment or the outcome. CONSORT asks trial reports to show the flow of participants
+    through the trial, usually in a diagram, and to say who was included in each analysis and how
+    missing data were handled.
+  sources: [cochrane-rob-ch8, consort-2025]
+  moral: Who leaves a trial can change what it seems to show.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-010
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    In a trial, the researcher enrolling patients can see the list of upcoming group assignments.
+    When the next place is in the control group, they tend to enroll the sicker patients.
+  choices:
+    - text: "The assignments should be concealed until each patient is enrolled, so the person enrolling can't steer patients into a group."
+      best: true
+    - text: "Nothing: the list was made at random, so the groups are fair."
+    - text: "The trial should enroll only healthy patients."
+    - text: "The control group should be made larger."
+  research_shows: >
+    The Catalogue of Bias explains that a random list protects a trial only if the next assignment
+    is hidden from the people enrolling participants; otherwise, consciously or not, they can steer
+    patients into a group. The Cochrane Handbook asks whether allocation was concealed when judging
+    a trial's randomization.
+  sources: [cob-allocation-bias, cochrane-rob-ch8]
+  moral: A random list only works if no one can read ahead.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-011
+  type: fair-studies
+  style: scene
+  prompt: >
+    A trial report describes the benefits of a new treatment in detail, and says nothing about side
+    effects or other harms.
+  choices:
+    - text: "Look for the harms in each group before judging the treatment: a fair report gives harms as well as benefits."
+      best: true
+    - text: "Assume there were no side effects, since none are mentioned."
+    - text: "Ignore harms, since the trial was about benefits."
+    - text: "Trust the report, since it was peer reviewed."
+  research_shows: >
+    CONSORT, the reporting guideline for randomized trials, asks reports to describe how harms and
+    other unintended effects were assessed, not only the benefits; the 2025 update made this its
+    own item. A treatment can't be judged fairly without both sides of the balance.
+  sources: [consort-2025]
+  moral: Silence about harms is not evidence of safety.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-012
+  type: fair-studies
+  style: assumption-check
+  prompt: "How many people a trial enrolls is a practical detail; it doesn't need explaining."
+  choices:
+    - text: "No. A trial report should say how its size was decided, because a trial too small for its question can easily miss a real effect or exaggerate one."
+      best: true
+    - text: "Yes. Any number of participants is fine if the trial is randomized."
+    - text: "Yes. Readers can tell from the results whether the trial was big enough."
+    - text: "No. Every trial needs at least a thousand people."
+  research_shows: >
+    CONSORT asks trial reports to explain how the sample size was determined. Planning the size in
+    advance, for the effect the trial hopes to detect, helps readers judge whether a null result
+    means much, and guards against stopping or adding participants once the results look good.
+  sources: [consort-2025]
+  moral: Ask how big the trial needed to be, not just how big it was.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-013
+  type: fair-studies
+  style: spot-the-flaw
+  also: [statistics]
+  prompt: >
+    While exploring the data, a researcher notices an unexpected effect in one small subgroup. The
+    paper then presents this effect as the hypothesis the study was designed to test.
+  choices:
+    - text: "A pattern found by exploring the data is being passed off as a prediction; it should be labeled exploratory and tested in new data."
+      best: true
+    - text: "Nothing: a hypothesis can be written at any time."
+    - text: "The subgroup effect should be left out of the paper altogether."
+    - text: "The researcher should have used a stricter threshold for that subgroup."
+  research_shows: >
+    Nosek and colleagues explain the difference between prediction, testing an idea stated before
+    seeing the data, and postdiction, explaining patterns found in data already seen. Both are
+    useful, but presenting a postdiction as a prediction makes a finding look far more certain than
+    it is. Exploratory findings are worth reporting as exploratory, and testing in new data.
+  sources: [nosek-2018-preregistration]
+  moral: A pattern you found is a question, not yet an answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-014
+  type: fair-studies
+  style: assumption-check
+  prompt: "Once a study is preregistered, the researchers can't change anything in their plan."
+  choices:
+    - text: "No. Plans sometimes have to change; what matters is reporting each change openly and why, so readers can judge its effect."
+      best: true
+    - text: "Yes. Any change makes the preregistration worthless."
+    - text: "Yes, so researchers should wait to preregister until the data are in."
+    - text: "No. Preregistration is only a suggestion, so changes needn't be mentioned."
+  research_shows: >
+    Nosek and colleagues note that deviations from a preregistered plan are common, for reasons
+    such as unexpected problems with the data. They argue a preregistration stays valuable when
+    the changes are reported transparently, because readers can still see what was planned and
+    what was decided later.
+  sources: [nosek-2018-preregistration]
+  moral: A plan can change; a hidden change is the problem.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-015
+  type: fair-studies
+  style: scene
+  prompt: >
+    A trial compares an exercise program for back pain with usual care. Participants obviously
+    know which group they are in, and the main outcome is the pain they report.
+  choices:
+    - text: "Keep in mind that knowing their group can shape what people report, and look for outcomes or assessors less open to that, such as an assessor who doesn't know the groups."
+      best: true
+    - text: "Ignore it: blinding isn't possible, so it can't matter."
+    - text: "Throw out the trial, since it isn't blinded."
+    - text: "Trust the result more, since participants are honest about their own pain."
+  research_shows: >
+    The Catalogue of Bias explains that when participants know their treatment, their expectations
+    can affect outcomes, especially self-reported ones such as pain. When blinding participants
+    isn't possible, trials can reduce the risk with blinded outcome assessors or with outcomes that
+    are less a matter of judgment, and readers can weigh the results with the risk in mind.
+  sources: [cob-lack-of-blinding]
+  moral: When people know their group, ask how much of the result is expectation.
+  review: reviewed
+  reviewed_by: MAH

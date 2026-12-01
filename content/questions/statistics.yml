@@ -198,3 +198,154 @@
   moral: Together is not the same as because.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
+
+- id: stat-010
+  type: statistics
+  style: assumption-check
+  prompt: "A p-value above 0.05 shows that there is no effect."
+  choices:
+    - text: "No. A large p-value is not evidence that there is no effect; many other explanations can fit the data as well, and a small study may simply be too imprecise to tell."
+      best: true
+    - text: "Yes. Above 0.05 means the effect is zero."
+    - text: "Yes, as long as the study was carefully run."
+    - text: "No. It shows the effect is real but small."
+  research_shows: >
+    The ASA statement on p-values says that a relatively large p-value does not imply evidence in
+    favor of the null hypothesis: many other hypotheses may be equally or more consistent with the
+    data. A study that is small or noisy can produce a large p-value even when an effect exists.
+  sources: [asa-2016]
+  moral: Not finding an effect is not the same as finding no effect.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-011
+  type: statistics
+  style: scene
+  prompt: >
+    A study of several hundred thousand people finds a "highly significant" difference in
+    reaction time between two groups. The difference is a few thousandths of a second.
+  choices:
+    - text: "Ask whether a difference that small matters in practice; with a sample this large, even a tiny effect can give a very small p-value."
+      best: true
+    - text: "Conclude the difference is large, since the result is highly significant."
+    - text: "Dismiss the result, since large studies always find false effects."
+    - text: "Rerun the study with fewer people to check the result."
+  research_shows: >
+    The ASA statement says that any effect, no matter how tiny, can produce a small p-value if the
+    sample size or the measurement precision is high enough. A small p-value says the data are hard
+    to square with a model of no difference; it does not say the difference is big enough to
+    matter. That is a separate question about the size of the effect.
+  sources: [asa-2016]
+  moral: Huge samples make tiny differences significant; ask how big the difference is.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-012
+  type: statistics
+  style: assumption-check
+  prompt: "A p-value, on its own, is a good measure of how strong the evidence is for a hypothesis."
+  choices:
+    - text: "No. By itself a p-value is not a good measure of evidence; look also at the size of the effect, its uncertainty, the study design and other evidence."
+      best: true
+    - text: "Yes. The smaller the p-value, the more likely the hypothesis is true."
+    - text: "Yes, if the study was large."
+    - text: "No. P-values are meaningless and should be ignored."
+  research_shows: >
+    The sixth principle of the ASA statement is that, by itself, a p-value does not provide a good
+    measure of evidence regarding a model or hypothesis. The statement encourages reporting effect
+    sizes and their uncertainty, and weighing the design, the quality of the measurements and
+    outside evidence, rather than leaning on a single number.
+  sources: [asa-2016]
+  moral: One number can't carry the whole weight of the evidence.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-013
+  type: statistics
+  style: spot-the-flaw
+  also: [fair-studies]
+  prompt: >
+    An analyst tries several ways of handling unusual data points and several ways of splitting
+    the participants into groups. Only one combination gives a p-value under 0.05, and the report
+    presents that one as the analysis.
+  choices:
+    - text: "Trying many analyses and reporting only the one that crossed 0.05 makes the result look stronger than it is; every analysis tried should be reported."
+      best: true
+    - text: "Nothing: the analyst found the right way to analyze the data."
+    - text: "The analyst should have used a threshold of 0.01 for that combination."
+    - text: "The analyst should have collected more data until the other combinations also crossed 0.05."
+  research_shows: >
+    The ASA statement warns that conducting many analyses and reporting only those with certain
+    p-values, sometimes called data dredging or p-hacking, makes the reported p-values essentially
+    uninterpretable. The ASA's ethical guidelines also ask practitioners to report the methods they
+    used and not to select results to reach a predetermined conclusion.
+  sources: [asa-2016, asa-ethics-2022]
+  moral: Count the analyses you tried, not just the one you kept.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-014
+  type: statistics
+  style: scene
+  prompt: >
+    Your manager is keen to launch a new product and asks you to keep reworking the analysis of a
+    trial until it shows the product is better.
+  choices:
+    - text: "Explain that you will use the analysis that fits the question, report what the data show, and document what you did, whichever way the result goes."
+      best: true
+    - text: "Keep reworking it, since your manager is responsible for the decision."
+    - text: "Report the most favorable result, but add a footnote."
+    - text: "Quietly drop the data that don't support the product."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to use methods suited
+    to the question, to avoid working toward a predetermined result, and to report findings with
+    their limits honestly. They also ask organizations that employ statisticians to accept that a
+    valid study's results can't be guaranteed to match what the people paying for it hoped for.
+  sources: [asa-ethics-2022]
+  moral: An analysis answers the question; it doesn't argue for an answer chosen in advance.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-015
+  type: statistics
+  style: assumption-check
+  prompt: "A data analyst's job is the numbers; explaining the limits of the data is someone else's job."
+  choices:
+    - text: "No. Explaining where the data came from, the assumptions made and the limits of the results is part of doing the analysis responsibly."
+      best: true
+    - text: "Yes. Limits are for the people who make decisions to work out."
+    - text: "Yes, unless someone asks about them."
+    - text: "No, but only for analyses that will be published."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to communicate the data sources, the
+    assumptions, and the limitations of their work, so that others can understand and judge the
+    results. Leaving out the limits lets readers draw conclusions the analysis can't support.
+  sources: [asa-ethics-2022]
+  moral: The limits are part of the result.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-016
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Study A finds a difference with a p-value of 0.04. Study B, of the same question, finds a
+    difference of about the same size with a p-value of 0.06. A summary says Study B "failed to
+    confirm" Study A.
+  choices:
+    - text: "The two studies found about the same effect; treating 0.04 and 0.06 as opposite answers lets an arbitrary cutoff decide the conclusion."
+      best: true
+    - text: "Nothing: Study B did not reach significance, so it contradicts Study A."
+    - text: "Study A should be discarded, since its p-value is so close to 0.05."
+    - text: "The summary should have averaged the two p-values."
+  research_shows: >
+    The ASA statement says scientific conclusions should not be based only on whether a p-value
+    passes a specific threshold such as 0.05. Two results with similar effects and p-values on
+    either side of 0.05 agree far more than the labels "significant" and "not significant"
+    suggest.
+  sources: [asa-2016]
+  moral: Compare the effects, not which side of 0.05 they landed on.
+  review: reviewed
+  reviewed_by: MAH

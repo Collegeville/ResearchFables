@@ -104,10 +104,22 @@ function buildBank(questions, content, { firstDay, today, committed, name }) {
   const unlimited = [];
   if (firstDay) {
     // Days already played stay exactly as they were.
-    const kept = (committed?.daily ?? []).filter((d) => Fables.dayNumber(d.date) <= Fables.dayNumber(today) && Fables.dayNumber(d.date) >= Fables.dayNumber(firstDay));
+    const inRange = (committed?.daily ?? []).filter((d) => Fables.dayNumber(d.date) >= Fables.dayNumber(firstDay));
+    const kept = inRange.filter((d) => Fables.dayNumber(d.date) <= Fables.dayNumber(today));
     const used = new Set(kept.flatMap((d) => d.parts.map((p) => p.qid)));
     daily.push(...kept.map(({ puzzleVersion, ...d }) => ({ ...d, parts: d.parts.map(({ puzzleVersion: _, ...p }) => p) })));
-    let date = kept.length ? Fables.addDays(kept.at(-1).date, 1) : firstDay;
+    // Days still to come keep their questions too, so the bank doesn't change just because a day
+    // has passed. They take each question's current wording, and stop at the first day holding a
+    // question that is no longer in the set: from there on, days are laid out again.
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    for (const { puzzleVersion, ...d } of inRange.filter((x) => Fables.dayNumber(x.date) > Fables.dayNumber(today))) {
+      const qids = d.parts.map((p) => p.qid);
+      const next = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
+      if (d.date !== next || !qids.every((id) => byId.has(id) && !used.has(id))) break;
+      qids.forEach((id) => used.add(id));
+      daily.push({ ...d, parts: d.parts.map((p, k) => ({ id: p.id, ...toPuzzle(byId.get(qids[k]), content) })) });
+    }
+    let date = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
     for (const group of intoDays(mixed(questions.filter((q) => !used.has(q.id)), content.types))) {
       const serial = daily.length + 1;
       const id = `rf-d-${String(serial).padStart(4, '0')}`;

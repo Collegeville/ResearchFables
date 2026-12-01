@@ -1731,13 +1731,18 @@ window.RESEARCHFABLES_BANK = {
        "id": "asa-2016",
        "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
        "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      },
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
       }
      ],
      "moral": "Not finding an effect is not the same as finding no effect.",
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0017",
@@ -1908,6 +1913,11 @@ window.RESEARCHFABLES_BANK = {
        "id": "asa-2016",
        "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
        "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      },
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
       }
      ],
      "moral": "Huge samples make tiny differences significant; ask how big the difference is.",
@@ -1948,7 +1958,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0019",
@@ -2219,6 +2229,11 @@ window.RESEARCHFABLES_BANK = {
        "id": "asa-ethics-2022",
        "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
        "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      },
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
       }
      ],
      "moral": "Count the analyses you tried, not just the one you kept.",
@@ -2254,7 +2269,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0022",
@@ -2590,6 +2605,11 @@ window.RESEARCHFABLES_BANK = {
        "id": "asa-2016",
        "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
        "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      },
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
       }
      ],
      "moral": "Ruling out one model doesn't prove your favorite one.",
@@ -2683,7 +2703,7 @@ window.RESEARCHFABLES_BANK = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0026",
@@ -2787,13 +2807,18 @@ window.RESEARCHFABLES_BANK = {
        "id": "asa-2016",
        "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
        "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      },
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
       }
      ],
      "moral": "When you stopped collecting is part of the result.",
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0027",
@@ -5892,11 +5917,16 @@ window.RESEARCHFABLES_BANK = {
      "id": "asa-2016",
      "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
      "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    },
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
     }
    ],
    "moral": "Not finding an effect is not the same as finding no effect.",
    "review": "reviewed",
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-011",
@@ -5926,11 +5956,16 @@ window.RESEARCHFABLES_BANK = {
      "id": "asa-2016",
      "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
      "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    },
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
     }
    ],
    "moral": "Huge samples make tiny differences significant; ask how big the difference is.",
    "review": "reviewed",
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-012",
@@ -5999,11 +6034,16 @@ window.RESEARCHFABLES_BANK = {
      "id": "asa-ethics-2022",
      "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
      "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    },
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
     }
    ],
    "moral": "Count the analyses you tried, not just the one you kept.",
    "review": "reviewed",
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-014",
@@ -6906,11 +6946,16 @@ window.RESEARCHFABLES_BANK = {
      "id": "asa-2016",
      "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
      "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    },
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
     }
    ],
    "moral": "Ruling out one model doesn't prove your favorite one.",
    "review": "reviewed",
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-018",
@@ -6940,11 +6985,16 @@ window.RESEARCHFABLES_BANK = {
      "id": "asa-2016",
      "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
      "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    },
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
     }
    ],
    "moral": "When you stopped collecting is part of the result.",
    "review": "reviewed",
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-019",

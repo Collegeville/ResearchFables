@@ -280,3 +280,45 @@
   moral: A famous name on a website is a claim, not a credential.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 drafts (2026-12-01), for Mike's review. Source added today: DORA.
+
+- id: src-014
+  type: source-judgment
+  style: assumption-check
+  prompt: "A paper published in a journal with a high impact factor must be a high-quality paper."
+  choices:
+    - text: "No. A journal's impact factor describes the journal as a whole, not any single article; judge each paper on its own content."
+      best: true
+    - text: "Yes. High-impact journals only publish good papers."
+    - text: "Yes, if the paper has been cited many times."
+    - text: "No. Papers in high-impact journals are less reliable than others."
+  research_shows: >
+    The San Francisco Declaration on Research Assessment (DORA), signed by many institutions,
+    funders and publishers, recommends not using journal-based metrics such as the Journal Impact
+    Factor as a stand-in for the quality of individual research articles.
+  sources: [dora-2012]
+  moral: Judge the paper, not the journal it appeared in.
+  review: draft
+  reviewed_by: ""
+
+- id: src-015
+  type: source-judgment
+  style: scene
+  prompt: >
+    A hiring committee plans to rank applicants by the impact factors of the journals they have
+    published in.
+  choices:
+    - text: "Judge each applicant's work on its own merits, and count other outputs, such as datasets and software, not just journal names."
+      best: true
+    - text: "Rank them by impact factor, since it is objective."
+    - text: "Rank them by how many papers they have."
+    - text: "Rank them by the impact factor, and break ties by number of papers."
+  research_shows: >
+    DORA recommends that institutions assess research on its own merits rather than on the
+    journal it was published in, and consider the value of all research outputs, including
+    datasets and software, as well as papers.
+  sources: [dora-2012]
+  moral: A journal's name is not a measure of a person's work.
+  review: draft
+  reviewed_by: ""

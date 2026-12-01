@@ -430,3 +430,28 @@
   moral: '"Was effective here" and "is effective" are different claims.'
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 draft (2026-12-01), for Mike's review. Source added today: ICMJE peer-review
+# responsibilities.
+
+- id: ai-021
+  type: ai-in-research
+  style: scene
+  also: [peer-review]
+  prompt: >
+    You have been asked to review a manuscript for a journal, and you'd like an AI tool to help you
+    summarize it and draft your comments.
+  choices:
+    - text: "Check the journal's policy and ask the editor for permission first, since uploading a confidential manuscript to an AI tool may break that confidentiality."
+      best: true
+    - text: "Go ahead, since the review will still be yours."
+    - text: "Go ahead, as long as you mention it in the review."
+    - text: "Go ahead, but remove the authors' names first."
+  research_shows: >
+    ICMJE's recommendations say reviewers must ask the journal for permission before using AI
+    tools to help with a review, and should be aware that AI tools can break the confidentiality of
+    the manuscript. They also note that AI output can be incorrect, incomplete or biased.
+  sources: [icmje-peer-review]
+  moral: Ask before a confidential manuscript goes anywhere, including into a tool.
+  review: draft
+  reviewed_by: ""

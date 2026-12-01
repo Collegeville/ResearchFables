@@ -298,3 +298,100 @@
   checked: 2026-11-30
   verified: yes
   notes: Use methodology and data that are valid, relevant and appropriate; accept full responsibility for one's own work; be transparent about assumptions.
+
+# Added 2026-12-01, approved by Mike. Each was read on its page today (title, authors, year and
+# open access checked).
+
+- id: greenland-2016
+  kind: study
+  citation: >
+    Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and
+    Altman, D. G. "Statistical tests, P values, confidence intervals, and power: a guide to
+    misinterpretations." European Journal of Epidemiology 31:337-350, 2016.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/
+  doi: 10.1007/s10654-016-0149-3
+  checked: 2026-12-01
+  verified: yes
+  notes: Lists 25 common misinterpretations of P values, confidence intervals and power. Open access (CC BY).
+
+- id: rougier-2014-figures
+  kind: guideline
+  citation: >
+    Rougier, N. P., Droettboom, M., and Bourne, P. E. "Ten Simple Rules for Better Figures."
+    PLoS Computational Biology 10(9): e1003833, 2014.
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833
+  doi: 10.1371/journal.pcbi.1003833
+  checked: 2026-12-01
+  verified: yes
+  notes: Know your audience, identify your message, captions, don't trust defaults, color, don't mislead, avoid chartjunk.
+
+- id: strobe-2007
+  kind: guideline
+  citation: >
+    von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke,
+    J. P., for the STROBE Initiative. "The Strengthening the Reporting of Observational Studies in
+    Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies." PLoS
+    Medicine 4(10): e296, 2007.
+  url: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296
+  doi: 10.1371/journal.pmed.0040296
+  checked: 2026-12-01
+  verified: yes
+  notes: A 22-item reporting checklist for cohort, case-control and cross-sectional studies; a reporting guide, not a quality score.
+
+- id: sandve-2013-reproducible
+  kind: guideline
+  citation: >
+    Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. "Ten Simple Rules for Reproducible
+    Computational Research." PLoS Computational Biology 9(10): e1003285, 2013.
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285
+  doi: 10.1371/journal.pcbi.1003285
+  checked: 2026-12-01
+  verified: yes
+  notes: Record how every result was produced, avoid manual data steps, version control, record random seeds, keep raw data behind plots, share scripts and results.
+
+- id: wilson-2017-good-enough
+  kind: guideline
+  citation: >
+    Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. "Good enough
+    practices in scientific computing." PLoS Computational Biology 13(6): e1005510, 2017.
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510
+  doi: 10.1371/journal.pcbi.1005510
+  checked: 2026-12-01
+  verified: yes
+  notes: Minimum practices in data management, software, collaboration, project organization, tracking changes and manuscripts.
+
+- id: icmje-authorship
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors. "Defining the Role of Authors and
+    Contributors." Recommendations, section II.A.
+  url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+  checked: 2026-12-01
+  verified: yes
+  notes: Four criteria for authorship, all required; contributors who meet fewer are acknowledged.
+
+- id: icmje-peer-review
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors. "Responsibilities in the Submission and
+    Peer-Review Process." Recommendations, section II.C.
+  url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html
+  checked: 2026-12-01
+  verified: yes
+  notes: Reviewers keep manuscripts confidential and don't retain them; they ask the journal before using AI in a review.
+
+- id: ori-misconduct
+  kind: policy
+  citation: U.S. Department of Health and Human Services, Office of Research Integrity. "Definition of Research Misconduct."
+  url: https://ori.hhs.gov/definition-research-misconduct
+  checked: 2026-12-01
+  verified: yes
+  notes: Fabrication, falsification or plagiarism; does not include honest error or differences of opinion.
+
+- id: dora-2012
+  kind: statement
+  citation: San Francisco Declaration on Research Assessment (DORA). 2012.
+  url: https://sfdora.org/read/
+  checked: 2026-12-01
+  verified: yes
+  notes: Do not use journal-based metrics such as the Journal Impact Factor as a surrogate for the quality of individual articles.

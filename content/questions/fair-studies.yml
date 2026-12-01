@@ -467,3 +467,66 @@
   moral: Say where the data are, even if the answer is "not shareable".
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 drafts (2026-12-01), for Mike's review. Source added today: ORI's definition of
+# research misconduct.
+
+- id: fair-023
+  type: fair-studies
+  style: assumption-check
+  prompt: "An honest mistake in an analysis counts as research misconduct."
+  choices:
+    - text: "No. Research misconduct means fabrication, falsification or plagiarism; honest errors and honest differences of opinion are not misconduct, though they should still be corrected."
+      best: true
+    - text: "Yes. Any error in published research is misconduct."
+    - text: "Yes, if the error changes the conclusion."
+    - text: "No, so there's no need to correct it."
+  research_shows: >
+    The U.S. Office of Research Integrity defines research misconduct as fabrication, falsification
+    or plagiarism in proposing, performing, reviewing or reporting research. The definition says
+    it does not include honest error or differences of opinion.
+  sources: [ori-misconduct]
+  moral: Mistakes need correcting; misconduct is something else.
+  review: draft
+  reviewed_by: ""
+
+- id: fair-024
+  type: fair-studies
+  style: scene
+  prompt: >
+    A few data points don't fit the result a researcher expected, so they quietly leave them out of
+    the analysis and don't mention it.
+  choices:
+    - text: "Leaving out data so the results look a certain way, without saying so, is falsification; any exclusion needs a stated reason and should be reported."
+      best: true
+    - text: "Fine, since outliers are usually errors."
+    - text: "Fine, as long as the remaining data are real."
+    - text: "Fine, if fewer than a few points are dropped."
+  research_shows: >
+    The Office of Research Integrity defines falsification as manipulating research materials,
+    equipment or processes, or changing or omitting data or results, so that the research isn't
+    accurately represented. Excluding data can be legitimate, but only for stated reasons that are
+    reported.
+  sources: [ori-misconduct]
+  moral: Leaving data out silently changes the record.
+  review: draft
+  reviewed_by: ""
+
+- id: fair-025
+  type: fair-studies
+  style: assumption-check
+  prompt: "Using someone else's idea without credit isn't plagiarism if you put it in your own words."
+  choices:
+    - text: "No. Plagiarism includes taking another person's ideas, processes or results without credit, not just their words."
+      best: true
+    - text: "Yes. Plagiarism is only about copying words."
+    - text: "Yes, if the idea was never published."
+    - text: "No, but only if the idea is patented."
+  research_shows: >
+    The Office of Research Integrity defines plagiarism as appropriating another person's ideas,
+    processes, results or words without giving appropriate credit. Rewording an idea doesn't make it
+    yours.
+  sources: [ori-misconduct]
+  moral: Credit the idea, not just the sentence.
+  review: draft
+  reviewed_by: ""

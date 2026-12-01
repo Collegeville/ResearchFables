@@ -170,3 +170,106 @@
   moral: To check the plan, ask to see the plan.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 5 drafts (2026-12-01), for Mike's review. Sources added today: ICMJE authorship and
+# peer-review responsibilities.
+
+- id: rev-009
+  type: peer-review
+  style: assumption-check
+  prompt: "Getting the funding for a project, or leading the research group, is enough to be an author on its papers."
+  choices:
+    - text: "No. Under major editor guidelines such as ICMJE's, funding or general supervision alone doesn't make someone an author; those contributions are acknowledged instead."
+      best: true
+    - text: "Yes. The group leader is always an author."
+    - text: "Yes, if the funding was large."
+    - text: "No. People who get funding should never be authors."
+  research_shows: >
+    ICMJE's recommendations give four criteria for authorship, all of which must be met:
+    substantial contributions to the work, drafting or critically revising it, approving the final
+    version, and agreeing to be accountable for it. They list acquiring funding and general
+    supervision of a research group as contributions that, on their own, don't qualify.
+  sources: [icmje-authorship]
+  moral: Authorship is earned by the work on the paper, not the role in the group.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-010
+  type: peer-review
+  style: scene
+  prompt: >
+    A colleague who analyzed some of the data wants to be listed as an author, but says they don't
+    have time to read the final version and would rather not be answerable for the rest of the
+    paper.
+  choices:
+    - text: "Explain that authors approve the final version and agree to be accountable for the work; if they can't, acknowledge their contribution instead."
+      best: true
+    - text: "List them anyway, since they did some of the work."
+    - text: "List them, and add a note that they didn't read the paper."
+    - text: "Leave them out entirely, with no mention."
+  research_shows: >
+    ICMJE's criteria require every author to approve the version to be published and to agree to
+    be accountable for all aspects of the work. Contributors who don't meet all four criteria are
+    acknowledged rather than listed as authors.
+  sources: [icmje-authorship]
+  moral: An author signs off on the whole paper.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-011
+  type: peer-review
+  style: assumption-check
+  prompt: "People who helped with a study but don't qualify as authors needn't be mentioned at all."
+  choices:
+    - text: "No. Contributors who don't meet the authorship criteria should be acknowledged for what they did."
+      best: true
+    - text: "Yes. Only authors are named in a paper."
+    - text: "Yes, unless they ask to be mentioned."
+    - text: "No. Everyone who helped should be listed as an author."
+  research_shows: >
+    ICMJE's recommendations say that contributors who don't meet all four authorship criteria
+    should be acknowledged, for example for collecting data, providing technical help or writing
+    assistance. The recommendations also say to get their permission to be named.
+  sources: [icmje-authorship]
+  moral: Credit everyone who helped, in the right place.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-012
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing a manuscript for a journal and would like a colleague's opinion on one of its
+    methods. You are thinking of emailing them the manuscript.
+  choices:
+    - text: "Keep the manuscript confidential: don't send it, and if you need another opinion, ask the editor how to get one."
+      best: true
+    - text: "Send it, since your colleague is trustworthy."
+    - text: "Send only the methods section, since that isn't the whole paper."
+    - text: "Send it, and ask your colleague to delete it afterward."
+  research_shows: >
+    ICMJE's recommendations say reviewers should keep manuscripts, and the information they
+    contain, strictly confidential. The editor manages the review, so the editor is the person to
+    ask about involving anyone else.
+  sources: [icmje-peer-review]
+  moral: A manuscript under review isn't yours to share.
+  review: draft
+  reviewed_by: ""
+
+- id: rev-013
+  type: peer-review
+  style: assumption-check
+  prompt: "After finishing a review, it's fine to keep a copy of the manuscript and use its ideas in your own work."
+  choices:
+    - text: "No. Reviewers should not keep manuscripts after the review, or use what they learned from them before the work is published."
+      best: true
+    - text: "Yes. Anything you read is fair to use."
+    - text: "Yes, if you cite it as \"unpublished\"."
+    - text: "No, but keeping a copy for reference is fine."
+  research_shows: >
+    ICMJE's recommendations say reviewers must not retain the manuscript for their own use, and
+    should not make use of the knowledge they gained from it before it is published.
+  sources: [icmje-peer-review]
+  moral: What you learn as a reviewer stays in the review.
+  review: draft
+  reviewed_by: ""

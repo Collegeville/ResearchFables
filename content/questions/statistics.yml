@@ -22,8 +22,8 @@
     with a particular statistical model.
   sources: [asa-2016]
   moral: A p-value describes the data under a model, not the chance that a hypothesis is true.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-002
   type: statistics
@@ -42,8 +42,8 @@
     separate questions to ask of the data.
   sources: [asa-2016]
   moral: Significant tells you the data surprise a model; it does not tell you the effect is big.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-003
   type: statistics
@@ -65,5 +65,5 @@
     three results only if they know about the other seventeen.
   sources: [asa-2016]
   moral: The results you leave out change what the ones you keep can mean.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

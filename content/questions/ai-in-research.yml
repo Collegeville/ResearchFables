@@ -22,8 +22,8 @@
     exists, and says what it is cited for, before you use it.
   sources: [walters-wilder-2023]
   moral: A citation is a claim too. Check that it exists.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-002
   type: ai-in-research
@@ -47,5 +47,5 @@
     source.
   sources: [icmje-ai, cope-ai-2023]
   moral: Tools do not take responsibility; authors do.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

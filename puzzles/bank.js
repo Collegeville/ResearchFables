@@ -4,7 +4,7 @@ window.RESEARCHFABLES_BANK = {
  "game": "ResearchFables",
  "seed": "researchfables",
  "generator": "build-bank.js v1",
- "firstDay": null,
+ "firstDay": "2026-11-30",
  "types": {
   "statistics": {
    "name": "Statistics",
@@ -41,6 +41,487 @@ window.RESEARCHFABLES_BANK = {
    "level": 3
   }
  },
- "daily": [],
- "unlimited": []
+ "daily": [
+  {
+   "id": "rf-d-0001",
+   "serial": 1,
+   "date": "2026-11-30",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0001a",
+     "qid": "stat-001",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A p-value of 0.03 means there is a 3% chance that the hypothesis being tested is true.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Not quite: it means there is a 97% chance that the hypothesis is true.",
+      "Yes. That is what a p-value measures.",
+      "Not quite: it means there is a 3% chance that the result came from chance alone.",
+      "No. A p-value does not measure the probability that a hypothesis is true, or the probability that the data came from chance alone."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The American Statistical Association's statement on p-values says a p-value does not measure the probability that the studied hypothesis is true, or the probability that the data were produced by random chance alone. What a p-value can show is how incompatible the data are with a particular statistical model.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "A p-value describes the data under a model, not the chance that a hypothesis is true.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0001b",
+     "qid": "fair-001",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If a trial's results are positive, it doesn't matter much how fully its methods are reported.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "It doesn't matter: a positive result speaks for itself.",
+      "It matters only for very small trials.",
+      "It matters only when the results are negative.",
+      "It matters. Incomplete reporting can go with biased estimates of a treatment's effect, which is why guidelines such as CONSORT list the essential items a trial report should include."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The CONSORT 2025 statement, a guideline for reporting randomised trials, gives a 30-item checklist of essential items a trial report should include. It notes that incomplete reporting may be associated with biased estimates of intervention effects. Full reporting lets readers judge how a trial was done, not only what it found.",
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      }
+     ],
+     "moral": "A result is only as trustworthy as the account of how it was found.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0001c",
+     "qid": "src-001",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "You can tell whether a journal is predatory by checking it against one trusted master list.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Not reliably. Published lists and checklists disagree, so experts agreed on a definition based on how a journal behaves.",
+      "Yes, as long as the list was updated recently.",
+      "Yes. A journal that is not on the list is legitimate.",
+      "No. There is no way to judge a journal at all."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "In a consensus statement, a group of researchers, publishers, librarians and others agreed on a definition: predatory journals put self-interest ahead of scholarship, and are marked by false or misleading information, departures from good editorial and publication practice, a lack of transparency, and aggressive, indiscriminate solicitation. They found that the many existing checklists and lists disagree, with some journals on both \"predatory\" and \"legitimate\" lists.",
+     "sources": [
+      {
+       "id": "predatory-2019",
+       "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+       "url": "https://doi.org/10.1038/d41586-019-03759-y"
+      }
+     ],
+     "moral": "Judge a journal by how it behaves, not by which list it is on.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0001d",
+     "qid": "ai-001",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If an AI tool gives a citation with a real-looking author, journal and DOI, the paper must exist.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, so AI tools should never be used when looking for sources.",
+      "Yes. A DOI proves that the paper exists.",
+      "No. AI chatbots have been found to make up citations that look legitimate, so check that the paper exists, for example by looking it up in a scholarly database or following its DOI.",
+      "Yes, as long as the journal is a real journal."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A 2023 study of citations generated by an AI chatbot found that many pointed to works that do not exist. The made-up citations tended to look legitimate at first glance and often named real journals and publishers, and how often it happened differed between versions of the tool. The habit that protects you does not depend on the tool: confirm that every citation exists, and says what it is cited for, before you use it.",
+     "sources": [
+      {
+       "id": "walters-wilder-2023",
+       "citation": "Walters, W. H., and Wilder, E. I. \"Fabrication and errors in the bibliographic citations generated by ChatGPT.\" Scientific Reports 13: 14045, 2023.",
+       "url": "https://doi.org/10.1038/s41598-023-41032-5"
+      }
+     ],
+     "moral": "A citation is a claim too. Check that it exists.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0002",
+   "serial": 2,
+   "date": "2026-12-01",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0002a",
+     "qid": "stat-002",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "If a result is statistically significant, it must be large and important.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. A smaller p-value means a bigger effect.",
+      "Yes, as long as the p-value is under 0.05.",
+      "No. Significant results are usually too small to matter.",
+      "No. Statistical significance does not measure the size of an effect or how important a result is."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The ASA statement says a p-value, or statistical significance, does not measure the size of an effect or the importance of a result. It also says conclusions should not rest only on whether a p-value passes a threshold. How large an effect is, and whether it matters, are separate questions to ask of the data.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "Significant tells you the data surprise a model; it does not tell you the effect is big.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0002b",
+     "qid": "ai-002",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "An AI tool that did most of the analysis can be listed as a co-author.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Major editor and publisher policies, such as ICMJE and COPE, say AI tools cannot be authors. Authors should disclose how they used AI and remain responsible for the work.",
+      "No, and since it is not an author, its use does not need to be mentioned.",
+      "Yes, if it did most of the work.",
+      "Yes, as long as its use is disclosed."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The ICMJE Recommendations say AI tools such as chatbots should not be listed as authors, because they cannot be responsible for the accuracy, integrity and originality of the work. Authors should disclose whether and how they used AI, and the people who submit the work remain responsible for it. COPE's position statement on authorship and AI tools takes the same position on authorship and disclosure.",
+     "note": "Individual journals word their policies differently, so check the instructions of the journal you are writing for. The policies above were checked on the date shown with each source.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      },
+      {
+       "id": "cope-ai-2023",
+       "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
+       "url": "https://publicationethics.org/cope-position-statements/ai-author",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Tools do not take responsibility; authors do.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0002c",
+     "qid": "stat-003",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "A researcher measures twenty different outcomes in a study. Three of them have p-values under 0.05, and the researcher plans to write up only those three.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Report the three, since results under 0.05 are the ones that count.",
+      "Report every outcome and analysis that was run, so readers can judge the three results in context.",
+      "Drop the study, since most of the outcomes showed nothing.",
+      "Report the three, but use a stricter threshold such as 0.01 to be safe."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "One of the six principles in the ASA statement is that proper inference requires full reporting and transparency. With twenty outcomes, a few small p-values can turn up by chance alone, and reporting only those hides how many chances there were. Readers can judge the three results only if they know about the other seventeen.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "The results you leave out change what the ones you keep can mean.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  }
+ ],
+ "unlimited": [
+  {
+   "id": "rf-u-ai-001",
+   "serial": 1,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-001",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "If an AI tool gives a citation with a real-looking author, journal and DOI, the paper must exist.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, so AI tools should never be used when looking for sources.",
+    "Yes. A DOI proves that the paper exists.",
+    "No. AI chatbots have been found to make up citations that look legitimate, so check that the paper exists, for example by looking it up in a scholarly database or following its DOI.",
+    "Yes, as long as the journal is a real journal."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A 2023 study of citations generated by an AI chatbot found that many pointed to works that do not exist. The made-up citations tended to look legitimate at first glance and often named real journals and publishers, and how often it happened differed between versions of the tool. The habit that protects you does not depend on the tool: confirm that every citation exists, and says what it is cited for, before you use it.",
+   "sources": [
+    {
+     "id": "walters-wilder-2023",
+     "citation": "Walters, W. H., and Wilder, E. I. \"Fabrication and errors in the bibliographic citations generated by ChatGPT.\" Scientific Reports 13: 14045, 2023.",
+     "url": "https://doi.org/10.1038/s41598-023-41032-5"
+    }
+   ],
+   "moral": "A citation is a claim too. Check that it exists.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-002",
+   "serial": 2,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-002",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "An AI tool that did most of the analysis can be listed as a co-author.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Major editor and publisher policies, such as ICMJE and COPE, say AI tools cannot be authors. Authors should disclose how they used AI and remain responsible for the work.",
+    "No, and since it is not an author, its use does not need to be mentioned.",
+    "Yes, if it did most of the work.",
+    "Yes, as long as its use is disclosed."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The ICMJE Recommendations say AI tools such as chatbots should not be listed as authors, because they cannot be responsible for the accuracy, integrity and originality of the work. Authors should disclose whether and how they used AI, and the people who submit the work remain responsible for it. COPE's position statement on authorship and AI tools takes the same position on authorship and disclosure.",
+   "note": "Individual journals word their policies differently, so check the instructions of the journal you are writing for. The policies above were checked on the date shown with each source.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    },
+    {
+     "id": "cope-ai-2023",
+     "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
+     "url": "https://publicationethics.org/cope-position-statements/ai-author",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Tools do not take responsibility; authors do.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-001",
+   "serial": 3,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-001",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If a trial's results are positive, it doesn't matter much how fully its methods are reported.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "It doesn't matter: a positive result speaks for itself.",
+    "It matters only for very small trials.",
+    "It matters only when the results are negative.",
+    "It matters. Incomplete reporting can go with biased estimates of a treatment's effect, which is why guidelines such as CONSORT list the essential items a trial report should include."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The CONSORT 2025 statement, a guideline for reporting randomised trials, gives a 30-item checklist of essential items a trial report should include. It notes that incomplete reporting may be associated with biased estimates of intervention effects. Full reporting lets readers judge how a trial was done, not only what it found.",
+   "sources": [
+    {
+     "id": "consort-2025",
+     "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+    }
+   ],
+   "moral": "A result is only as trustworthy as the account of how it was found.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-001",
+   "serial": 4,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-001",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "You can tell whether a journal is predatory by checking it against one trusted master list.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Not reliably. Published lists and checklists disagree, so experts agreed on a definition based on how a journal behaves.",
+    "Yes, as long as the list was updated recently.",
+    "Yes. A journal that is not on the list is legitimate.",
+    "No. There is no way to judge a journal at all."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "In a consensus statement, a group of researchers, publishers, librarians and others agreed on a definition: predatory journals put self-interest ahead of scholarship, and are marked by false or misleading information, departures from good editorial and publication practice, a lack of transparency, and aggressive, indiscriminate solicitation. They found that the many existing checklists and lists disagree, with some journals on both \"predatory\" and \"legitimate\" lists.",
+   "sources": [
+    {
+     "id": "predatory-2019",
+     "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+     "url": "https://doi.org/10.1038/d41586-019-03759-y"
+    }
+   ],
+   "moral": "Judge a journal by how it behaves, not by which list it is on.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-001",
+   "serial": 5,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-001",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A p-value of 0.03 means there is a 3% chance that the hypothesis being tested is true.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Not quite: it means there is a 97% chance that the hypothesis is true.",
+    "Yes. That is what a p-value measures.",
+    "Not quite: it means there is a 3% chance that the result came from chance alone.",
+    "No. A p-value does not measure the probability that a hypothesis is true, or the probability that the data came from chance alone."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The American Statistical Association's statement on p-values says a p-value does not measure the probability that the studied hypothesis is true, or the probability that the data were produced by random chance alone. What a p-value can show is how incompatible the data are with a particular statistical model.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "A p-value describes the data under a model, not the chance that a hypothesis is true.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-002",
+   "serial": 6,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-002",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "If a result is statistically significant, it must be large and important.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. A smaller p-value means a bigger effect.",
+    "Yes, as long as the p-value is under 0.05.",
+    "No. Significant results are usually too small to matter.",
+    "No. Statistical significance does not measure the size of an effect or how important a result is."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The ASA statement says a p-value, or statistical significance, does not measure the size of an effect or the importance of a result. It also says conclusions should not rest only on whether a p-value passes a threshold. How large an effect is, and whether it matters, are separate questions to ask of the data.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "Significant tells you the data surprise a model; it does not tell you the effect is big.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-003",
+   "serial": 7,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-003",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "A researcher measures twenty different outcomes in a study. Three of them have p-values under 0.05, and the researcher plans to write up only those three.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Report the three, since results under 0.05 are the ones that count.",
+    "Report every outcome and analysis that was run, so readers can judge the three results in context.",
+    "Drop the study, since most of the outcomes showed nothing.",
+    "Report the three, but use a stricter threshold such as 0.01 to be safe."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "One of the six principles in the ASA statement is that proper inference requires full reporting and transparency. With twenty outcomes, a few small p-values can turn up by chance alone, and reporting only those hides how many chances there were. Readers can judge the three results only if they know about the other seventeen.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "The results you leave out change what the ones you keep can mean.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  }
+ ]
 };

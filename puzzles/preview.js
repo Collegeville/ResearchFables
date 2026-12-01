@@ -204,7 +204,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Significant tells you the data surprise a model; it does not tell you the effect is big.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0002b",
@@ -236,11 +236,12 @@ window.RESEARCHFABLES_PREVIEW = {
       {
        "id": "cope-ai-2023",
        "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
-       "url": "https://publicationethics.org/cope-position-statements/ai-author"
+       "url": "https://publicationethics.org/cope-position-statements/ai-author",
+       "checked": "2026-11-30"
       }
      ],
      "moral": "Tools do not take responsibility; authors do.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0002c",
@@ -269,10 +270,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The results you leave out change what the ones you keep can mean.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -307,8 +308,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A citation is a claim too. Check that it exists.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-002",
@@ -344,12 +345,13 @@ window.RESEARCHFABLES_PREVIEW = {
     {
      "id": "cope-ai-2023",
      "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
-     "url": "https://publicationethics.org/cope-position-statements/ai-author"
+     "url": "https://publicationethics.org/cope-position-statements/ai-author",
+     "checked": "2026-11-30"
     }
    ],
    "moral": "Tools do not take responsibility; authors do.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-001",
@@ -382,8 +384,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A result is only as trustworthy as the account of how it was found.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-001",
@@ -416,8 +418,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge a journal by how it behaves, not by which list it is on.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-001",
@@ -450,8 +452,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A p-value describes the data under a model, not the chance that a hypothesis is true.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-002",
@@ -484,8 +486,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Significant tells you the data surprise a model; it does not tell you the effect is big.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-003",
@@ -518,8 +520,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The results you leave out change what the ones you keep can mean.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

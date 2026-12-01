@@ -6,9 +6,9 @@ Is the result, the study, or the citation what it seems? A daily puzzle that kee
 
 AI now does much of the mechanical work in research: running analyses, drafting summaries, finding citations. People still need the instinct to tell when a result, a study, or a citation is wrong. ResearchFables is for practice and fun, never for grading.
 
-## Status: in progress
+## Status: live, and growing
 
-Every question is a draft. The live site goes up only when reviewed questions exist (see Launching, below); until then the **Publish** workflow runs the tests and deploys nothing.
+ResearchFables went live on 2026-11-30 with seven reviewed questions, two days of daily puzzles. Once those run out, FablesCore replays the collection, so there is always a puzzle; new reviewed questions become new days. The family standard is 13 weeks ahead and 100 Unlimited puzzles (see Launching, below), so the weekly Family check will list ResearchFables until the bank grows.
 
 ## How it plays
 
@@ -41,7 +41,7 @@ Each question is an **assumption check** (a common belief: what does the researc
 ## Launching
 
 1. **Enough reviewed questions.** A daily puzzle takes three or four questions, so each day uses about 3.5. The family standard is 13 weeks of daily puzzles built ahead: about **273 reviewed questions** at three a day. A smaller start works, because FablesCore replays the collection once new days run out, but players see repeats sooner. Every reviewed question is also an Unlimited puzzle, so the Unlimited floor of 100 is met at 100 reviewed questions.
-2. **Set `LAUNCH_DAY`** in `tools/build-bank.js` to a Monday, and rebuild the bank.
+2. **`LAUNCH_DAY`** in `tools/build-bank.js` is the Monday the game went live (2026-11-30). Never change it.
 3. **One-time GitHub settings:** **Settings > Pages**, source **GitHub Actions**; and **Settings > Actions > General > Workflow permissions**, allow GitHub Actions to create and approve pull requests (for FablesCore updates).
 4. Change the game's `status` to `live` in the Collegeville site's `_data/games.yml`, link its row in the org profile, and set `active: true` in FablesCore's `registry.json`, so the weekly Family check watches it.
 

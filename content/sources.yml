@@ -44,12 +44,12 @@
   url: https://doi.org/10.1038/d41586-019-03759-y
   doi: 10.1038/d41586-019-03759-y
   checked: 2026-11-30
-  verified: partial
+  verified: yes
   notes: >
     The DOI resolves and the details above match the PubMed record (PMID 31827288). The article
     is behind Nature's login, so its claims (the consensus definition, the 43 participants from
-    10 countries, the many checklists, lists that disagree) were not read. Mike: please check
-    them in a browser before reviewing src-001.
+    10 countries, the many checklists, lists that disagree) were checked by Mike in a browser on
+    2026-11-30.
 
 - id: icmje-ai
   kind: policy
@@ -72,12 +72,11 @@
     Committee on Publication Ethics (COPE). "Authorship and AI tools: COPE position statement."
     February 2023.
   url: https://publicationethics.org/cope-position-statements/ai-author
-  checked: ""
-  verified: no
+  checked: 2026-11-30
+  verified: yes
   notes: >
-    The COPE site refused automated requests, so neither the page nor its claims could be
-    checked. Mike: please open the link in a browser, confirm it still works and says AI tools
-    cannot be authors and their use must be disclosed, then set verified to yes and the date.
+    The COPE site refuses automated requests. Mike checked the page in a browser on 2026-11-30:
+    it says AI tools cannot be listed as authors and their use must be disclosed.
 
 - id: walters-wilder-2023
   kind: study

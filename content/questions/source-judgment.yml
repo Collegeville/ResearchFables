@@ -281,7 +281,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 drafts (2026-12-01), for Mike's review. Source added today: DORA.
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Source added today: DORA.
 
 - id: src-014
   type: source-judgment
@@ -299,8 +299,8 @@
     Factor as a stand-in for the quality of individual research articles.
   sources: [dora-2012]
   moral: Judge the paper, not the journal it appeared in.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-015
   type: source-judgment
@@ -320,5 +320,5 @@
     datasets and software, as well as papers.
   sources: [dora-2012]
   moral: A journal's name is not a measure of a person's work.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

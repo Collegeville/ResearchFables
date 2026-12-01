@@ -431,7 +431,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 draft (2026-12-01), for Mike's review. Source added today: ICMJE peer-review
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Source added today: ICMJE peer-review
 # responsibilities.
 
 - id: ai-021
@@ -453,5 +453,5 @@
     the manuscript. They also note that AI output can be incorrect, incomplete or biased.
   sources: [icmje-peer-review]
   moral: Ask before a confidential manuscript goes anywhere, including into a tool.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

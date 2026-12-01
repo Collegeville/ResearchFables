@@ -171,7 +171,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 drafts (2026-12-01), for Mike's review. Sources added today: ICMJE authorship and
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: ICMJE authorship and
 # peer-review responsibilities.
 
 - id: rev-009
@@ -191,8 +191,8 @@
     supervision of a research group as contributions that, on their own, don't qualify.
   sources: [icmje-authorship]
   moral: Authorship is earned by the work on the paper, not the role in the group.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-010
   type: peer-review
@@ -213,8 +213,8 @@
     acknowledged rather than listed as authors.
   sources: [icmje-authorship]
   moral: An author signs off on the whole paper.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-011
   type: peer-review
@@ -232,8 +232,8 @@
     assistance. The recommendations also say to get their permission to be named.
   sources: [icmje-authorship]
   moral: Credit everyone who helped, in the right place.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-012
   type: peer-review
@@ -253,8 +253,8 @@
     ask about involving anyone else.
   sources: [icmje-peer-review]
   moral: A manuscript under review isn't yours to share.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-013
   type: peer-review
@@ -271,5 +271,5 @@
     should not make use of the knowledge they gained from it before it is published.
   sources: [icmje-peer-review]
   moral: What you learn as a reviewer stays in the review.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

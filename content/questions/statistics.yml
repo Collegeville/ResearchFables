@@ -477,7 +477,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 drafts (2026-12-01), for Mike's review. Sources added today: Greenland et al. 2016
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: Greenland et al. 2016
 # and Rougier et al. 2014.
 
 - id: stat-023
@@ -496,8 +496,8 @@
     again with valid assumptions, not to the probability that one particular interval is right.
   sources: [greenland-2016]
   moral: The confidence belongs to the method, not to one interval.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-024
   type: statistics
@@ -515,8 +515,8 @@
     separate intervals is a common mistake; the difference has its own estimate and interval.
   sources: [greenland-2016]
   moral: Test the difference, not the overlap.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-025
   type: statistics
@@ -534,8 +534,8 @@
     refer to your single use of the test.
   sources: [greenland-2016]
   moral: The error rate belongs to the procedure, not to one decision.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-026
   type: statistics
@@ -556,8 +556,8 @@
     important effects means the study can't tell them apart: it is not evidence of no effect.
   sources: [greenland-2016]
   moral: Read the whole interval, not just whether it touches zero.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-027
   type: statistics
@@ -577,8 +577,8 @@
     neither says how big the effect was. Estimates with confidence intervals tell readers far more.
   sources: [greenland-2016]
   moral: Significant or not is the least informative way to report a result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-028
   type: statistics
@@ -596,8 +596,8 @@
     give a precise estimate that shows an effect none of them could show alone.
   sources: [greenland-2016]
   moral: Small studies can add up to a clear answer.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-029
   type: statistics
@@ -617,8 +617,8 @@
     mislead. A confidence interval is the better guide to what the study can and can't rule out.
   sources: [greenland-2016]
   moral: After the study, ask what the interval rules out, not what the power was.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-030
   type: statistics
@@ -636,8 +636,8 @@
     needs its scales, labels, line widths and colors chosen for its own purpose.
   sources: [rougier-2014-figures]
   moral: Defaults fit everyone a little and your figure not at all.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-031
   type: statistics
@@ -656,8 +656,8 @@
     caption is where readers learn what they are looking at and how to read the figure.
   sources: [rougier-2014-figures]
   moral: A figure without a caption leaves readers guessing.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-032
   type: statistics
@@ -677,8 +677,8 @@
     charts for comparing quantities, since they make values harder to read accurately.
   sources: [rougier-2014-figures]
   moral: Every mark on a chart should help show the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-033
   type: statistics
@@ -696,5 +696,5 @@
     for variety compete for attention and hide the message.
   sources: [rougier-2014-figures]
   moral: Use color to say something.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

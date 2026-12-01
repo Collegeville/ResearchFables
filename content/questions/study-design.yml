@@ -345,7 +345,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 drafts (2026-12-01), for Mike's review. Sources added today: STROBE 2007, Sandve et
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: STROBE 2007, Sandve et
 # al. 2013, Wilson et al. 2017.
 
 - id: design-017
@@ -364,8 +364,8 @@
     readers can't tell whether the people studied resemble the people they care about.
   sources: [strobe-2007]
   moral: Who was studied decides who the results describe.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-018
   type: study-design
@@ -383,8 +383,8 @@
     weaknesses for themselves; a weak study can be reported very clearly.
   sources: [strobe-2007]
   moral: Clear reporting shows the flaws; it doesn't remove them.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-019
   type: study-design
@@ -404,8 +404,8 @@
     quietly can change who the results describe.
   sources: [strobe-2007]
   moral: Say who is missing, not just who is left.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-020
   type: study-design
@@ -425,8 +425,8 @@
     Seeing both lets readers tell how much the adjustment changed the picture.
   sources: [strobe-2007]
   moral: An adjusted result means little until you know what it was adjusted for.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-021
   type: study-design
@@ -446,8 +446,8 @@
     Unrecorded hand edits can't be checked or repeated, even by the person who made them.
   sources: [sandve-2013-reproducible]
   moral: If you can't repeat a change, no one can check it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-022
   type: study-design
@@ -465,8 +465,8 @@
     results can be produced again and checked.
   sources: [sandve-2013-reproducible]
   moral: Save the seed and chance becomes repeatable.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-023
   type: study-design
@@ -484,8 +484,8 @@
     can't be checked.
   sources: [sandve-2013-reproducible]
   moral: Keep the numbers, not just the picture.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-024
   type: study-design
@@ -503,8 +503,8 @@
     a project's code. Without it, matching a result to the code that produced it can be impossible.
   sources: [sandve-2013-reproducible, wilson-2017-good-enough]
   moral: Know which version of the code made which result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-025
   type: study-design
@@ -522,8 +522,8 @@
     data. A mistake in cleaning can then be fixed by going back to the original.
   sources: [wilson-2017-good-enough]
   moral: Never overwrite the only copy of the truth.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-026
   type: study-design
@@ -543,8 +543,8 @@
     copy can survive in the others.
   sources: [wilson-2017-good-enough]
   moral: Write it once, use it many times.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-027
   type: study-design
@@ -562,5 +562,5 @@
     information, and examples of how to run its main tasks.
   sources: [wilson-2017-good-enough]
   moral: Leave a map for whoever comes next, including you.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

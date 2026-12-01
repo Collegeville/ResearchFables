@@ -3552,7 +3552,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The confidence belongs to the method, not to one interval.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0034b",
@@ -3581,7 +3581,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Who was studied decides who the results describe.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0034c",
@@ -3611,10 +3611,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Mistakes need correcting; misconduct is something else.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0035",
@@ -3651,7 +3651,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the paper, not the journal it appeared in.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0035b",
@@ -3681,7 +3681,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask before a confidential manuscript goes anywhere, including into a tool.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0035c",
@@ -3711,10 +3711,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Authorship is earned by the work on the paper, not the role in the group.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0036",
@@ -3751,7 +3751,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Test the difference, not the overlap.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0036b",
@@ -3780,7 +3780,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Clear reporting shows the flaws; it doesn't remove them.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0036c",
@@ -3810,10 +3810,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Leaving data out silently changes the record.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0037",
@@ -3850,7 +3850,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A journal's name is not a measure of a person's work.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0037b",
@@ -3880,7 +3880,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An author signs off on the whole paper.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0037c",
@@ -3909,10 +3909,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The error rate belongs to the procedure, not to one decision.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0038",
@@ -3949,7 +3949,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say who is missing, not just who is left.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0038b",
@@ -3979,7 +3979,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Credit the idea, not just the sentence.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0038c",
@@ -4009,10 +4009,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Credit everyone who helped, in the right place.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0039",
@@ -4049,7 +4049,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Read the whole interval, not just whether it touches zero.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0039b",
@@ -4078,7 +4078,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An adjusted result means little until you know what it was adjusted for.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0039c",
@@ -4108,10 +4108,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A manuscript under review isn't yours to share.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0040",
@@ -4148,7 +4148,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Significant or not is the least informative way to report a result.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0040b",
@@ -4177,7 +4177,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "If you can't repeat a change, no one can check it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0040c",
@@ -4207,10 +4207,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "What you learn as a reviewer stays in the review.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0041",
@@ -4247,7 +4247,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Small studies can add up to a clear answer.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0041b",
@@ -4276,7 +4276,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Save the seed and chance becomes repeatable.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0041c",
@@ -4305,10 +4305,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "After the study, ask what the interval rules out, not what the power was.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0042",
@@ -4345,7 +4345,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Keep the numbers, not just the picture.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0042b",
@@ -4374,7 +4374,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Defaults fit everyone a little and your figure not at all.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0042c",
@@ -4408,10 +4408,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Know which version of the code made which result.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0043",
@@ -4448,7 +4448,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A figure without a caption leaves readers guessing.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0043b",
@@ -4477,7 +4477,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Never overwrite the only copy of the truth.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0043c",
@@ -4506,10 +4506,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Every mark on a chart should help show the data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0044",
@@ -4546,7 +4546,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Write it once, use it many times.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0044b",
@@ -4575,7 +4575,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Use color to say something.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0044c",
@@ -4604,10 +4604,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Leave a map for whoever comes next, including you.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   }
  ],
  "unlimited": [
@@ -8256,8 +8256,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask before a confidential manuscript goes anywhere, including into a tool.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-017",
@@ -8290,8 +8290,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Who was studied decides who the results describe.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-018",
@@ -8324,8 +8324,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Clear reporting shows the flaws; it doesn't remove them.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-019",
@@ -8358,8 +8358,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say who is missing, not just who is left.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-020",
@@ -8392,8 +8392,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An adjusted result means little until you know what it was adjusted for.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-021",
@@ -8426,8 +8426,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "If you can't repeat a change, no one can check it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-022",
@@ -8460,8 +8460,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Save the seed and chance becomes repeatable.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-023",
@@ -8494,8 +8494,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Keep the numbers, not just the picture.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-024",
@@ -8533,8 +8533,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Know which version of the code made which result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-025",
@@ -8567,8 +8567,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Never overwrite the only copy of the truth.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-026",
@@ -8601,8 +8601,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Write it once, use it many times.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-027",
@@ -8635,8 +8635,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Leave a map for whoever comes next, including you.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-fair-023",
@@ -8670,8 +8670,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Mistakes need correcting; misconduct is something else.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-024",
@@ -8705,8 +8705,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Leaving data out silently changes the record.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-025",
@@ -8740,8 +8740,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Credit the idea, not just the sentence.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-009",
@@ -8775,8 +8775,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Authorship is earned by the work on the paper, not the role in the group.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-010",
@@ -8810,8 +8810,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An author signs off on the whole paper.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-011",
@@ -8845,8 +8845,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Credit everyone who helped, in the right place.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-012",
@@ -8880,8 +8880,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A manuscript under review isn't yours to share.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-rev-013",
@@ -8915,8 +8915,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "What you learn as a reviewer stays in the review.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-014",
@@ -8949,8 +8949,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the paper, not the journal it appeared in.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-015",
@@ -8983,8 +8983,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A journal's name is not a measure of a person's work.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-023",
@@ -9017,8 +9017,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The confidence belongs to the method, not to one interval.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-024",
@@ -9051,8 +9051,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Test the difference, not the overlap.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-025",
@@ -9085,8 +9085,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The error rate belongs to the procedure, not to one decision.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-stat-026",
@@ -9119,8 +9119,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Read the whole interval, not just whether it touches zero.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-027",
@@ -9153,8 +9153,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Significant or not is the least informative way to report a result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-028",
@@ -9187,8 +9187,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Small studies can add up to a clear answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-029",
@@ -9221,8 +9221,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "After the study, ask what the interval rules out, not what the power was.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-030",
@@ -9255,8 +9255,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Defaults fit everyone a little and your figure not at all.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-031",
@@ -9289,8 +9289,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A figure without a caption leaves readers guessing.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-stat-032",
@@ -9323,8 +9323,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Every mark on a chart should help show the data.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-stat-033",
@@ -9357,8 +9357,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Use color to say something.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

@@ -468,7 +468,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 5 drafts (2026-12-01), for Mike's review. Source added today: ORI's definition of
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Source added today: ORI's definition of
 # research misconduct.
 
 - id: fair-023
@@ -487,8 +487,8 @@
     it does not include honest error or differences of opinion.
   sources: [ori-misconduct]
   moral: Mistakes need correcting; misconduct is something else.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-024
   type: fair-studies
@@ -509,8 +509,8 @@
     reported.
   sources: [ori-misconduct]
   moral: Leaving data out silently changes the record.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-025
   type: fair-studies
@@ -528,5 +528,5 @@
     yours.
   sources: [ori-misconduct]
   moral: Credit the idea, not just the sentence.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

@@ -2557,6 +2557,940 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0025",
+   "serial": 25,
+   "date": "2026-12-24",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0025a",
+     "qid": "stat-017",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A very small p-value proves the researcher's own hypothesis is right.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A small p-value means the data are probably wrong.",
+      "No. A small p-value says the data fit poorly with a particular model, usually one of no effect, and only if that model's assumptions hold; it doesn't single out the researcher's explanation.",
+      "Yes. The smaller the p-value, the more certain the hypothesis.",
+      "Yes, if the p-value is below 0.001."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ASA statement explains that the smaller the p-value, the greater the incompatibility of the data with the model being tested, provided the assumptions behind the p-value hold. That incompatibility can cast doubt on the model or on its assumptions; other explanations besides the researcher's own hypothesis may still fit the data.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "Ruling out one model doesn't prove your favorite one.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0025b",
+     "qid": "design-012",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "In a double-blind study, the participants don't know who gets the treatment, but the researchers working with them do.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. In a double-blind study, neither the participants nor the researchers working with them know who is getting which treatment.",
+      "No. Double-blind means two separate groups of participants are blinded.",
+      "No. It means the researchers don't know the hypothesis.",
+      "Yes. That is what double-blind means."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenStax's section on experimental design explains that in a double-blind experiment, both the subjects and the researchers who interact with them are kept unaware of who is in which group. Blinding the researchers too keeps their expectations from shaping how they treat or assess participants.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "Double-blind means the people giving the treatment don't know either.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0025c",
+     "qid": "fair-016",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "In a trial, each participant should be analyzed in the group for the treatment they actually took, not the one they were assigned to.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Anyone who didn't take their assigned treatment must be counted as a failure in both groups.",
+      "No. To keep the fair comparison that randomization created, participants are usually analyzed in the groups they were assigned to, whatever they ended up taking.",
+      "Yes. Only the treatment actually taken can show an effect.",
+      "Yes, and anyone who switched should be dropped."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook's chapter on risk of bias explains that analyzing participants in the groups to which they were randomized, often called intention to treat, estimates the effect of assigning a treatment and keeps the balance that randomization created. Moving people between groups by what they actually took can bring back the differences randomization removed.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "Analyze people where chance put them.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0025d",
+     "qid": "src-011",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A news story tells readers to change their diet because of a new study. You check the study: it measured a substance in the blood and gave no advice about diet.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Follow the advice, since journalists check with the researchers.",
+      "Follow the advice, since it is based on a study.",
+      "Ignore the study entirely, since it gave no advice.",
+      "Treat the advice as going beyond the study: the study measured a blood level, and it didn't test whether changing your diet helps."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Sumner and colleagues found that advice to readers that went beyond what a study showed was one of the common kinds of exaggeration in health news, and that it often started in the press release. A study that measured something in the blood hasn't shown that changing what you eat makes a difference.",
+     "sources": [
+      {
+       "id": "sumner-2014-exaggeration",
+       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+      }
+     ],
+     "moral": "Advice needs evidence about the advice.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0026",
+   "serial": 26,
+   "date": "2026-12-25",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0026a",
+     "qid": "ai-016",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "AI tools can't be authors only because journal rules haven't caught up yet.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Authorship carries duties a tool can't meet: taking responsibility for the work, declaring conflicts of interest, and agreeing to copyright and license terms.",
+      "Yes. Once the tools are good enough, they will be listed as authors.",
+      "No. AI tools can't be authors because they make mistakes.",
+      "Yes. The rule is only about avoiding confusion over names."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "COPE's position statement says AI tools can't meet the requirements for authorship, because they can't take responsibility for the submitted work, can't say whether they have conflicts of interest, and can't manage copyright and license agreements. ICMJE gives the same reason about responsibility for the work's accuracy and integrity.",
+     "sources": [
+      {
+       "id": "cope-ai-2023",
+       "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
+       "url": "https://publicationethics.org/cope-position-statements/ai-author",
+       "checked": "2026-11-30"
+      },
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "An author is someone who can answer for the work.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0026b",
+     "qid": "rev-007",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A trial report you are reviewing says participants were \"randomly assigned\" to the two groups, and gives no other details.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Ask how the random sequence was made and how it was hidden from the people enrolling participants, since that is what makes the assignment fair.",
+      "Ask for more participants.",
+      "Nothing: \"randomly assigned\" says enough.",
+      "Ask the authors to remove the word \"randomly\"."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook judges a trial's randomization by how the sequence was generated and whether it was concealed from those enrolling participants. A report that only says \"random\" gives a reader no way to tell whether either was done well, so a reviewer should ask.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      },
+      {
+       "id": "cob-allocation-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/allocation-bias/"
+      }
+     ],
+     "moral": "A word like random is a claim; ask how it was done.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0026c",
+     "qid": "stat-018",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A researcher checks the results after every few participants and stops collecting data as soon as the p-value drops below 0.05. The paper reports the final p-value and does not mention how the stopping point was chosen.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: stopping early saves time and money.",
+      "The researcher should have kept going until the p-value was even smaller.",
+      "Stopping when the result looks good, and not saying so, makes the p-value misleading; data collection decisions should be planned or fully reported.",
+      "The sample was too large."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ASA statement says researchers should disclose all data collection decisions, along with the number of hypotheses explored, all analyses conducted, and all p-values computed. Checking repeatedly and stopping at a favorable moment gives chance many tries to produce a small p-value, and readers can't allow for that if it isn't reported.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "When you stopped collecting is part of the result.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0027",
+   "serial": 27,
+   "date": "2026-12-26",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0027a",
+     "qid": "design-013",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "To learn how a common condition affects people in general, researchers study patients attending a specialist hospital clinic for it, and report the results as true of everyone with the condition.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Patients at a specialist clinic are likely to have more severe or complicated cases than people with the condition in general, so the results may not carry over.",
+      "Nothing: patients with the condition are patients with the condition.",
+      "The hospital should have been a general hospital, which would fix any problem.",
+      "The study should have used a smaller sample."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias describes selection bias: when the way people are chosen for a study makes them systematically different from the people the results are meant to describe. People who reach a specialist clinic have often been referred because their condition is harder to treat.",
+     "sources": [
+      {
+       "id": "cob-selection-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/selection-bias/"
+      }
+     ],
+     "moral": "Ask how people got into the study before applying it to everyone.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0027b",
+     "qid": "fair-017",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "You are summarizing all the evidence on a treatment, and plan to search only articles published in journals.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Include only studies that found an effect, since they are the useful ones.",
+      "Search only the largest journals.",
+      "Also search trial registries and other sources of unpublished results, since studies with disappointing results are less likely to be published.",
+      "Search only journals, since unpublished studies are poor quality."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias describes publication bias: studies with positive or striking results are more likely to be published than others. A summary built only from published articles can therefore overstate a treatment's benefit. Searching trial registries and other sources of unpublished results helps find the missing studies.",
+     "sources": [
+      {
+       "id": "cob-publication-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/publication-bias/"
+      }
+     ],
+     "moral": "The studies you can't find easily are part of the evidence.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0027c",
+     "qid": "src-012",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Exaggerating a study in a press release is worth it, because exaggerated stories get much more news coverage.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, because press releases are never read by journalists.",
+      "No. A study of health press releases found little evidence that exaggeration increased news coverage.",
+      "Yes. Exaggeration is the main reason studies make the news.",
+      "Yes, as long as the paper itself is accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Sumner and colleagues compared press releases with and without exaggeration and found little evidence that the exaggerated ones were picked up by the news more often. Exaggeration in the press release did, however, tend to show up in the news stories that followed.",
+     "sources": [
+      {
+       "id": "sumner-2014-exaggeration",
+       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+      }
+     ],
+     "moral": "Exaggeration spreads the error more than the story.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0028",
+   "serial": 28,
+   "date": "2026-12-27",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0028a",
+     "qid": "ai-017",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "An AI tool gave you a clear explanation of a method, and you want to quote it in your paper, citing the tool as its author.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Cite the company that makes the tool as the author.",
+      "Quote it without any citation, since the tool isn't a person.",
+      "Cite the tool as the author, since it wrote the explanation.",
+      "Find, check and cite the original sources for the method, and disclose the tool's help as the journal asks; the tool isn't an author."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE's guidance says AI tools should not be listed as authors, because they can't be responsible for the accuracy, integrity and originality of the work. The explanation's ideas come from somewhere: the sources behind a method are what a reader needs, and they need checking, since the tool can be wrong.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Cite the source of the idea, not the tool that repeated it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0028b",
+     "qid": "rev-008",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing a trial report and want to check whether the analysis was planned in advance.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask the authors to redo the analysis in a way you prefer.",
+      "Trust that it was planned, since the trial was randomized.",
+      "Judge it by whether the results look reasonable.",
+      "Look for where the trial protocol and statistical analysis plan can be found, and ask the authors for them if the report doesn't say."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The 2025 update of CONSORT asks trial reports to say where the trial protocol and statistical analysis plan can be accessed. Comparing them with the paper lets a reviewer see whether the analysis reported is the one that was planned.",
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      }
+     ],
+     "moral": "To check the plan, ask to see the plan.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0028c",
+     "qid": "stat-019",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "You are given a dataset of patient records for a class project. It includes names, birth dates and addresses, which your analysis doesn't need.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Use it as it is, since it was given to you.",
+      "Post a few example records in your report to show what the data look like.",
+      "Protect the people in the data: work without the identifying details you don't need, keep the data secure, and follow the rules you were given for using it.",
+      "Share it with classmates so everyone can check your work."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ASA's Ethical Guidelines for Statistical Practice ask practitioners to protect the privacy and confidentiality of the people whose data they use, and to follow the conditions under which the data were provided. Removing details the analysis doesn't need is one simple way to lower the risk.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "The people in the data are still people.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0029",
+   "serial": 29,
+   "date": "2026-12-28",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0029a",
+     "qid": "design-014",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "An observational study finds that patients who received a new drug did worse than patients who didn't. Doctors had tended to give the drug to their sickest patients.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Conclude that the drug is harmful.",
+      "Conclude that the drug works, since doctors chose it for the sickest patients.",
+      "Ignore how sick the patients were, since it isn't the drug.",
+      "Account for how sick the patients were before comparing: the sickest patients would be expected to do worse whatever they received."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias describes confounding: a factor linked both to the treatment and to the outcome, here how sick the patients were, can make a treatment look harmful or helpful when it isn't. In an observational study, who gets a treatment is decided for reasons that may themselves affect the outcome.",
+     "sources": [
+      {
+       "id": "cob-confounding",
+       "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/confounding/"
+      }
+     ],
+     "moral": "Ask why some people got the treatment, not just how they did.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0029b",
+     "qid": "fair-018",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "In a trial of a new treatment, patients in the treatment group are checked for a complication every month. Patients in the control group are checked once, at the end of the year.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The treatment group should be checked less often, to save money.",
+      "The trial should be longer.",
+      "Nothing: the control group doesn't need as much attention.",
+      "The outcome is measured differently in the two groups, so complications are more likely to be found in the group checked more often; both groups should be checked the same way."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook's chapter on risk of bias asks whether the way the outcome was measured or found could have differed between the groups. If one group is looked at more closely, a difference between groups can come from the looking, not the treatment.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "Measure both groups the same way, or the measuring becomes the result.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0029c",
+     "qid": "src-013",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A journal's website lists several well-known scientists on its editorial board. When you look at one of their own pages, the journal isn't mentioned anywhere.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Be cautious: false or misleading information is a sign of a predatory journal, so check whether the board members really serve before trusting the journal.",
+      "Trust the journal, since well-known scientists are on its board.",
+      "Trust the journal, since scientists don't list every role on their own pages.",
+      "Report the scientists for joining a bad journal."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The consensus definition published in Nature lists false or misleading information as one of the marks of predatory journals and publishers. A board member's own page that doesn't mention the journal is not proof, but it is a reason to check before submitting to or citing the journal.",
+     "sources": [
+      {
+       "id": "predatory-2019",
+       "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+       "url": "https://doi.org/10.1038/d41586-019-03759-y"
+      }
+     ],
+     "moral": "A famous name on a website is a claim, not a credential.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0030",
+   "serial": 30,
+   "date": "2026-12-29",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0030a",
+     "qid": "ai-018",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "Newer AI tools no longer make up citations, so their reference lists can be used as they are.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Made-up citations were a problem only with early tools.",
+      "No, and the newer tools make up more citations than older ones.",
+      "Yes, if the reference list is formatted correctly.",
+      "No. In a study comparing an older and a newer version of a chatbot, the newer one made up fewer citations but still made some up, so every citation needs checking."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Walters and Wilder compared literature reviews written by an older and a newer version of a chatbot. The newer version fabricated fewer citations, but it still produced some that didn't exist, and errors in real citations remained. Improvement isn't the same as reliability.",
+     "sources": [
+      {
+       "id": "walters-wilder-2023",
+       "citation": "Walters, W. H., and Wilder, E. I. \"Fabrication and errors in the bibliographic citations generated by ChatGPT.\" Scientific Reports 13: 14045, 2023.",
+       "url": "https://doi.org/10.1038/s41598-023-41032-5"
+      }
+     ],
+     "moral": "Fewer made-up citations is still not none.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0030b",
+     "qid": "stat-020",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "If you are paid by the company whose product you are analyzing, there's no need to mention it, as long as your analysis is honest.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, unless the payment is large.",
+      "No. Conflicts of interest should be disclosed, so readers can weigh the work knowing about them.",
+      "Yes. Honest work speaks for itself.",
+      "No. Anyone paid by the company must refuse the work."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ASA's ethical guidelines ask practitioners to disclose conflicts of interest, financial and otherwise, that could affect their work or how it is perceived. Disclosure doesn't mean the work is wrong; it lets readers judge it with the full picture.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "Disclose the interest; let the work stand next to it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0030c",
+     "qid": "design-015",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "An experiment doesn't need a control group if you measure everyone before and after the treatment.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Without a control group, you can't tell whether a change came from the treatment or from something else that happened over the same time.",
+      "Yes. Before and after shows exactly what the treatment did.",
+      "No. A control group is only needed when the treatment is a pill.",
+      "Yes, if the change is large."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenStax's section on experimental design explains that a control group, often given a placebo, guards against the power of suggestion, and that random assignment makes the treatment the only difference imposed between the groups. Without a comparison group, there is nothing to separate the treatment from everything else that changed over the same time.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "Before-and-after needs a without-to-compare.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0031",
+   "serial": 31,
+   "date": "2026-12-30",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0031a",
+     "qid": "fair-019",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "A trial assigns patients by the day they arrive: Monday, Wednesday and Friday patients get the new treatment, and Tuesday and Thursday patients get the usual one.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Assignment by day is predictable, so staff can know or influence who gets which treatment; it should be truly random and concealed.",
+      "The new treatment should get all five days.",
+      "Weekend patients should be included.",
+      "Nothing: the day someone arrives is effectively random."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook explains that with a fixed assignment rule, such as alternation, date of birth or day of admission, future assignments can be anticipated, so the people enrolling patients can steer who goes where. The Catalogue of Bias describes the allocation bias this can cause.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      },
+      {
+       "id": "cob-allocation-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/allocation-bias/"
+      }
+     ],
+     "moral": "If you can predict the next assignment, it isn't random enough.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0031b",
+     "qid": "ai-019",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "AI summaries of research are more cautious than summaries written by people.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. AI summaries are always wrong, so they are no use at all.",
+      "Yes. AI tools are trained to avoid overstating.",
+      "Yes, because AI tools copy the study's own words.",
+      "No. One study found AI summaries were far more likely than human-written summaries of the same research to state the findings more broadly than the evidence allowed."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Peters and Chin-Yee compared AI-generated summaries of scientific studies with the original texts and with summaries written by experts. The AI summaries were much more likely to generalize the findings more broadly than the human-written summaries did.",
+     "sources": [
+      {
+       "id": "peters-2025-generalization",
+       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+      }
+     ],
+     "moral": "Check an AI summary for claims bigger than the study's.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0031c",
+     "qid": "stat-021",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "You want to study how often people visit their doctor, and you are offered a large dataset that an insurance company collected for billing.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Use it, since a large dataset is always reliable.",
+      "Find out how and why the data were collected, check whether they fit your question, and report the limits that come from their original purpose.",
+      "Use it, and leave out any mention of where it came from.",
+      "Refuse it, since data collected for another purpose can never be used."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ASA's ethical guidelines ask practitioners to communicate where their data came from and how fit they are for the use at hand, and to be open about assumptions and limitations. Data gathered for billing, for example, may leave out visits that weren't billed or people without that insurance.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "Ask what the data were collected for before asking them something new.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0032",
+   "serial": 32,
+   "date": "2026-12-31",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0032a",
+     "qid": "design-016",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "If few people answer a survey, sending it to many more people fixes the problem.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. If the people who answer differ from those who don't, more answers from the same kind of people still give a biased picture.",
+      "No. Surveys with low response should never be used.",
+      "Yes. A bigger sample always fixes bias.",
+      "Yes, if the total number of answers reaches a thousand."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias describes non-response bias: when the people who respond differ in important ways from those who don't, the results are skewed, however many responses there are. A larger sample makes an estimate more precise, not less biased.",
+     "sources": [
+      {
+       "id": "cob-non-response-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Non-response bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/non-response-bias/"
+      }
+     ],
+     "moral": "More answers from the same people isn't a better picture of everyone.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0032b",
+     "qid": "fair-020",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "In a trial, the doctors caring for patients know who received the new treatment, and give the patients in the control group extra care to make up for it.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Nothing: the control group deserves extra care.",
+      "The extra care, not just the treatment, now differs between the groups, which can blur or distort the comparison; care should differ only in the treatment being tested.",
+      "It only matters if the patients find out.",
+      "It makes the trial fairer, since both groups now get something."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook's chapter on risk of bias includes deviations from the intended treatments, such as extra care given because staff know the groups. The Catalogue of Bias explains that a lack of blinding among those giving care can lead to this. Then the groups differ in more than the treatment being tested.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      },
+      {
+       "id": "cob-lack-of-blinding",
+       "citation": "Catalogue of Bias Collaboration. \"Lack of blinding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/lack-of-blinding/"
+      }
+     ],
+     "moral": "Only the treatment should differ between the groups.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0032c",
+     "qid": "ai-020",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A study reports that a program \"was effective for the participants in this trial\". An AI summary of it says the program \"is effective\".",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: the two sentences mean the same thing.",
+      "The summary is better, since it is shorter.",
+      "The original is wrong to use the past tense.",
+      "The summary turns a finding about the people studied into a general claim about everyone, which the study didn't show."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Peters and Chin-Yee found that one way AI summaries overgeneralized was by changing a careful, past-tense statement about the people studied into a general, present-tense claim. Small wording changes like this make a result sound as if it holds for everyone, always.",
+     "sources": [
+      {
+       "id": "peters-2025-generalization",
+       "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+      }
+     ],
+     "moral": "\"Was effective here\" and \"is effective\" are different claims.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0033",
+   "serial": 33,
+   "date": "2027-01-01",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0033a",
+     "qid": "stat-022",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Using another analyst's code or results in your report is fine without credit, if you made it better.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, so you should never reuse anyone's code.",
+      "No. Credit the work of others that you use, whether you changed it or not.",
+      "Yes. Improving it makes it yours.",
+      "Yes, if the code was posted publicly."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ASA's ethical guidelines ask practitioners to respect and acknowledge the contributions and intellectual property of others. Reusing good work is common and useful; passing it off as your own is not.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "Build on others' work, and say whose work it was.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0033b",
+     "qid": "fair-021",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If the groups in a randomized trial differ a little at the start, the randomization must have failed.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, so the trial should be thrown out.",
+      "No. Small differences are expected by chance; very large or many differences, though, can be a sign that something went wrong with the randomization.",
+      "No. Differences at the start never matter in a randomized trial.",
+      "Yes. Randomization always produces identical groups."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Cochrane Handbook explains that randomization balances groups on average, so small chance differences at the start are expected. It treats baseline differences larger than chance would explain as a possible sign of problems with the randomization process.",
+     "sources": [
+      {
+       "id": "cochrane-rob-ch8",
+       "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      }
+     ],
+     "moral": "Chance makes small differences; only big ones raise questions.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0033c",
+     "qid": "fair-022",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Whether a trial's data can be shared with other researchers is a private matter; the report needn't say.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Data sharing is up to the researchers and doesn't belong in the report.",
+      "Yes, unless a journal asks.",
+      "No. Every trial must post all its raw data publicly.",
+      "No. CONSORT asks trial reports to say whether and how the data and other materials can be accessed, so others can check and build on the results."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The 2025 update of CONSORT added items on open science, including where the trial protocol can be found and whether and how the trial's data can be shared. Saying so in the report lets readers know what they could check for themselves.",
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      }
+     ],
+     "moral": "Say where the data are, even if the answer is \"not shareable\".",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -5170,6 +6104,981 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "moral": "Compare the effects, not which side of 0.05 they landed on.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-016",
+   "serial": 74,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-016",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "AI tools can't be authors only because journal rules haven't caught up yet.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Authorship carries duties a tool can't meet: taking responsibility for the work, declaring conflicts of interest, and agreeing to copyright and license terms.",
+    "Yes. Once the tools are good enough, they will be listed as authors.",
+    "No. AI tools can't be authors because they make mistakes.",
+    "Yes. The rule is only about avoiding confusion over names."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "COPE's position statement says AI tools can't meet the requirements for authorship, because they can't take responsibility for the submitted work, can't say whether they have conflicts of interest, and can't manage copyright and license agreements. ICMJE gives the same reason about responsibility for the work's accuracy and integrity.",
+   "sources": [
+    {
+     "id": "cope-ai-2023",
+     "citation": "Committee on Publication Ethics (COPE). \"Authorship and AI tools: COPE position statement.\" February 2023.",
+     "url": "https://publicationethics.org/cope-position-statements/ai-author",
+     "checked": "2026-11-30"
+    },
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "An author is someone who can answer for the work.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-017",
+   "serial": 75,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-017",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "An AI tool gave you a clear explanation of a method, and you want to quote it in your paper, citing the tool as its author.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Cite the company that makes the tool as the author.",
+    "Quote it without any citation, since the tool isn't a person.",
+    "Cite the tool as the author, since it wrote the explanation.",
+    "Find, check and cite the original sources for the method, and disclose the tool's help as the journal asks; the tool isn't an author."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE's guidance says AI tools should not be listed as authors, because they can't be responsible for the accuracy, integrity and originality of the work. The explanation's ideas come from somewhere: the sources behind a method are what a reader needs, and they need checking, since the tool can be wrong.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Cite the source of the idea, not the tool that repeated it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-018",
+   "serial": 76,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-018",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "Newer AI tools no longer make up citations, so their reference lists can be used as they are.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Made-up citations were a problem only with early tools.",
+    "No, and the newer tools make up more citations than older ones.",
+    "Yes, if the reference list is formatted correctly.",
+    "No. In a study comparing an older and a newer version of a chatbot, the newer one made up fewer citations but still made some up, so every citation needs checking."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Walters and Wilder compared literature reviews written by an older and a newer version of a chatbot. The newer version fabricated fewer citations, but it still produced some that didn't exist, and errors in real citations remained. Improvement isn't the same as reliability.",
+   "sources": [
+    {
+     "id": "walters-wilder-2023",
+     "citation": "Walters, W. H., and Wilder, E. I. \"Fabrication and errors in the bibliographic citations generated by ChatGPT.\" Scientific Reports 13: 14045, 2023.",
+     "url": "https://doi.org/10.1038/s41598-023-41032-5"
+    }
+   ],
+   "moral": "Fewer made-up citations is still not none.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-019",
+   "serial": 77,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-019",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "AI summaries of research are more cautious than summaries written by people.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. AI summaries are always wrong, so they are no use at all.",
+    "Yes. AI tools are trained to avoid overstating.",
+    "Yes, because AI tools copy the study's own words.",
+    "No. One study found AI summaries were far more likely than human-written summaries of the same research to state the findings more broadly than the evidence allowed."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Peters and Chin-Yee compared AI-generated summaries of scientific studies with the original texts and with summaries written by experts. The AI summaries were much more likely to generalize the findings more broadly than the human-written summaries did.",
+   "sources": [
+    {
+     "id": "peters-2025-generalization",
+     "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+    }
+   ],
+   "moral": "Check an AI summary for claims bigger than the study's.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-020",
+   "serial": 78,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-020",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "A study reports that a program \"was effective for the participants in this trial\". An AI summary of it says the program \"is effective\".",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: the two sentences mean the same thing.",
+    "The summary is better, since it is shorter.",
+    "The original is wrong to use the past tense.",
+    "The summary turns a finding about the people studied into a general claim about everyone, which the study didn't show."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Peters and Chin-Yee found that one way AI summaries overgeneralized was by changing a careful, past-tense statement about the people studied into a general, present-tense claim. Small wording changes like this make a result sound as if it holds for everyone, always.",
+   "sources": [
+    {
+     "id": "peters-2025-generalization",
+     "citation": "Peters, U., and Chin-Yee, B. \"Generalization bias in large language model summarization of scientific research.\" Royal Society Open Science 12(4):241776, 2025.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12042776/"
+    }
+   ],
+   "moral": "\"Was effective here\" and \"is effective\" are different claims.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-012",
+   "serial": 79,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-012",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "In a double-blind study, the participants don't know who gets the treatment, but the researchers working with them do.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. In a double-blind study, neither the participants nor the researchers working with them know who is getting which treatment.",
+    "No. Double-blind means two separate groups of participants are blinded.",
+    "No. It means the researchers don't know the hypothesis.",
+    "Yes. That is what double-blind means."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenStax's section on experimental design explains that in a double-blind experiment, both the subjects and the researchers who interact with them are kept unaware of who is in which group. Blinding the researchers too keeps their expectations from shaping how they treat or assess participants.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "Double-blind means the people giving the treatment don't know either.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-013",
+   "serial": 80,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-013",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "To learn how a common condition affects people in general, researchers study patients attending a specialist hospital clinic for it, and report the results as true of everyone with the condition.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Patients at a specialist clinic are likely to have more severe or complicated cases than people with the condition in general, so the results may not carry over.",
+    "Nothing: patients with the condition are patients with the condition.",
+    "The hospital should have been a general hospital, which would fix any problem.",
+    "The study should have used a smaller sample."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias describes selection bias: when the way people are chosen for a study makes them systematically different from the people the results are meant to describe. People who reach a specialist clinic have often been referred because their condition is harder to treat.",
+   "sources": [
+    {
+     "id": "cob-selection-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Selection bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/selection-bias/"
+    }
+   ],
+   "moral": "Ask how people got into the study before applying it to everyone.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-014",
+   "serial": 81,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-014",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "An observational study finds that patients who received a new drug did worse than patients who didn't. Doctors had tended to give the drug to their sickest patients.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Conclude that the drug is harmful.",
+    "Conclude that the drug works, since doctors chose it for the sickest patients.",
+    "Ignore how sick the patients were, since it isn't the drug.",
+    "Account for how sick the patients were before comparing: the sickest patients would be expected to do worse whatever they received."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias describes confounding: a factor linked both to the treatment and to the outcome, here how sick the patients were, can make a treatment look harmful or helpful when it isn't. In an observational study, who gets a treatment is decided for reasons that may themselves affect the outcome.",
+   "sources": [
+    {
+     "id": "cob-confounding",
+     "citation": "Catalogue of Bias Collaboration. \"Confounding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/confounding/"
+    }
+   ],
+   "moral": "Ask why some people got the treatment, not just how they did.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-015",
+   "serial": 82,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-015",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "An experiment doesn't need a control group if you measure everyone before and after the treatment.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Without a control group, you can't tell whether a change came from the treatment or from something else that happened over the same time.",
+    "Yes. Before and after shows exactly what the treatment did.",
+    "No. A control group is only needed when the treatment is a pill.",
+    "Yes, if the change is large."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenStax's section on experimental design explains that a control group, often given a placebo, guards against the power of suggestion, and that random assignment makes the treatment the only difference imposed between the groups. Without a comparison group, there is nothing to separate the treatment from everything else that changed over the same time.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "Before-and-after needs a without-to-compare.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-016",
+   "serial": 83,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-016",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "If few people answer a survey, sending it to many more people fixes the problem.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. If the people who answer differ from those who don't, more answers from the same kind of people still give a biased picture.",
+    "No. Surveys with low response should never be used.",
+    "Yes. A bigger sample always fixes bias.",
+    "Yes, if the total number of answers reaches a thousand."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias describes non-response bias: when the people who respond differ in important ways from those who don't, the results are skewed, however many responses there are. A larger sample makes an estimate more precise, not less biased.",
+   "sources": [
+    {
+     "id": "cob-non-response-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Non-response bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/non-response-bias/"
+    }
+   ],
+   "moral": "More answers from the same people isn't a better picture of everyone.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-016",
+   "serial": 84,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-016",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "In a trial, each participant should be analyzed in the group for the treatment they actually took, not the one they were assigned to.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Anyone who didn't take their assigned treatment must be counted as a failure in both groups.",
+    "No. To keep the fair comparison that randomization created, participants are usually analyzed in the groups they were assigned to, whatever they ended up taking.",
+    "Yes. Only the treatment actually taken can show an effect.",
+    "Yes, and anyone who switched should be dropped."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook's chapter on risk of bias explains that analyzing participants in the groups to which they were randomized, often called intention to treat, estimates the effect of assigning a treatment and keeps the balance that randomization created. Moving people between groups by what they actually took can bring back the differences randomization removed.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "Analyze people where chance put them.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-017",
+   "serial": 85,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-017",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "You are summarizing all the evidence on a treatment, and plan to search only articles published in journals.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Include only studies that found an effect, since they are the useful ones.",
+    "Search only the largest journals.",
+    "Also search trial registries and other sources of unpublished results, since studies with disappointing results are less likely to be published.",
+    "Search only journals, since unpublished studies are poor quality."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias describes publication bias: studies with positive or striking results are more likely to be published than others. A summary built only from published articles can therefore overstate a treatment's benefit. Searching trial registries and other sources of unpublished results helps find the missing studies.",
+   "sources": [
+    {
+     "id": "cob-publication-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Publication bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/publication-bias/"
+    }
+   ],
+   "moral": "The studies you can't find easily are part of the evidence.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-018",
+   "serial": 86,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-018",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "In a trial of a new treatment, patients in the treatment group are checked for a complication every month. Patients in the control group are checked once, at the end of the year.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The treatment group should be checked less often, to save money.",
+    "The trial should be longer.",
+    "Nothing: the control group doesn't need as much attention.",
+    "The outcome is measured differently in the two groups, so complications are more likely to be found in the group checked more often; both groups should be checked the same way."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook's chapter on risk of bias asks whether the way the outcome was measured or found could have differed between the groups. If one group is looked at more closely, a difference between groups can come from the looking, not the treatment.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "Measure both groups the same way, or the measuring becomes the result.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-019",
+   "serial": 87,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-019",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "A trial assigns patients by the day they arrive: Monday, Wednesday and Friday patients get the new treatment, and Tuesday and Thursday patients get the usual one.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Assignment by day is predictable, so staff can know or influence who gets which treatment; it should be truly random and concealed.",
+    "The new treatment should get all five days.",
+    "Weekend patients should be included.",
+    "Nothing: the day someone arrives is effectively random."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook explains that with a fixed assignment rule, such as alternation, date of birth or day of admission, future assignments can be anticipated, so the people enrolling patients can steer who goes where. The Catalogue of Bias describes the allocation bias this can cause.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    },
+    {
+     "id": "cob-allocation-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/allocation-bias/"
+    }
+   ],
+   "moral": "If you can predict the next assignment, it isn't random enough.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-020",
+   "serial": 88,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-020",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "In a trial, the doctors caring for patients know who received the new treatment, and give the patients in the control group extra care to make up for it.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Nothing: the control group deserves extra care.",
+    "The extra care, not just the treatment, now differs between the groups, which can blur or distort the comparison; care should differ only in the treatment being tested.",
+    "It only matters if the patients find out.",
+    "It makes the trial fairer, since both groups now get something."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook's chapter on risk of bias includes deviations from the intended treatments, such as extra care given because staff know the groups. The Catalogue of Bias explains that a lack of blinding among those giving care can lead to this. Then the groups differ in more than the treatment being tested.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    },
+    {
+     "id": "cob-lack-of-blinding",
+     "citation": "Catalogue of Bias Collaboration. \"Lack of blinding.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/lack-of-blinding/"
+    }
+   ],
+   "moral": "Only the treatment should differ between the groups.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-021",
+   "serial": 89,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-021",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If the groups in a randomized trial differ a little at the start, the randomization must have failed.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, so the trial should be thrown out.",
+    "No. Small differences are expected by chance; very large or many differences, though, can be a sign that something went wrong with the randomization.",
+    "No. Differences at the start never matter in a randomized trial.",
+    "Yes. Randomization always produces identical groups."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook explains that randomization balances groups on average, so small chance differences at the start are expected. It treats baseline differences larger than chance would explain as a possible sign of problems with the randomization process.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    }
+   ],
+   "moral": "Chance makes small differences; only big ones raise questions.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-022",
+   "serial": 90,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-022",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Whether a trial's data can be shared with other researchers is a private matter; the report needn't say.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Data sharing is up to the researchers and doesn't belong in the report.",
+    "Yes, unless a journal asks.",
+    "No. Every trial must post all its raw data publicly.",
+    "No. CONSORT asks trial reports to say whether and how the data and other materials can be accessed, so others can check and build on the results."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The 2025 update of CONSORT added items on open science, including where the trial protocol can be found and whether and how the trial's data can be shared. Saying so in the report lets readers know what they could check for themselves.",
+   "sources": [
+    {
+     "id": "consort-2025",
+     "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+    }
+   ],
+   "moral": "Say where the data are, even if the answer is \"not shareable\".",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-007",
+   "serial": 91,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-007",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A trial report you are reviewing says participants were \"randomly assigned\" to the two groups, and gives no other details.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Ask how the random sequence was made and how it was hidden from the people enrolling participants, since that is what makes the assignment fair.",
+    "Ask for more participants.",
+    "Nothing: \"randomly assigned\" says enough.",
+    "Ask the authors to remove the word \"randomly\"."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The Cochrane Handbook judges a trial's randomization by how the sequence was generated and whether it was concealed from those enrolling participants. A report that only says \"random\" gives a reader no way to tell whether either was done well, so a reviewer should ask.",
+   "sources": [
+    {
+     "id": "cochrane-rob-ch8",
+     "citation": "Higgins, J. P. T., et al. \"Chapter 8: Assessing risk of bias in a randomized trial.\" Cochrane Handbook for Systematic Reviews of Interventions, version 6.5. Cochrane, 2024.",
+     "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+    },
+    {
+     "id": "cob-allocation-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Allocation bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/allocation-bias/"
+    }
+   ],
+   "moral": "A word like random is a claim; ask how it was done.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-008",
+   "serial": 92,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-008",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You are reviewing a trial report and want to check whether the analysis was planned in advance.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask the authors to redo the analysis in a way you prefer.",
+    "Trust that it was planned, since the trial was randomized.",
+    "Judge it by whether the results look reasonable.",
+    "Look for where the trial protocol and statistical analysis plan can be found, and ask the authors for them if the report doesn't say."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The 2025 update of CONSORT asks trial reports to say where the trial protocol and statistical analysis plan can be accessed. Comparing them with the paper lets a reviewer see whether the analysis reported is the one that was planned.",
+   "sources": [
+    {
+     "id": "consort-2025",
+     "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+    }
+   ],
+   "moral": "To check the plan, ask to see the plan.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-011",
+   "serial": 93,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-011",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A news story tells readers to change their diet because of a new study. You check the study: it measured a substance in the blood and gave no advice about diet.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Follow the advice, since journalists check with the researchers.",
+    "Follow the advice, since it is based on a study.",
+    "Ignore the study entirely, since it gave no advice.",
+    "Treat the advice as going beyond the study: the study measured a blood level, and it didn't test whether changing your diet helps."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Sumner and colleagues found that advice to readers that went beyond what a study showed was one of the common kinds of exaggeration in health news, and that it often started in the press release. A study that measured something in the blood hasn't shown that changing what you eat makes a difference.",
+   "sources": [
+    {
+     "id": "sumner-2014-exaggeration",
+     "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+    }
+   ],
+   "moral": "Advice needs evidence about the advice.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-012",
+   "serial": 94,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-012",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "Exaggerating a study in a press release is worth it, because exaggerated stories get much more news coverage.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, because press releases are never read by journalists.",
+    "No. A study of health press releases found little evidence that exaggeration increased news coverage.",
+    "Yes. Exaggeration is the main reason studies make the news.",
+    "Yes, as long as the paper itself is accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Sumner and colleagues compared press releases with and without exaggeration and found little evidence that the exaggerated ones were picked up by the news more often. Exaggeration in the press release did, however, tend to show up in the news stories that followed.",
+   "sources": [
+    {
+     "id": "sumner-2014-exaggeration",
+     "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
+    }
+   ],
+   "moral": "Exaggeration spreads the error more than the story.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-013",
+   "serial": 95,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-013",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A journal's website lists several well-known scientists on its editorial board. When you look at one of their own pages, the journal isn't mentioned anywhere.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Be cautious: false or misleading information is a sign of a predatory journal, so check whether the board members really serve before trusting the journal.",
+    "Trust the journal, since well-known scientists are on its board.",
+    "Trust the journal, since scientists don't list every role on their own pages.",
+    "Report the scientists for joining a bad journal."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The consensus definition published in Nature lists false or misleading information as one of the marks of predatory journals and publishers. A board member's own page that doesn't mention the journal is not proof, but it is a reason to check before submitting to or citing the journal.",
+   "sources": [
+    {
+     "id": "predatory-2019",
+     "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+     "url": "https://doi.org/10.1038/d41586-019-03759-y"
+    }
+   ],
+   "moral": "A famous name on a website is a claim, not a credential.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-017",
+   "serial": 96,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-017",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A very small p-value proves the researcher's own hypothesis is right.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. A small p-value means the data are probably wrong.",
+    "No. A small p-value says the data fit poorly with a particular model, usually one of no effect, and only if that model's assumptions hold; it doesn't single out the researcher's explanation.",
+    "Yes. The smaller the p-value, the more certain the hypothesis.",
+    "Yes, if the p-value is below 0.001."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ASA statement explains that the smaller the p-value, the greater the incompatibility of the data with the model being tested, provided the assumptions behind the p-value hold. That incompatibility can cast doubt on the model or on its assumptions; other explanations besides the researcher's own hypothesis may still fit the data.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "Ruling out one model doesn't prove your favorite one.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-018",
+   "serial": 97,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-018",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A researcher checks the results after every few participants and stops collecting data as soon as the p-value drops below 0.05. The paper reports the final p-value and does not mention how the stopping point was chosen.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: stopping early saves time and money.",
+    "The researcher should have kept going until the p-value was even smaller.",
+    "Stopping when the result looks good, and not saying so, makes the p-value misleading; data collection decisions should be planned or fully reported.",
+    "The sample was too large."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ASA statement says researchers should disclose all data collection decisions, along with the number of hypotheses explored, all analyses conducted, and all p-values computed. Checking repeatedly and stopping at a favorable moment gives chance many tries to produce a small p-value, and readers can't allow for that if it isn't reported.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "When you stopped collecting is part of the result.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-019",
+   "serial": 98,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-019",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "You are given a dataset of patient records for a class project. It includes names, birth dates and addresses, which your analysis doesn't need.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Use it as it is, since it was given to you.",
+    "Post a few example records in your report to show what the data look like.",
+    "Protect the people in the data: work without the identifying details you don't need, keep the data secure, and follow the rules you were given for using it.",
+    "Share it with classmates so everyone can check your work."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ASA's Ethical Guidelines for Statistical Practice ask practitioners to protect the privacy and confidentiality of the people whose data they use, and to follow the conditions under which the data were provided. Removing details the analysis doesn't need is one simple way to lower the risk.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "The people in the data are still people.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-020",
+   "serial": 99,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-020",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "If you are paid by the company whose product you are analyzing, there's no need to mention it, as long as your analysis is honest.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, unless the payment is large.",
+    "No. Conflicts of interest should be disclosed, so readers can weigh the work knowing about them.",
+    "Yes. Honest work speaks for itself.",
+    "No. Anyone paid by the company must refuse the work."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ASA's ethical guidelines ask practitioners to disclose conflicts of interest, financial and otherwise, that could affect their work or how it is perceived. Disclosure doesn't mean the work is wrong; it lets readers judge it with the full picture.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "Disclose the interest; let the work stand next to it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-021",
+   "serial": 100,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-021",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "You want to study how often people visit their doctor, and you are offered a large dataset that an insurance company collected for billing.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Use it, since a large dataset is always reliable.",
+    "Find out how and why the data were collected, check whether they fit your question, and report the limits that come from their original purpose.",
+    "Use it, and leave out any mention of where it came from.",
+    "Refuse it, since data collected for another purpose can never be used."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ASA's ethical guidelines ask practitioners to communicate where their data came from and how fit they are for the use at hand, and to be open about assumptions and limitations. Data gathered for billing, for example, may leave out visits that weren't billed or people without that insurance.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "Ask what the data were collected for before asking them something new.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-022",
+   "serial": 101,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-022",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Using another analyst's code or results in your report is fine without credit, if you made it better.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, so you should never reuse anyone's code.",
+    "No. Credit the work of others that you use, whether you changed it or not.",
+    "Yes. Improving it makes it yours.",
+    "Yes, if the code was posted publicly."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ASA's ethical guidelines ask practitioners to respect and acknowledge the contributions and intellectual property of others. Reusing good work is common and useful; passing it off as your own is not.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "Build on others' work, and say whose work it was.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

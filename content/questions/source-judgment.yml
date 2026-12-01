@@ -216,7 +216,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 4 drafts (2026-12-01), for Mike's review.
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
 
 - id: src-011
   type: source-judgment
@@ -237,8 +237,8 @@
     makes a difference.
   sources: [sumner-2014-exaggeration]
   moral: Advice needs evidence about the advice.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-012
   type: source-judgment
@@ -256,8 +256,8 @@
     press release did, however, tend to show up in the news stories that followed.
   sources: [sumner-2014-exaggeration]
   moral: Exaggeration spreads the error more than the story.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-013
   type: source-judgment
@@ -278,5 +278,5 @@
     journal.
   sources: [predatory-2019]
   moral: A famous name on a website is a claim, not a credential.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

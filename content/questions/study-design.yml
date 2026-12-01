@@ -239,7 +239,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 4 drafts (2026-12-01), for Mike's review.
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
 
 - id: design-012
   type: study-design
@@ -258,8 +258,8 @@
     participants.
   sources: [openstax-stats-1-4]
   moral: Double-blind means the people giving the treatment don't know either.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-013
   type: study-design
@@ -281,8 +281,8 @@
     treat.
   sources: [cob-selection-bias]
   moral: Ask how people got into the study before applying it to everyone.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-014
   type: study-design
@@ -303,8 +303,8 @@
     themselves affect the outcome.
   sources: [cob-confounding]
   moral: Ask why some people got the treatment, not just how they did.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-015
   type: study-design
@@ -323,8 +323,8 @@
     separate the treatment from everything else that changed over the same time.
   sources: [openstax-stats-1-4]
   moral: Before-and-after needs a without-to-compare.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-016
   type: study-design
@@ -342,5 +342,5 @@
     A larger sample makes an estimate more precise, not less biased.
   sources: [cob-non-response-bias]
   moral: More answers from the same people isn't a better picture of everyone.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

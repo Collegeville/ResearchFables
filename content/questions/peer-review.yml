@@ -126,7 +126,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 4 drafts (2026-12-01), for Mike's review.
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
 
 - id: rev-007
   type: peer-review
@@ -147,8 +147,8 @@
     gives a reader no way to tell whether either was done well, so a reviewer should ask.
   sources: [cochrane-rob-ch8, cob-allocation-bias]
   moral: A word like random is a claim; ask how it was done.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-008
   type: peer-review
@@ -168,5 +168,5 @@
     analysis reported is the one that was planned.
   sources: [consort-2025]
   moral: To check the plan, ask to see the plan.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

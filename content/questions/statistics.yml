@@ -350,7 +350,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 4 drafts (2026-12-01), for Mike's review.
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
 
 - id: stat-017
   type: statistics
@@ -369,8 +369,8 @@
     the researcher's own hypothesis may still fit the data.
   sources: [asa-2016]
   moral: Ruling out one model doesn't prove your favorite one.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-018
   type: statistics
@@ -392,8 +392,8 @@
     p-value, and readers can't allow for that if it isn't reported.
   sources: [asa-2016]
   moral: When you stopped collecting is part of the result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-019
   type: statistics
@@ -414,8 +414,8 @@
     the risk.
   sources: [asa-ethics-2022]
   moral: The people in the data are still people.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-020
   type: statistics
@@ -433,8 +433,8 @@
     the work is wrong; it lets readers judge it with the full picture.
   sources: [asa-ethics-2022]
   moral: Disclose the interest; let the work stand next to it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-021
   type: statistics
@@ -455,8 +455,8 @@
     that insurance.
   sources: [asa-ethics-2022]
   moral: Ask what the data were collected for before asking them something new.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-022
   type: statistics
@@ -474,5 +474,5 @@
     your own is not.
   sources: [asa-ethics-2022]
   moral: Build on others' work, and say whose work it was.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

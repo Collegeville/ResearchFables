@@ -328,7 +328,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 4 drafts (2026-12-01), for Mike's review.
+# Batch 4 (2026-12-01), reviewed by Mike on the review page.
 
 - id: ai-016
   type: ai-in-research
@@ -347,8 +347,8 @@
     responsibility for the work's accuracy and integrity.
   sources: [cope-ai-2023, icmje-ai]
   moral: An author is someone who can answer for the work.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-017
   type: ai-in-research
@@ -369,8 +369,8 @@
     checking, since the tool can be wrong.
   sources: [icmje-ai]
   moral: Cite the source of the idea, not the tool that repeated it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-018
   type: ai-in-research
@@ -388,8 +388,8 @@
     exist, and errors in real citations remained. Improvement isn't the same as reliability.
   sources: [walters-wilder-2023]
   moral: Fewer made-up citations is still not none.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-019
   type: ai-in-research
@@ -407,8 +407,8 @@
     generalize the findings more broadly than the human-written summaries did.
   sources: [peters-2025-generalization]
   moral: Check an AI summary for claims bigger than the study's.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-020
   type: ai-in-research
@@ -428,5 +428,5 @@
     wording changes like this make a result sound as if it holds for everyone, always.
   sources: [peters-2025-generalization]
   moral: '"Was effective here" and "is effective" are different claims.'
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

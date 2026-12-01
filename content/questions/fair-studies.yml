@@ -171,7 +171,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: fair-009
   type: fair-studies
@@ -191,8 +191,8 @@
     missing data were handled.
   sources: [cochrane-rob-ch8, consort-2025]
   moral: Who leaves a trial can change what it seems to show.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-010
   type: fair-studies
@@ -213,8 +213,8 @@
     a trial's randomization.
   sources: [cob-allocation-bias, cochrane-rob-ch8]
   moral: A random list only works if no one can read ahead.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-011
   type: fair-studies
@@ -234,8 +234,8 @@
     own item. A treatment can't be judged fairly without both sides of the balance.
   sources: [consort-2025]
   moral: Silence about harms is not evidence of safety.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-012
   type: fair-studies
@@ -253,8 +253,8 @@
     means much, and guards against stopping or adding participants once the results look good.
   sources: [consort-2025]
   moral: Ask how big the trial needed to be, not just how big it was.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-013
   type: fair-studies
@@ -276,8 +276,8 @@
     it is. Exploratory findings are worth reporting as exploratory, and testing in new data.
   sources: [nosek-2018-preregistration]
   moral: A pattern you found is a question, not yet an answer.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-014
   type: fair-studies
@@ -296,8 +296,8 @@
     what was decided later.
   sources: [nosek-2018-preregistration]
   moral: A plan can change; a hidden change is the problem.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-015
   type: fair-studies
@@ -318,5 +318,5 @@
     are less a matter of judgment, and readers can weigh the results with the risk in mind.
   sources: [cob-lack-of-blinding]
   moral: When people know their group, ask how much of the result is expectation.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

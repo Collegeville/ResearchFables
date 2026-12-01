@@ -1253,7 +1253,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Flattery and speed are not peer review.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0012b",
@@ -1317,10 +1317,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check what was promised against what was reported.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0013",
@@ -1391,7 +1391,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Who chooses to take part shapes what a study can say about everyone else.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0013c",
@@ -1428,7 +1428,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0014",
@@ -1465,7 +1465,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge a journal by how it behaves, not by whether it charges.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0014b",
@@ -1523,10 +1523,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask where everyone went, not just how many are left.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0015",
@@ -1602,7 +1602,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Before blaming the coffee, ask what else coffee drinkers have in common.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0015c",
@@ -1636,10 +1636,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Who leaves a trial can change what it seems to show.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0016",
@@ -1676,7 +1676,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the study, not just the story or the press release.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0016b",
@@ -1734,10 +1734,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Not finding an effect is not the same as finding no effect.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0017",
@@ -1779,7 +1779,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "If two things change at once, you can't credit either one.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0017b",
@@ -1813,7 +1813,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A random list only works if no one can read ahead.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0017c",
@@ -1842,10 +1842,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who, or what, the study was done on.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0018",
@@ -1911,7 +1911,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Huge samples make tiny differences significant; ask how big the difference is.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0018c",
@@ -1945,10 +1945,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Chance balances what you can't see; choosing doesn't.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0019",
@@ -1985,7 +1985,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Silence about harms is not evidence of safety.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0019b",
@@ -2015,7 +2015,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the journal's policy, and be open about the preprint.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0019c",
@@ -2047,7 +2047,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0020",
@@ -2084,7 +2084,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "One number can't carry the whole weight of the evidence.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0020b",
@@ -2113,7 +2113,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "People in a study have the right to know they are in it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0020c",
@@ -2142,10 +2142,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask how big the trial needed to be, not just how big it was.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0021",
@@ -2222,7 +2222,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Count the analyses you tried, not just the one you kept.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0021c",
@@ -2251,10 +2251,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A pattern you found is a question, not yet an answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0022",
@@ -2298,7 +2298,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disclose the help, and own every word.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0022b",
@@ -2327,7 +2327,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An analysis answers the question; it doesn't argue for an answer chosen in advance.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0022c",
@@ -2356,10 +2356,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A plan can change; a hidden change is the problem.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0023",
@@ -2397,7 +2397,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disclosing the tool doesn't hand over the responsibility.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0023b",
@@ -2426,7 +2426,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The limits are part of the result.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0023c",
@@ -2455,10 +2455,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "When people know their group, ask how much of the result is expectation.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0024",
@@ -2495,7 +2495,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A real paper can still come with wrong details.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0024b",
@@ -2524,7 +2524,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Compare the effects, not which side of 0.05 they landed on.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0024c",
@@ -2553,10 +2553,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Asking for accuracy is not the same as checking for it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   }
  ],
  "unlimited": [
@@ -4147,8 +4147,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disclose the help, and own every word.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-ai-013",
@@ -4182,8 +4182,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disclosing the tool doesn't hand over the responsibility.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-014",
@@ -4216,8 +4216,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A real paper can still come with wrong details.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-015",
@@ -4250,8 +4250,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Asking for accuracy is not the same as checking for it.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-design-007",
@@ -4284,8 +4284,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Who chooses to take part shapes what a study can say about everyone else.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-008",
@@ -4323,8 +4323,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Before blaming the coffee, ask what else coffee drinkers have in common.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-009",
@@ -4362,8 +4362,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "If two things change at once, you can't credit either one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-010",
@@ -4401,8 +4401,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Chance balances what you can't see; choosing doesn't.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-011",
@@ -4435,8 +4435,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "People in a study have the right to know they are in it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-009",
@@ -4474,8 +4474,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Who leaves a trial can change what it seems to show.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-fair-010",
@@ -4513,8 +4513,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A random list only works if no one can read ahead.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-011",
@@ -4547,8 +4547,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Silence about harms is not evidence of safety.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-fair-012",
@@ -4581,8 +4581,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask how big the trial needed to be, not just how big it was.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-013",
@@ -4615,8 +4615,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A pattern you found is a question, not yet an answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-014",
@@ -4649,8 +4649,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A plan can change; a hidden change is the problem.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-015",
@@ -4683,8 +4683,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "When people know their group, ask how much of the result is expectation.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-005",
@@ -4722,8 +4722,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check what was promised against what was reported.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-rev-006",
@@ -4756,8 +4756,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask where everyone went, not just how many are left.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-src-006",
@@ -4790,8 +4790,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Flattery and speed are not peer review.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-007",
@@ -4824,8 +4824,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge a journal by how it behaves, not by whether it charges.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-008",
@@ -4858,8 +4858,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the study, not just the story or the press release.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-009",
@@ -4892,8 +4892,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who, or what, the study was done on.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-010",
@@ -4927,8 +4927,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the journal's policy, and be open about the preprint.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "rf-u-stat-010",
@@ -4961,8 +4961,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Not finding an effect is not the same as finding no effect.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-011",
@@ -4995,8 +4995,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Huge samples make tiny differences significant; ask how big the difference is.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-012",
@@ -5029,8 +5029,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One number can't carry the whole weight of the evidence.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-013",
@@ -5068,8 +5068,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Count the analyses you tried, not just the one you kept.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-014",
@@ -5102,8 +5102,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An analysis answers the question; it doesn't argue for an answer chosen in advance.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-015",
@@ -5136,8 +5136,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The limits are part of the result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-016",
@@ -5170,8 +5170,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Compare the effects, not which side of 0.05 they landed on.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

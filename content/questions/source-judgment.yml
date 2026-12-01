@@ -110,7 +110,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: src-006
   type: source-judgment
@@ -131,8 +131,8 @@
     practice, a lack of transparency, and aggressive, indiscriminate requests for submissions.
   sources: [predatory-2019]
   moral: Flattery and speed are not peer review.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-007
   type: source-judgment
@@ -151,8 +151,8 @@
     common among legitimate open-access journals and is not, by itself, one of the signs.
   sources: [predatory-2019]
   moral: Judge a journal by how it behaves, not by whether it charges.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-008
   type: source-judgment
@@ -172,8 +172,8 @@
     coverage.
   sources: [sumner-2014-exaggeration]
   moral: Check the study, not just the story or the press release.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-009
   type: source-judgment
@@ -193,8 +193,8 @@
     steps in research, but a claim about people needs evidence from people.
   sources: [sumner-2014-exaggeration]
   moral: Ask who, or what, the study was done on.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-010
   type: source-judgment
@@ -213,5 +213,5 @@
     posted as a preprint, though the preprint may affect its interest in the work.
   sources: [icmje-preprints]
   moral: Check the journal's policy, and be open about the preprint.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

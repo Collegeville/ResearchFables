@@ -199,7 +199,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: stat-010
   type: statistics
@@ -217,8 +217,8 @@
     data. A study that is small or noisy can produce a large p-value even when an effect exists.
   sources: [asa-2016]
   moral: Not finding an effect is not the same as finding no effect.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-011
   type: statistics
@@ -239,8 +239,8 @@
     matter. That is a separate question about the size of the effect.
   sources: [asa-2016]
   moral: Huge samples make tiny differences significant; ask how big the difference is.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-012
   type: statistics
@@ -259,8 +259,8 @@
     outside evidence, rather than leaning on a single number.
   sources: [asa-2016]
   moral: One number can't carry the whole weight of the evidence.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-013
   type: statistics
@@ -283,8 +283,8 @@
     used and not to select results to reach a predetermined conclusion.
   sources: [asa-2016, asa-ethics-2022]
   moral: Count the analyses you tried, not just the one you kept.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-014
   type: statistics
@@ -305,8 +305,8 @@
     valid study's results can't be guaranteed to match what the people paying for it hoped for.
   sources: [asa-ethics-2022]
   moral: An analysis answers the question; it doesn't argue for an answer chosen in advance.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-015
   type: statistics
@@ -324,8 +324,8 @@
     results. Leaving out the limits lets readers draw conclusions the analysis can't support.
   sources: [asa-ethics-2022]
   moral: The limits are part of the result.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-016
   type: statistics
@@ -347,5 +347,5 @@
     suggest.
   sources: [asa-2016]
   moral: Compare the effects, not which side of 0.05 they landed on.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

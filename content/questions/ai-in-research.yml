@@ -242,7 +242,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: ai-012
   type: ai-in-research
@@ -263,8 +263,8 @@
     human authors are responsible for everything in the paper, including what the tool produced.
   sources: [icmje-ai, cope-ai-2023]
   moral: Disclose the help, and own every word.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-013
   type: ai-in-research
@@ -282,8 +282,8 @@
     including in text and images produced by AI, with every source properly attributed.
   sources: [icmje-ai]
   moral: Disclosing the tool doesn't hand over the responsibility.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-014
   type: ai-in-research
@@ -302,8 +302,8 @@
     citation against the paper itself catches both problems.
   sources: [walters-wilder-2023]
   moral: A real paper can still come with wrong details.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-015
   type: ai-in-research
@@ -325,5 +325,5 @@
     needed.
   sources: [peters-2025-generalization]
   moral: Asking for accuracy is not the same as checking for it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

@@ -79,7 +79,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: rev-005
   type: peer-review
@@ -101,8 +101,8 @@
     the paper against the registration is one of the few ways a reviewer can catch it.
   sources: [consort-2025, cob-outcome-reporting-bias]
   moral: Check what was promised against what was reported.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-006
   type: peer-review
@@ -123,5 +123,5 @@
     comparison.
   sources: [consort-2025]
   moral: Ask where everyone went, not just how many are left.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

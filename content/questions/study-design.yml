@@ -129,7 +129,7 @@
   review: reviewed
   reviewed_by: MAH
 
-# Batch 3 drafts (2026-12-01), for Mike's review.
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
 
 - id: design-007
   type: study-design
@@ -148,8 +148,8 @@
     chooses to come forward.
   sources: [cob-volunteer-bias]
   moral: Who chooses to take part shapes what a study can say about everyone else.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-008
   type: study-design
@@ -170,8 +170,8 @@
     account for likely confounders before suggesting a cause.
   sources: [cob-confounding, openstax-stats-1-4]
   moral: Before blaming the coffee, ask what else coffee drinkers have in common.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-009
   type: study-design
@@ -192,8 +192,8 @@
     experiment separates the treatment's effect from everything else.
   sources: [openstax-stats-1-4, cob-confounding]
   moral: If two things change at once, you can't credit either one.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-010
   type: study-design
@@ -213,8 +213,8 @@
     not make them identical.
   sources: [openstax-stats-1-4, cob-allocation-bias]
   moral: Chance balances what you can't see; choosing doesn't.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-011
   type: study-design
@@ -236,5 +236,5 @@
     but it does not replace consent and review.
   sources: [openstax-stats-1-4]
   moral: People in a study have the right to know they are in it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

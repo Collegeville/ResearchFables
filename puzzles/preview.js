@@ -740,10 +740,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An association is not a cause until the design can show one.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 6
   },
   {
    "id": "rf-d-0007",
@@ -882,10 +882,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A result belongs to the people it was found in until shown elsewhere.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0008",
@@ -1010,10 +1010,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A lab test shows what happened in the lab.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0009",
@@ -1142,10 +1142,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A tiny p-value can sit on a tiny effect.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0010",
@@ -1274,10 +1274,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The primary outcome is the question the trial promised to answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0011",
@@ -1400,10 +1400,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Look at enough subgroups and one will shine.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0012",
@@ -1538,10 +1538,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A \"trend\" is often a result that did not reach the evidence.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 7
   },
   {
    "id": "rf-d-0013",
@@ -1675,10 +1675,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Teams that differ in one way usually differ in others.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 6
   },
   {
    "id": "rf-d-0014",
@@ -1802,10 +1802,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "What works in mice is a reason to test in people, not to treat them.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 7
   },
   {
    "id": "rf-d-0015",
@@ -1944,10 +1944,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Improvement needs a before, not just an after.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0016",
@@ -2076,10 +2076,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "No difference found is not no difference.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0017",
@@ -2217,10 +2217,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say where it worked, not where it might.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0018",
@@ -2384,10 +2384,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the numbers behind every summary word.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0019",
@@ -2538,10 +2538,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Every\" needs every row.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0020",
@@ -2691,10 +2691,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Up by half is not double.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0021",
@@ -2860,10 +2860,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Points and percent are not the same thing.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0022",
@@ -3020,10 +3020,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Read the table, not your memory of it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0023",
@@ -3170,10 +3170,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Add the parts before you trust the total.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0024",
@@ -3318,10 +3318,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An interval that includes zero includes no effect.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0025",
@@ -3616,10 +3616,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A summary word must match the shape of the data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0027",
@@ -3764,10 +3764,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Compare rates, not counts, when groups differ in size.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0028",
@@ -3914,10 +3914,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Most\" means more than half.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0029",
@@ -4046,10 +4046,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Make the groups add up to the whole.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0030",
@@ -4173,10 +4173,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Shares of one choice add to 100.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0031",
@@ -4310,10 +4310,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An interval must contain its own estimate.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0032",
@@ -4442,10 +4442,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Follow-up cannot outlast the study.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0033",
@@ -4569,10 +4569,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A source cannot come after the work that cites it.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0034",
@@ -4702,10 +4702,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A count and its percentage must agree.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0035",
@@ -4831,10 +4831,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A mean lies inside its range.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0036",
@@ -4959,10 +4959,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Do the division behind every rate.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0037",
@@ -5087,10 +5087,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Multiply it out before you report a total.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0038",
@@ -5221,10 +5221,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Recompute every percentage you can.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0039",
@@ -5349,10 +5349,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A good claim is the size of its evidence.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0040",
@@ -5477,10 +5477,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Name the pattern, name the limit, name the next test.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0041",
@@ -5604,10 +5604,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Saying \"we need a better test\" is a finding too.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0042",
@@ -5736,10 +5736,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Report the cost with the benefit.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0043",
@@ -5868,10 +5868,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say what was measured, and say how.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0044",
@@ -6000,10 +6000,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "State the conditions, and stay inside them.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 5
   },
   {
    "id": "rf-d-0045",
@@ -6418,10 +6418,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Sometimes the text is right, and checking is how you know.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0048",
@@ -6550,10 +6550,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Report the harms beside the benefit.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0049",
@@ -12831,8 +12831,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An association is not a cause until the design can show one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-002",
@@ -12870,8 +12870,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A result belongs to the people it was found in until shown elsewhere.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-003",
@@ -12904,8 +12904,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A lab test shows what happened in the lab.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-004",
@@ -12938,8 +12938,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A tiny p-value can sit on a tiny effect.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-005",
@@ -12977,8 +12977,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The primary outcome is the question the trial promised to answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-006",
@@ -13010,8 +13010,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Look at enough subgroups and one will shine.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-007",
@@ -13049,8 +13049,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A \"trend\" is often a result that did not reach the evidence.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-008",
@@ -13083,8 +13083,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Teams that differ in one way usually differ in others.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-009",
@@ -13117,8 +13117,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "What works in mice is a reason to test in people, not to treat them.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-010",
@@ -13151,8 +13151,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Improvement needs a before, not just an after.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-011",
@@ -13185,8 +13185,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "No difference found is not no difference.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-012",
@@ -13223,8 +13223,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say where it worked, not where it might.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-013",
@@ -13287,8 +13287,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the numbers behind every summary word.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-014",
@@ -13347,8 +13347,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Every\" needs every row.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-015",
@@ -13407,8 +13407,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Up by half is not double.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-016",
@@ -13467,8 +13467,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Points and percent are not the same thing.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-017",
@@ -13527,8 +13527,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Read the table, not your memory of it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-018",
@@ -13583,8 +13583,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Add the parts before you trust the total.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-019",
@@ -13638,8 +13638,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An interval that includes zero includes no effect.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-020",
@@ -13694,8 +13694,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A summary word must match the shape of the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-021",
@@ -13749,8 +13749,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Compare rates, not counts, when groups differ in size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-022",
@@ -13805,8 +13805,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Most\" means more than half.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-023",
@@ -13844,8 +13844,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Make the groups add up to the whole.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-024",
@@ -13878,8 +13878,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Shares of one choice add to 100.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-025",
@@ -13917,8 +13917,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An interval must contain its own estimate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-026",
@@ -13951,8 +13951,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Follow-up cannot outlast the study.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-027",
@@ -13985,8 +13985,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A source cannot come after the work that cites it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-028",
@@ -14024,8 +14024,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A count and its percentage must agree.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-029",
@@ -14058,8 +14058,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A mean lies inside its range.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-030",
@@ -14092,8 +14092,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Do the division behind every rate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-031",
@@ -14126,8 +14126,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Multiply it out before you report a total.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-032",
@@ -14165,8 +14165,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Recompute every percentage you can.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-033",
@@ -14199,8 +14199,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A good claim is the size of its evidence.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-034",
@@ -14233,8 +14233,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Name the pattern, name the limit, name the next test.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-035",
@@ -14267,8 +14267,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Saying \"we need a better test\" is a finding too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-036",
@@ -14301,8 +14301,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Report the cost with the benefit.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-037",
@@ -14340,8 +14340,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say what was measured, and say how.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-038",
@@ -14379,8 +14379,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "State the conditions, and stay inside them.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-039",
@@ -14439,8 +14439,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Sometimes the text is right, and checking is how you know.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-read-040",
@@ -14473,8 +14473,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Report the harms beside the benefit.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

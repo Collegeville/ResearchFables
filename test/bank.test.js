@@ -167,7 +167,7 @@ function withReadingPapers(id, edit) {
   try { return loadContent(root).errors; } finally { rmSync(root, { recursive: true }); }
 }
 
-test('Reading Papers: 40 drafts, 12 overclaiming, 10 table, 10 too-smooth, 8 sound', () => {
+test('Reading Papers: 40 questions, 12 overclaiming, 10 table, 10 too-smooth, 8 sound', () => {
   const rp = loadContent().questions.filter((q) => q.type === 'reading-papers');
   const count = (kind) => rp.filter((q) => q.kind === kind).length;
   assert.deepEqual([rp.length, count('overclaiming'), count('table'), count('too-smooth'), count('sound')], [40, 12, 10, 10, 8]);

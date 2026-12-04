@@ -6,7 +6,7 @@
 #   table:       for figure or table questions: caption, columns, rows, and the same table in words
 #   arithmetic:  claims about the numbers that the build checks (tools/content.js)
 #
-# All drafts, for Mike's review in preview.html.
+# Reviewed by MAH, 2026-12-04.
 
 # ---------------------------------------------------------------- overclaiming (12)
 
@@ -33,8 +33,8 @@
     one of its main forms.
   sources: [chiu-2017-spin]
   moral: An association is not a cause until the design can show one.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-002
   type: reading-papers
@@ -59,8 +59,8 @@
     over-generalisation.
   sources: [consort-abstracts-2008, corpus-abstracts]
   moral: A result belongs to the people it was found in until shown elsewhere.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-003
   type: reading-papers
@@ -85,8 +85,8 @@
     of results as a form of spin.
   sources: [chiu-2017-spin]
   moral: A lab test shows what happened in the lab.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-004
   type: reading-papers
@@ -113,8 +113,8 @@
     - difference: [41.2, 40.9]
       equals: 0.3
   moral: A tiny p-value can sit on a tiny effect.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-005
   type: reading-papers
@@ -139,8 +139,8 @@
     outcomes. A secondary outcome cannot rescue the headline.
   sources: [boutron-2010-spin, chiu-2017-spin]
   moral: The primary outcome is the question the trial promised to answer.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-006
   type: reading-papers
@@ -163,8 +163,8 @@
     an idea for a new study.
   sources: [chiu-2017-spin]
   moral: Look at enough subgroups and one will shine.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-007
   type: reading-papers
@@ -189,8 +189,8 @@
     lowers blood pressure.
   sources: [chiu-2017-spin, boutron-2010-spin]
   moral: A "trend" is often a result that did not reach the evidence.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-008
   type: reading-papers
@@ -214,8 +214,8 @@
     a form of spin.
   sources: [chiu-2017-spin]
   moral: Teams that differ in one way usually differ in others.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-009
   type: reading-papers
@@ -238,8 +238,8 @@
     recommending a treatment before a trial in people, as a form of spin.
   sources: [chiu-2017-spin]
   moral: What works in mice is a reason to test in people, not to treat them.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-010
   type: reading-papers
@@ -263,8 +263,8 @@
     colleagues' review.
   sources: [chiu-2017-spin]
   moral: Improvement needs a before, not just an after.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-011
   type: reading-papers
@@ -288,8 +288,8 @@
     review names interpreting nonsignificant results as equal efficacy as a form of spin.
   sources: [chiu-2017-spin]
   moral: No difference found is not no difference.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-012
   type: reading-papers
@@ -312,8 +312,8 @@
     review lists inappropriate extrapolation as spin.
   sources: [corpus-abstracts, chiu-2017-spin]
   moral: Say where it worked, not where it might.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- figure or table versus text (10)
 
@@ -360,8 +360,8 @@
     - difference: [468, 451]
       equals: 17
   moral: Check the numbers behind every summary word.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-014
   type: reading-papers
@@ -399,8 +399,8 @@
     - greater: [76.9, 74.3]
       is: true
   moral: "\"Every\" needs every row."
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-015
   type: reading-papers
@@ -441,8 +441,8 @@
       not: 2
       round: 1
   moral: Up by half is not double.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-016
   type: reading-papers
@@ -479,8 +479,8 @@
     - percent_change: [60, 66]
       not: 6
   moral: Points and percent are not the same thing.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-017
   type: reading-papers
@@ -515,8 +515,8 @@
     - greater: [74.5, 71.0]
       is: true
   moral: Read the table, not your memory of it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-018
   type: reading-papers
@@ -553,8 +553,8 @@
     - ratio: [148, 2]
       equals: 74
   moral: Add the parts before you trust the total.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-019
   type: reading-papers
@@ -592,8 +592,8 @@
       value: 0
       is: false
   moral: An interval that includes zero includes no effect.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-020
   type: reading-papers
@@ -628,8 +628,8 @@
     - greater: [3.1, 3]
       is: true
   moral: A summary word must match the shape of the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-021
   type: reading-papers
@@ -666,8 +666,8 @@
     - greater: [120, 90]
       is: true
   moral: Compare rates, not counts, when groups differ in size.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-022
   type: reading-papers
@@ -705,8 +705,8 @@
     - greater: [20, 17]
       is: true
   moral: "\"Most\" means more than half."
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- too-smooth prose (10)
 
@@ -737,8 +737,8 @@
     - sum: [58, 60]
       not: 120
   moral: Make the groups add up to the whole.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-024
   type: reading-papers
@@ -765,8 +765,8 @@
     - sum: [62, 31, 15]
       not: 100
   moral: Shares of one choice add to 100.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-025
   type: reading-papers
@@ -792,8 +792,8 @@
       value: 4.2
       is: false
   moral: An interval must contain its own estimate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-026
   type: reading-papers
@@ -819,8 +819,8 @@
       is: true
       flaw: true
   moral: Follow-up cannot outlast the study.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-027
   type: reading-papers
@@ -847,8 +847,8 @@
       is: true
       flaw: true
   moral: A source cannot come after the work that cites it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-028
   type: reading-papers
@@ -877,8 +877,8 @@
     - percent: [20, 80]
       equals: 25
   moral: A count and its percentage must agree.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-029
   type: reading-papers
@@ -904,8 +904,8 @@
       value: 37
       is: false
   moral: A mean lies inside its range.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-030
   type: reading-papers
@@ -932,8 +932,8 @@
     - percent: [260, 400]
       not: 75
   moral: Do the division behind every rate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-031
   type: reading-papers
@@ -962,8 +962,8 @@
     - ratio: [2700, 60]
       not: 30
   moral: Multiply it out before you report a total.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-032
   type: reading-papers
@@ -993,8 +993,8 @@
     - sum: [50, 150]
       equals: 200
   moral: Recompute every percentage you can.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 # ---------------------------------------------------------------- sound (8)
 
@@ -1025,8 +1025,8 @@
       value: 14
       is: true
   moral: A good claim is the size of its evidence.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-034
   type: reading-papers
@@ -1050,8 +1050,8 @@
     colleagues' review describes: attributing causality when the design does not allow it.
   sources: [chiu-2017-spin]
   moral: Name the pattern, name the limit, name the next test.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-035
   type: reading-papers
@@ -1075,8 +1075,8 @@
     guidance for abstracts notes that conclusions can say when more studies are needed.
   sources: [consort-abstracts-2008]
   moral: Saying "we need a better test" is a finding too.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-036
   type: reading-papers
@@ -1099,8 +1099,8 @@
     stated in numbers rather than vague qualifiers, and conclusions that say how far they apply.
   sources: [corpus-abstracts]
   moral: Report the cost with the benefit.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-037
   type: reading-papers
@@ -1127,8 +1127,8 @@
     - percent: [390, 600]
       equals: 65
   moral: Say what was measured, and say how.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-038
   type: reading-papers
@@ -1151,8 +1151,8 @@
     over-reach Chiu and colleagues' review describes as inappropriate extrapolation.
   sources: [chiu-2017-spin, corpus-abstracts]
   moral: State the conditions, and stay inside them.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-039
   type: reading-papers
@@ -1187,8 +1187,8 @@
     - greater: [31, 22]
       is: true
   moral: Sometimes the text is right, and checking is how you know.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: read-040
   type: reading-papers
@@ -1212,5 +1212,5 @@
     benefits and harms in their conclusions, which this draft does.
   sources: [consort-abstracts-2008]
   moral: Report the harms beside the benefit.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

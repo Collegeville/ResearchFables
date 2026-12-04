@@ -8,7 +8,7 @@ const { join } = require('node:path');
 const { tmpdir } = require('node:os');
 const Fables = require('../fables-core/fables.js');
 const { parseYaml } = require('../tools/yaml.js');
-const { loadContent } = require('../tools/content.js');
+const { loadContent, checkArithmetic } = require('../tools/content.js');
 const { build, buildBank, intoDays, loadBank, FILES } = require('../tools/build-bank.js');
 
 const ROOT = join(__dirname, '..');
@@ -152,4 +152,64 @@ test('the published site holds reviewed puzzles only, never the preview or the c
   } finally {
     rmSync(out, { recursive: true });
   }
+});
+
+// Reading Papers: a copy of the content with one question's YAML edited as text.
+function withReadingPapers(id, edit) {
+  const root = mkdtempSync(join(tmpdir(), 'researchfables-'));
+  cpSync(join(ROOT, 'content'), join(root, 'content'), { recursive: true });
+  const file = join(root, 'content', 'questions', 'reading-papers.yml');
+  const text = readFileSync(file, 'utf8');
+  const start = text.indexOf(`- id: ${id}\n`);
+  const end = text.indexOf('\n- id: ', start + 1);
+  const block = text.slice(start, end < 0 ? undefined : end);
+  writeFileSync(file, text.replace(block, edit(block)));
+  try { return loadContent(root).errors; } finally { rmSync(root, { recursive: true }); }
+}
+
+test('Reading Papers: 40 drafts, 12 overclaiming, 10 table, 10 too-smooth, 8 sound', () => {
+  const rp = loadContent().questions.filter((q) => q.type === 'reading-papers');
+  const count = (kind) => rp.filter((q) => q.kind === kind).length;
+  assert.deepEqual([rp.length, count('overclaiming'), count('table'), count('too-smooth'), count('sound')], [40, 12, 10, 10, 8]);
+  for (const q of rp.filter((x) => x.kind === 'table')) assert.ok(q.table.words && q.table.rows.length, q.id);
+});
+
+test('Reading Papers rules catch their problems', () => {
+  assert.deepEqual(withReadingPapers('read-001', (b) => b), []);
+  assert.ok(withReadingPapers('read-001', (b) => b.replace('  kind: overclaiming\n', '')).some((e) => /kind/.test(e)));
+  assert.ok(withReadingPapers('read-001', (b) => b.replace('text: "Daily walking prevents hospital stays."', 'text: "Walking prevents hospital stays."')).some((e) => /passage/.test(e)));
+  assert.ok(withReadingPapers('read-001', (b) => b.replace('kind: overclaiming', 'kind: sound')).some((e) => /Nothing/.test(e)));
+  assert.ok(withReadingPapers('read-026', (b) => b.replace('greater: [18, 12]', 'greater: [12, 18]')).length > 0, 'a claim that computes false');
+  assert.ok(withReadingPapers('read-026', (b) => b.replace('greater: [18, 12]', 'greater: [19, 12]')).some((e) => /19/.test(e)), 'a number not in the text');
+  assert.ok(withReadingPapers('read-026', (b) => b.replace(/  arithmetic:[\s\S]*?flaw: true\n/, '')).length > 0, 'a too-smooth question with no claim');
+  assert.ok(withReadingPapers('read-001', (b) => b.replace('Daily walking prevents hospital stays.', 'Daily walking with ChatGPT prevents hospital stays.')).some((e) => /AI tool/.test(e)));
+});
+
+test('the arithmetic checker computes each operation', () => {
+  const ok = (c) => checkArithmetic(c).ok === true;
+  assert.ok(ok({ sum: [58, 60], equals: 118 }));
+  assert.ok(!ok({ sum: [58, 60], equals: 120 }));
+  assert.ok(ok({ sum: [58, 60], not: 120 }));
+  assert.ok(checkArithmetic({ sum: [58, 60], not: 120 }).shows, "a not: claim shows the flaw");
+  assert.ok(checkArithmetic({ sum: [1], mean: [1], equals: 1 }).problem, "one operation only");
+  assert.ok(ok({ mean: [2, 4], equals: 3 }));
+  assert.ok(ok({ percent: [30, 120], equals: 25 }));
+  assert.ok(ok({ percent_change: [80, 100], equals: 25 }));
+  assert.ok(ok({ ratio: [3, 1000], scale: 1000, equals: 3 }));
+  assert.ok(ok({ greater: [18, 12], is: true }));
+  assert.ok(ok({ increasing: [1, 2, 2], is: false }));
+  assert.ok(ok({ contains: [8, 20], value: 14, is: true }));
+});
+
+test('Reading Papers joins future three-question days, at most one a day, and is in Unlimited', () => {
+  const preview = loadBank(FILES.preview.file, FILES.preview.variable);
+  const rpDays = preview.daily.filter((d) => d.parts.some((p) => p.type === 'reading-papers'));
+  for (const d of preview.daily) assert.ok(d.parts.filter((p) => p.type === 'reading-papers').length <= 1, d.id);
+  for (const d of rpDays) {
+    assert.ok(d.date > '2026-12-04', d.id);
+    assert.equal(d.parts.at(-1).type, 'reading-papers', d.id);
+  }
+  assert.equal(rpDays.length, 40);
+  assert.equal(preview.unlimited.filter((p) => p.type === 'reading-papers').length, 40);
+  assert.ok(preview.unlimited.filter((p) => p.table).every((p) => p.table.words && p.table.columns.length));
 });

@@ -64,6 +64,7 @@ function toPuzzle(q, content) {
     maxAttempts: q.choices.length >= 4 ? 2 : 1,
     researchShows: q.research_shows,
     ...(q.note && { note: q.note }),
+    ...(q.table && { table: { caption: q.table.caption, columns: q.table.columns.map(String), rows: q.table.rows.map((r) => r.map(String)), words: q.table.words } }),
     sources: q.sources.map((id) => {
       const s = content.sourceById.get(id);
       return { id, citation: s.citation, url: s.url, ...(s.kind === 'policy' && s.checked && { checked: String(s.checked) }) };
@@ -112,21 +113,35 @@ function buildBank(questions, content, { firstDay, today, committed, name }) {
     // has passed. They take each question's current wording, and stop at the first day holding a
     // question that is no longer in the set: from there on, days are laid out again.
     const byId = new Map(questions.map((q) => [q.id, q]));
+    // Types marked `daily: extra` (Reading Papers) don't take a turn in the rotation: one joins a
+    // three-question day that is still to come as its fourth question, while they last, so about
+    // one question in four is of that type and never two on a day. Played days never change.
+    const extraTypes = new Set(content.types.filter((t) => t.daily === 'extra').map((t) => t.id));
+    const extraQueue = mixed(questions.filter((q) => extraTypes.has(q.type) && !used.has(q.id)), content.types);
+    const withExtra = (dayId, parts) => {
+      if (parts.length !== 3 || parts.some((p) => extraTypes.has(p.type))) return parts;
+      while (extraQueue.length && used.has(extraQueue[0].id)) extraQueue.shift();
+      const x = extraQueue.shift();
+      if (!x) return parts;
+      used.add(x.id);
+      return [...parts, { id: `${dayId}${'abcd'[parts.length]}`, ...toPuzzle(x, content) }];
+    };
     for (const { puzzleVersion, ...d } of inRange.filter((x) => Fables.dayNumber(x.date) > Fables.dayNumber(today))) {
       const qids = d.parts.map((p) => p.qid);
       const next = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
       if (d.date !== next || !qids.every((id) => byId.has(id) && !used.has(id))) break;
       qids.forEach((id) => used.add(id));
-      daily.push({ ...d, parts: d.parts.map((p, k) => ({ id: p.id, ...toPuzzle(byId.get(qids[k]), content) })) });
+      daily.push({ ...d, parts: withExtra(d.id, d.parts.map((p, k) => ({ id: p.id, ...toPuzzle(byId.get(qids[k]), content) }))) });
     }
     let date = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
-    for (const group of intoDays(mixed(questions.filter((q) => !used.has(q.id)), content.types))) {
+    const open = questions.filter((q) => !used.has(q.id) && !extraTypes.has(q.type));
+    for (const group of intoDays(mixed(open, content.types))) {
       const serial = daily.length + 1;
       const id = `rf-d-${String(serial).padStart(4, '0')}`;
       const level = weekday(date);
       daily.push({
         id, serial, date, difficulty: level, capstone: level === 7, level: level === 7 ? 'capstone' : level,
-        parts: group.map((q, k) => ({ id: `${id}${'abcd'[k]}`, ...toPuzzle(q, content) })),
+        parts: withExtra(id, group.map((q, k) => ({ id: `${id}${'abcd'[k]}`, ...toPuzzle(q, content) }))),
       });
       date = Fables.addDays(date, 1);
     }

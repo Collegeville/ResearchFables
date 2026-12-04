@@ -29,6 +29,10 @@ window.RESEARCHFABLES_BANK = {
   "peer-review": {
    "name": "Peer Review",
    "badge": "📝"
+  },
+  "reading-papers": {
+   "name": "Reading Papers",
+   "badge": "📄"
   }
  },
  "styles": {

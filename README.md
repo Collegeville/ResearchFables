@@ -12,7 +12,7 @@ ResearchFables went live on 2026-11-30 with seven reviewed questions, two days o
 
 ## How it plays
 
-Each day brings three or four short questions, mixed across six types:
+Each day brings three or four short questions, mixed across seven types:
 
 | Type | Badge | About |
 | --- | --- | --- |
@@ -22,8 +22,11 @@ Each day brings three or four short questions, mixed across six types:
 | Source Judgment | 🔎 | Where a claim comes from, and whether a citation supports it |
 | AI in Research | 🤖 | AI's role in research, anchored in skills that last |
 | Peer Review | 📝 | Giving and judging reviews of other people's research |
+| Reading Papers | 📄 | Does the text say only what its evidence shows? |
 
 Each question is an **assumption check** (a common belief: what does the research or standard say?), a **scene** (an everyday research situation: what is the most sensible response?), or **spot the flaw** (a study, graph, claim or citation: what is wrong?). Every answer is a tap, with two tries when there are four choices. Afterward, **What research shows** explains the answer and names its source with a link. Every question is also in Unlimited, where Skills in Stats tracks each type.
+
+**Reading Papers** shows a short invented passage (an abstract, results paragraph, figure caption or table with its text) and asks which sentence goes beyond its evidence; the choices are the passage's own sentences, and about one in five passages is sound. It doesn't take a turn in the rotation: one joins a three-question day that is still to come as its fourth question, so about one question in four is Reading Papers and never two on a day. Played days never change.
 
 ## Reviewing questions (GitHub Desktop)
 

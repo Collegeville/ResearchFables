@@ -31,3 +31,15 @@
 .rf-sources { margin: 0; padding-left: 18px; font-size: 0.85rem; line-height: 1.45; }
 .rf-sources a { color: inherit; font-weight: 700; }
 .rf-checked { color: var(--muted); }
+
+/* Reading Papers: a table or figure the passage describes, with the same numbers in words. */
+.rf-table { margin: 10px 0 0; }
+.rf-table-scroll { overflow-x: auto; }
+.rf-table table { border-collapse: collapse; font-size: 0.92rem; }
+.rf-table caption { caption-side: top; text-align: left; font-weight: 700; padding: 0 0 4px; white-space: nowrap; }
+.rf-table th, .rf-table td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.rf-table thead th { color: var(--muted); font-weight: 600; }
+.rf-table tbody th, .rf-table thead th:first-child { text-align: left; }
+.rf-table tbody th { font-weight: 600; }
+.rf-table-words { margin: 6px 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
+.rf-table-words span { font-weight: 700; }

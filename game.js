@@ -25,6 +25,14 @@
   }
 
   const typeName = (q) => TYPES[q.type]?.name ?? q.type;
+  // A table or figure a passage describes: shown as a small table, and said in words too.
+  const tableFor = (t) => el('figure', { class: 'rf-table' },
+    el('div', { class: 'rf-table-scroll', tabindex: '0', role: 'region', 'aria-label': t.caption },
+      el('table', {},
+        el('caption', {}, t.caption),
+        el('thead', {}, el('tr', {}, t.columns.map((c) => el('th', { scope: 'col' }, c)))),
+        el('tbody', {}, t.rows.map((r) => el('tr', {}, r.map((v, i) => el(i ? 'td' : 'th', i ? {} : { scope: 'row' }, v))))))),
+    el('figcaption', { class: 'rf-table-words' }, el('span', {}, 'In words: '), t.words));
   const badge = (q) => el('p', { class: 'rf-meta' },
     el('span', { class: 'rf-badge', 'aria-hidden': 'true' }, TYPES[q.type]?.badge ?? ''),
     el('span', {}, `${typeName(q)} · ${STYLES[q.style]?.name ?? q.style}`),
@@ -49,13 +57,16 @@
         <h2>How to play</h2>
         <p>Each day brings three or four short questions about research: reading statistics,
         judging how a study was built and whether it was fair, judging sources, and judging the
-        part AI plays. Tap the answer you think is best. You get two tries when there are four
+        part AI plays, and reading what a paper's own text claims. Tap the answer you think is best. You get two tries when there are four
         choices, one when there are fewer.</p>
         <p>Questions come in three styles: an <strong>assumption check</strong> states a common
         belief and asks what the research or standard actually says; a <strong>scene</strong>
         describes an everyday research situation and asks for the most sensible response; and
         <strong>spot the flaw</strong> describes a study, graph, claim or citation and asks what is
         wrong with it.</p>
+        <p><strong>Reading Papers</strong> 📄 questions show a short passage from an invented paper,
+        sometimes with a table, and ask which sentence says more than its evidence shows. Sometimes
+        nothing does: a passage can be sound, and spotting that is part of the skill.</p>
         <p>After each question, <strong>What research shows</strong> explains the answer in plain
         words and names its source, with a link. The wrong answers are common mistakes, many of
         them made by experienced researchers.</p>
@@ -73,6 +84,7 @@
           <li><strong>Fair studies:</strong> why full reporting matters.</li>
           <li><strong>Source judgment:</strong> judging a journal by how it behaves.</li>
           <li><strong>AI in research:</strong> checking that a citation exists, and who is responsible for the work.</li>
+          <li><strong>Reading papers:</strong> noticing when fluent research prose claims more than its evidence shows.</li>
         </ol>
         <p>Every question traces to a named source, such as a consensus statement, a reporting
         guideline, or an editors' policy. The scenarios are invented; no real paper, journal or
@@ -95,7 +107,7 @@
       }));
       area.append(
         badge(q),
-        el('div', { class: `rf-card rf-${q.style}` }, el('p', { class: 'rf-lead' }, q.lead), el('p', { class: 'rf-prompt' }, q.prompt)),
+        el('div', { class: `rf-card rf-${q.style}` }, el('p', { class: 'rf-lead' }, q.lead), el('p', { class: 'rf-prompt' }, q.prompt), q.table ? tableFor(q.table) : null),
         el('p', { class: 'rf-ask' }, q.ask),
         choices,
       );

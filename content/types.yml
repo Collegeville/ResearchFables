@@ -1,5 +1,8 @@
 # The puzzle types. A new type is one entry here plus a file in questions/ (and a label for
 # Skills comes from `name`). Keep `id` fixed once questions use it.
+#
+#   daily: extra   the type joins days as a fourth question, at most one a day, instead of taking
+#                  a turn in the rotation (Reading Papers: about one question in four).
 - id: statistics
   name: Statistics
   badge: "📊"
@@ -24,3 +27,8 @@
   name: Peer Review
   badge: "📝"
   about: Giving and judging reviews of other people's research.
+- id: reading-papers
+  name: Reading Papers
+  badge: "📄"
+  about: Does the text say only what its evidence shows?
+  daily: extra

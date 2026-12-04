@@ -325,6 +325,59 @@
   verified: yes
   notes: Know your audience, identify your message, captions, don't trust defaults, color, don't mislead, avoid chartjunk.
 
+- id: consort-abstracts-2008
+  kind: guideline
+  citation: >
+    Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F.,
+    and the CONSORT Group. "CONSORT for Reporting Randomized Controlled Trials in Journal and
+    Conference Abstracts: Explanation and Elaboration." PLoS Medicine 5(1): e20, 2008.
+  url: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020
+  doi: 10.1371/journal.pmed.0050020
+  checked: 2026-12-04
+  verified: yes
+  notes: >
+    Read in the open-access PLOS Medicine page. Items used: for the primary outcome, a result
+    for each group with the estimated effect size and its precision (confidence intervals);
+    conclusions as a general interpretation consistent with the results, avoiding
+    over-generalisation, balancing benefits and harms, and saying where more studies are needed;
+    and important adverse events (harms). The checklist itself is an image on the page; the item
+    wording was read in the explanation text.
+
+- id: chiu-2017-spin
+  kind: study
+  citation: >
+    Chiu, K., Grundy, Q., and Bero, L. "'Spin' in published biomedical literature: A
+    methodological systematic review." PLoS Biology 15(9): e2002173, 2017.
+  url: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173
+  doi: 10.1371/journal.pbio.2002173
+  checked: 2026-12-04
+  verified: yes
+  notes: >
+    Read in the open-access PLOS Biology page. Spin is reporting that distorts the interpretation
+    of results. Forms it names: attributing causality when the design does not allow it;
+    overinterpretation or inappropriate extrapolation; clinical recommendations the results do
+    not support; selective reporting (significant secondary outcomes, subgroups); describing
+    nonsignificant results as trends; and interpreting nonsignificant results as equal efficacy.
+    Spin is prevalent, with the highest rates found in clinical trials. Use it for the forms,
+    not for rates.
+
+- id: boutron-2010-spin
+  kind: study
+  citation: >
+    Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. "Reporting and interpretation of
+    randomized controlled trials with statistically nonsignificant results for primary outcomes."
+    JAMA 303(20): 2058-2064, 2010.
+  url: https://doi.org/10.1001/jama.2010.651
+  doi: 10.1001/jama.2010.651
+  checked: 2026-12-04
+  verified: yes
+  notes: >
+    The full text is behind JAMA's subscription. The abstract was read in full in the Europe PMC
+    record (PMID 20501928): 72 trial reports with nonsignificant primary outcomes; spin (reporting
+    strategies that highlight benefit despite the nonsignificant primary outcome) was found in the
+    abstract conclusions of more than half, and reporting was frequently inconsistent with the
+    results. Questions rely on the abstract only.
+
 - id: strobe-2007
   kind: guideline
   citation: >

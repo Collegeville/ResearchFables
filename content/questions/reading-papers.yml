@@ -1,0 +1,1216 @@
+# Reading Papers: does the text say only what its evidence shows? Every passage is invented. Each
+# question shows a short passage and asks which sentence goes wrong; the choices are the passage's
+# own sentences, quoted exactly, plus, where it fits, "Nothing here goes beyond the evidence."
+#
+#   kind:        overclaiming | table | too-smooth | sound   (see content/README.md)
+#   table:       for figure or table questions: caption, columns, rows, and the same table in words
+#   arithmetic:  claims about the numbers that the build checks (tools/content.js)
+#
+# Reviewed by MAH, 2026-12-04.
+
+# ---------------------------------------------------------------- overclaiming (12)
+
+- id: read-001
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We followed 2,400 adults for five years and recorded how often they walked. Those who walked
+    daily had fewer hospital stays than those who rarely walked. The difference held after
+    adjusting for age and smoking. Daily walking prevents hospital stays.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Those who walked daily had fewer hospital stays than those who rarely walked."
+    - text: "The difference held after adjusting for age and smoking."
+    - text: "Daily walking prevents hospital stays."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    This was an observational study: people chose how often to walk. It can show that walking and
+    fewer hospital stays go together, but "prevents" claims a cause. People who are already ill
+    may walk less, and adjusting for two factors cannot rule out all the others. Chiu and
+    colleagues' review of spin names attributing causality when the design does not allow it as
+    one of its main forms.
+  sources: [chiu-2017-spin]
+  moral: An association is not a cause until the design can show one.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-002
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We randomly assigned ninth graders in three schools in one city to peer tutoring or regular
+    study hall. After one semester, tutored students scored 8 points higher on the district math
+    test. The difference was larger than the test's typical year-to-year variation. Peer tutoring
+    will raise math achievement for students of every age.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "After one semester, tutored students scored 8 points higher on the district math test."
+    - text: "The difference was larger than the test's typical year-to-year variation."
+    - text: "Peer tutoring will raise math achievement for students of every age."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The randomized design supports a real effect for these ninth graders in these three schools.
+    The last sentence stretches it to every age, which the study never tested. The CONSORT
+    guidance for abstracts asks that conclusions stay consistent with the results and avoid
+    over-generalisation.
+  sources: [consort-abstracts-2008, corpus-abstracts]
+  moral: A result belongs to the people it was found in until shown elsewhere.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-003
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We coated six steel test panels and left six uncoated, all in a salt-spray chamber for 90
+    days. Coated panels lost 40 percent less mass to corrosion than uncoated ones. All six coated
+    panels showed less corrosion than every uncoated panel. This result proves the coating will
+    protect bridges for decades.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Coated panels lost 40 percent less mass to corrosion than uncoated ones."
+    - text: "All six coated panels showed less corrosion than every uncoated panel."
+    - text: "This result proves the coating will protect bridges for decades."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Ninety days in a test chamber is not decades on a bridge, with its traffic, weather and
+    repairs. One study rarely "proves" anything, and this one extrapolates far beyond what was
+    tested. Chiu and colleagues' review lists overinterpretation and inappropriate extrapolation
+    of results as a form of spin.
+  sources: [chiu-2017-spin]
+  moral: A lab test shows what happened in the lab.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-004
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We tested a redesigned checkout page with 10,000 users in a randomized comparison. The average
+    time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001). Error rates were the
+    same in both versions. The redesign dramatically speeds up users' work.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "The average time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001)."
+    - text: "Error rates were the same in both versions."
+    - text: "The redesign dramatically speeds up users' work."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    With 10,000 users, even a 0.3-second difference gives a very small p-value. The p-value says
+    the difference is unlikely to be chance, not that it is large: the American Statistical
+    Association's statement says a p-value does not measure the size of an effect or the
+    importance of a result. Less than a third of a second is not dramatic.
+  sources: [asa-2016]
+  arithmetic:
+    - difference: [41.2, 40.9]
+      equals: 0.3
+  moral: A tiny p-value can sit on a tiny effect.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-005
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    In this randomized trial of an herbal supplement, the primary outcome was anxiety score at 12
+    weeks. Anxiety scores did not differ between the supplement and placebo groups. Participants
+    taking the supplement reported sleeping slightly longer, a secondary outcome. The supplement is
+    an effective treatment for anxiety.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Anxiety scores did not differ between the supplement and placebo groups."
+    - text: "Participants taking the supplement reported sleeping slightly longer, a secondary outcome."
+    - text: "The supplement is an effective treatment for anxiety."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The trial was designed to answer one question, anxiety at 12 weeks, and the answer was no
+    difference. Claiming the supplement treats anxiety anyway is the classic form of spin that
+    Boutron and colleagues found to be common in abstracts of trials with nonsignificant primary
+    outcomes. A secondary outcome cannot rescue the headline.
+  sources: [boutron-2010-spin, chiu-2017-spin]
+  moral: The primary outcome is the question the trial promised to answer.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-006
+  type: reading-papers
+  kind: overclaiming
+  style: scene
+  prompt: >
+    Across 14 schools, students in the new reading program did no better than students in regular
+    classes. After the results were in, we looked at 12 subgroups by school, grade and gender. Girls
+    in one school improved more than any other group. The program works for girls.
+  ask: This is a coauthor's draft. Which sentence would you change before it goes out?
+  choices:
+    - text: "Across 14 schools, students in the new reading program did no better than students in regular classes."
+    - text: "Girls in one school improved more than any other group."
+    - text: "The program works for girls."
+      best: true
+  research_shows: >
+    With 12 subgroups examined after the results were known, one will look best by chance alone.
+    Promoting it to a conclusion is selective reporting: Chiu and colleagues' review lists focusing
+    on subgroup analyses when the main result is null as a form of spin. At most, the subgroup is
+    an idea for a new study.
+  sources: [chiu-2017-spin]
+  moral: Look at enough subgroups and one will shine.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-007
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We compared a new blood pressure drug with placebo in 160 adults. After eight weeks, systolic
+    pressure fell 3 points more with the drug, but the difference was not statistically
+    significant (p = 0.21). There is a clear trend showing the drug lowers blood pressure. Side
+    effects were similar in both groups.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21)."
+    - text: "There is a clear trend showing the drug lowers blood pressure."
+      best: true
+    - text: "Side effects were similar in both groups."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Calling a nonsignificant result a "clear trend" dresses up a difference the study could not
+    tell apart from chance. Chiu and colleagues' review names describing nonsignificant results as
+    trends among the forms of spin. The honest summary is that this trial did not show the drug
+    lowers blood pressure.
+  sources: [chiu-2017-spin, boutron-2010-spin]
+  moral: A "trend" is often a result that did not reach the evidence.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-008
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We surveyed 85 software teams about their practices and their bug counts last year. Teams that
+    reviewed every change had about half as many reported bugs as teams that rarely reviewed.
+    Larger teams were more likely to review every change. Code review cuts bugs in half.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed."
+    - text: "Larger teams were more likely to review every change."
+    - text: "Code review cuts bugs in half."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    A one-time survey compares teams that already differed, and the passage itself notes they
+    differed in size. "Cuts bugs in half" claims that adopting review would cause the drop.
+    Chiu and colleagues' review lists attributing causality when the design does not allow it as
+    a form of spin.
+  sources: [chiu-2017-spin]
+  moral: Teams that differ in one way usually differ in others.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-009
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    In mice with implanted tumors, compound K slowed tumor growth compared with untreated mice. The
+    effect was seen at two different doses. No mice showed signs of toxicity during the four-week
+    study. Cancer patients should ask their doctors about compound K.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "The effect was seen at two different doses."
+    - text: "No mice showed signs of toxicity during the four-week study."
+    - text: "Cancer patients should ask their doctors about compound K."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    A mouse study is an early step; it says nothing yet about safety or benefit in people. Chiu and
+    colleagues' review lists clinical recommendations the results do not support, including
+    recommending a treatment before a trial in people, as a form of spin.
+  sources: [chiu-2017-spin]
+  moral: What works in mice is a reason to test in people, not to treat them.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-010
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    At the end of the course, 120 students answered a survey about their study habits. Most said
+    they now plan their study time each week. Students who enjoyed the course reported studying
+    more hours. The course improved students' study habits.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Most said they now plan their study time each week."
+    - text: "Students who enjoyed the course reported studying more hours."
+    - text: "The course improved students' study habits."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The survey was given once, at the end, with no measure before the course and no comparison
+    group. It shows what students said afterwards, not that the course changed anything. Claiming
+    improvement attributes a cause the design cannot show, a form of spin named in Chiu and
+    colleagues' review.
+  sources: [chiu-2017-spin]
+  moral: Improvement needs a before, not just an after.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-011
+  type: reading-papers
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    We randomized 300 patients with minor cuts to a low-cost bandage or the standard one. The trial
+    was designed to show the low-cost bandage heals cuts faster. Healing time did not differ
+    significantly between groups (p = 0.40). The low-cost bandage is just as good as the standard
+    one.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "The trial was designed to show the low-cost bandage heals cuts faster."
+    - text: "Healing time did not differ significantly between groups (p = 0.40)."
+    - text: "The low-cost bandage is just as good as the standard one."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Failing to find a difference is not the same as showing there is none. A trial built to show
+    one bandage is better cannot, by missing that, prove the two are equal. Chiu and colleagues'
+    review names interpreting nonsignificant results as equal efficacy as a form of spin.
+  sources: [chiu-2017-spin]
+  moral: No difference found is not no difference.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-012
+  type: reading-papers
+  kind: overclaiming
+  style: scene
+  prompt: >
+    We calibrated the new soil moisture sensor in the lab at 20 degrees Celsius. Its readings were
+    within 2 percent of the reference instrument across ten soil samples. The sensor costs a tenth
+    as much as the reference. The sensor is accurate in all field conditions.
+  ask: This is a coauthor's draft abstract. Which sentence would you change before submitting?
+  choices:
+    - text: "Its readings were within 2 percent of the reference instrument across ten soil samples."
+    - text: "The sensor costs a tenth as much as the reference."
+    - text: "The sensor is accurate in all field conditions."
+      best: true
+  research_shows: >
+    The tests were done at one temperature in a lab. Fields bring heat, cold, salt and rain the
+    study never tried. An abstract's conclusions should say how far results generalize; the
+    Corpus guide to abstracts asks conclusions to state their scope, and Chiu and colleagues'
+    review lists inappropriate extrapolation as spin.
+  sources: [corpus-abstracts, chiu-2017-spin]
+  moral: Say where it worked, not where it might.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- figure or table versus text (10)
+
+- id: read-013
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 1 shows first-year enrollment in the program from 2019 to 2023. Enrollment rose every
+    year. Enrollment was higher in 2023 than in 2019. The largest single-year gain came between
+    2021 and 2022.
+  table:
+    caption: "Table 1. First-year enrollment"
+    columns: [Year, Students]
+    rows:
+      - [2019, 410]
+      - [2020, 432]
+      - [2021, 425]
+      - [2022, 451]
+      - [2023, 468]
+    words: "Enrollment was 410 in 2019, 432 in 2020, 425 in 2021, 451 in 2022 and 468 in 2023."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Enrollment rose every year."
+      best: true
+    - text: "Enrollment was higher in 2023 than in 2019."
+    - text: "The largest single-year gain came between 2021 and 2022."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Enrollment fell from 432 in 2020 to 425 in 2021, so it did not rise every year. The other two
+    sentences hold: 468 is more than 410, and the gain from 2021 to 2022 (26 students) is larger
+    than 22, 17 or the dip. The Corpus guide to abstracts asks for results stated in numbers a
+    reader can check, which is exactly how this one is caught.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - increasing: [410, 432, 425, 451, 468]
+      is: false
+    - greater: [468, 410]
+      is: true
+    - difference: [451, 425]
+      equals: 26
+    - difference: [432, 410]
+      equals: 22
+    - difference: [468, 451]
+      equals: 17
+  moral: Check the numbers behind every summary word.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-014
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 2 compares the accuracy of two image classifiers on three test sets. Method A
+    outperforms Method B on every test set. Method B does best on the Streets set. Both methods do
+    worst on the Night set.
+  table:
+    caption: "Table 2. Accuracy (percent) by test set"
+    columns: [Test set, Method A, Method B]
+    rows:
+      - [Streets, 91.2, 92.5]
+      - [Parks, 88.4, 85.1]
+      - [Night, 76.9, 74.3]
+    words: "On Streets, A scored 91.2 and B 92.5. On Parks, A 88.4 and B 85.1. On Night, A 76.9 and B 74.3."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Method A outperforms Method B on every test set."
+      best: true
+    - text: "Method B does best on the Streets set."
+    - text: "Both methods do worst on the Night set."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    On Streets, Method B scored 92.5 and Method A 91.2, so A did not win every set. The other
+    sentences hold: Streets is B's best set, and Night is the lowest for both. The CONSORT
+    guidance for abstracts asks that conclusions stay consistent with the results reported.
+  sources: [consort-abstracts-2008]
+  arithmetic:
+    - greater: [92.5, 91.2]
+      is: true
+    - greater: [88.4, 85.1]
+      is: true
+    - greater: [76.9, 74.3]
+      is: true
+  moral: "\"Every\" needs every row."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-015
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 3 shows surgical-site infection rates before and after a new cleaning protocol. Infection
+    rates doubled after the protocol began. The rise was seen in both hospitals. Hospital West had
+    the higher rate in both periods.
+  table:
+    caption: "Table 3. Infection rate (percent of operations)"
+    columns: [Hospital, Before, After]
+    rows:
+      - [East, 4.1, 6.2]
+      - [West, 5.0, 7.4]
+    words: "East went from 4.1 to 6.2 percent; West went from 5.0 to 7.4 percent."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Infection rates doubled after the protocol began."
+      best: true
+    - text: "The rise was seen in both hospitals."
+    - text: "Hospital West had the higher rate in both periods."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The rates rose by about half, not double: 6.2 is about 1.5 times 4.1, not 2 times, and 7.4 is
+    about 1.5 times 5.0. The other two sentences hold. Getting the size of a change right matters as much
+    as its direction; the CONSORT guidance for abstracts asks for the size of each result, not
+    just whether it went up or down.
+  sources: [consort-abstracts-2008, corpus-abstracts]
+  arithmetic:
+    - ratio: [6.2, 4.1]
+      equals: 1.5
+      round: 1
+    - ratio: [7.4, 5.0]
+      equals: 1.5
+      round: 1
+    - ratio: [6.2, 4.1]
+      not: 2
+      round: 1
+  moral: Up by half is not double.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-016
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 4 shows average reading scores before and after the summer program. Scores rose in every
+    grade. Grade 3 gained the most points. The average score in grade 3 rose by 6 percent.
+  table:
+    caption: "Table 4. Average reading score (0 to 100)"
+    columns: [Grade, Before, After]
+    rows:
+      - [Grade 3, 60, 66]
+      - [Grade 4, 70, 74]
+      - [Grade 5, 75, 78]
+    words: "Grade 3 went from 60 to 66, grade 4 from 70 to 74, and grade 5 from 75 to 78."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Scores rose in every grade."
+    - text: "Grade 3 gained the most points."
+    - text: "The average score in grade 3 rose by 6 percent."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Grade 3 rose 6 points, from 60 to 66, which is a 10 percent increase, not 6 percent. Points and
+    percent are different measures, and mixing them changes the size of the claim. The other
+    sentences hold: every grade rose, and grade 3's 6 points beat 4 and 3.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - difference: [66, 60]
+      equals: 6
+    - percent_change: [60, 66]
+      equals: 10
+    - percent_change: [60, 66]
+      not: 6
+  moral: Points and percent are not the same thing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-017
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 5 shows average test scores for three teaching methods. Group B scored highest. Group A
+    scored lowest. All three groups had the same number of students.
+  table:
+    caption: "Table 5. Test scores by teaching method"
+    columns: [Group, Students, Average score]
+    rows:
+      - [A, 30, 71.0]
+      - [B, 30, 74.5]
+      - [C, 30, 76.2]
+    words: "Groups A, B and C each had 30 students; their averages were 71.0, 74.5 and 76.2."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Group B scored highest."
+      best: true
+    - text: "Group A scored lowest."
+    - text: "All three groups had the same number of students."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Group C's average, 76.2, is higher than Group B's 74.5. A sentence like this is easy to write
+    from memory and easy to miss in review, which is why each claim in the text should be checked
+    against the table it describes.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - greater: [76.2, 74.5]
+      is: true
+    - greater: [74.5, 71.0]
+      is: true
+  moral: Read the table, not your memory of it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-018
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 6 shows how many patients enrolled at each site. Across the three sites, 312 patients
+    enrolled. Site 2 enrolled the most patients. Site 3 enrolled fewer than half as many as Site 2.
+  table:
+    caption: "Table 6. Enrollment by site"
+    columns: [Site, Patients]
+    rows:
+      - [Site 1, 94]
+      - [Site 2, 148]
+      - [Site 3, 60]
+    words: "Site 1 enrolled 94 patients, Site 2 enrolled 148, and Site 3 enrolled 60."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Across the three sites, 312 patients enrolled."
+      best: true
+    - text: "Site 2 enrolled the most patients."
+    - text: "Site 3 enrolled fewer than half as many as Site 2."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The sites add up to 302, not 312. The other sentences hold: 148 is the largest, and 60 is less
+    than half of 148 (74). CONSORT asks trials to report the number of participants at each stage
+    and in each analysis, so totals like this one are checked against the parts.
+  sources: [consort-2025]
+  arithmetic:
+    - sum: [94, 148, 60]
+      equals: 302
+    - sum: [94, 148, 60]
+      not: 312
+    - ratio: [148, 2]
+      equals: 74
+  moral: Add the parts before you trust the total.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-019
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 7 shows the change in pain scores with two treatments, with 95 percent confidence
+    intervals. Treatment A reduced pain by 1.8 points on average. Both treatments reduced pain.
+    Treatment A's estimated effect was larger than Treatment B's.
+  table:
+    caption: "Table 7. Change in pain score (0 to 10)"
+    columns: [Treatment, Change, 95% CI]
+    rows:
+      - [A, -1.8, -2.6 to -1.0]
+      - [B, -0.4, -1.1 to 0.3]
+    words: "A changed pain by -1.8 (interval -2.6 to -1.0); B by -0.4 (interval -1.1 to 0.3)."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Treatment A reduced pain by 1.8 points on average."
+    - text: "Both treatments reduced pain."
+      best: true
+    - text: "Treatment A's estimated effect was larger than Treatment B's."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Treatment B's confidence interval runs from -1.1 to 0.3 and includes 0, so the data are
+    consistent with B having no effect at all. A's interval lies entirely below zero. The CONSORT
+    guidance for abstracts asks for the effect size with its precision, such as a confidence
+    interval, precisely so readers can see this.
+  sources: [consort-abstracts-2008]
+  arithmetic:
+    - contains: [-1.1, 0.3]
+      value: 0
+      is: true
+    - contains: [-2.6, -1.0]
+      value: 0
+      is: false
+  moral: An interval that includes zero includes no effect.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-020
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Figure 2 shows average daily screen time by age group. Screen time increases steadily with age.
+    The 13 to 15 group had the most screen time. Every group averaged more than 3 hours a day.
+  table:
+    caption: "Figure 2. Average daily screen time (hours), shown as bars"
+    columns: [Age group, Hours]
+    rows:
+      - [10 to 12, 3.1]
+      - [13 to 15, 4.6]
+      - [16 to 18, 4.2]
+    words: "The bars show 3.1 hours for ages 10 to 12, 4.6 for 13 to 15, and 4.2 for 16 to 18."
+  ask: Which sentence does the figure not support?
+  choices:
+    - text: "Screen time increases steadily with age."
+      best: true
+    - text: "The 13 to 15 group had the most screen time."
+    - text: "Every group averaged more than 3 hours a day."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Screen time rises from 3.1 to 4.6 hours, then falls to 4.2 for the oldest group, so it does not
+    increase steadily. The other sentences hold. Words like "steadily" summarize a shape; the
+    Corpus guide to abstracts warns against vague summaries in place of the numbers.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - increasing: [3.1, 4.6, 4.2]
+      is: false
+    - greater: [3.1, 3]
+      is: true
+  moral: A summary word must match the shape of the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-021
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 8 shows flu cases last winter in two towns. Town A had more cases than Town B. Town A had
+    the higher infection rate. Town B is the smaller town.
+  table:
+    caption: "Table 8. Flu cases last winter"
+    columns: [Town, Cases, Population]
+    rows:
+      - [Town A, 120, 40000]
+      - [Town B, 90, 15000]
+    words: "Town A had 120 cases among 40,000 people; Town B had 90 cases among 15,000 people."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Town A had more cases than Town B."
+    - text: "Town A had the higher infection rate."
+      best: true
+    - text: "Town B is the smaller town."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Town A had 3 cases per 1,000 people (120 of 40,000); Town B had 6 per 1,000 (90 of 15,000).
+    More cases is not a higher rate when the populations differ. The other sentences hold.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - ratio: [120, 40000]
+      scale: 1000
+      equals: 3
+    - ratio: [90, 15000]
+      scale: 1000
+      equals: 6
+    - greater: [120, 90]
+      is: true
+  moral: Compare rates, not counts, when groups differ in size.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-022
+  type: reading-papers
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 9 shows how 100 participants' symptoms changed after the program. Most participants
+    improved. Fewer than one in five got worse. Fewer participants got worse than improved.
+  table:
+    caption: "Table 9. Change in symptoms after the program"
+    columns: [Outcome, Participants]
+    rows:
+      - [Improved, 45]
+      - [No change, 38]
+      - [Worse, 17]
+    words: "Of 100 participants, 45 improved, 38 had no change, and 17 got worse."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Most participants improved."
+      best: true
+    - text: "Fewer than one in five got worse."
+    - text: "Fewer participants got worse than improved."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Forty-five of 100 is less than half (50), so "most" is wrong: more participants did not improve
+    (55) than did. The other sentences hold: 17 is fewer than 20, and 17 is fewer than 45.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - sum: [45, 38, 17]
+      equals: 100
+    - greater: [45, 50]
+      is: false
+    - sum: [38, 17]
+      equals: 55
+    - greater: [20, 17]
+      is: true
+  moral: "\"Most\" means more than half."
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- too-smooth prose (10)
+
+- id: read-023
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We enrolled 120 adults with knee pain. We randomized 58 to a home exercise program and 60 to
+    usual care. All randomized participants completed the study and were analyzed. Pain scores
+    improved more with exercise.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "We enrolled 120 adults with knee pain."
+      best: true
+    - text: "All randomized participants completed the study and were analyzed."
+    - text: "Pain scores improved more with exercise."
+  research_shows: >
+    The groups add up to 118, not 120, and the passage says everyone randomized was analyzed, so
+    two people are unaccounted for. One of the numbers is wrong. CONSORT asks trials to report the
+    number of participants at every stage, with a flow diagram, so a reader can see where everyone
+    went. Fluent text can still carry a wrong number, and ICMJE holds authors responsible for the
+    accuracy of everything they submit.
+  sources: [consort-2025, icmje-ai]
+  arithmetic:
+    - sum: [58, 60]
+      equals: 118
+    - sum: [58, 60]
+      not: 120
+  moral: Make the groups add up to the whole.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-024
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We asked 500 students which way they preferred to take the course. Each student chose exactly
+    one option. Of the students, 62 percent chose online, 31 percent in person, and 15 percent a
+    hybrid format. Online was the most popular choice.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Each student chose exactly one option."
+    - text: "Of the students, 62 percent chose online, 31 percent in person, and 15 percent a hybrid format."
+      best: true
+    - text: "Online was the most popular choice."
+  research_shows: >
+    If each student chose exactly one option, the shares must add up to 100 percent; these add up
+    to 108. At least one number is wrong. Confident, well-formed text can hide this kind of slip,
+    and ICMJE holds authors responsible for the accuracy of their submitted work.
+  sources: [icmje-ai]
+  arithmetic:
+    - sum: [62, 31, 15]
+      equals: 108
+    - sum: [62, 31, 15]
+      not: 100
+  moral: Shares of one choice add to 100.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-025
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    Students who used the practice app scored higher on the final exam. The mean difference was 4.2
+    points (95 percent confidence interval 0.8 to 3.9). The difference held across all three
+    classes. We recommend further trials in other schools.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "The mean difference was 4.2 points (95 percent confidence interval 0.8 to 3.9)."
+      best: true
+    - text: "The difference held across all three classes."
+    - text: "We recommend further trials in other schools."
+  research_shows: >
+    A confidence interval is built around its estimate, so it must contain it; 4.2 lies outside
+    0.8 to 3.9. Either the estimate or the interval is wrong. The CONSORT guidance for abstracts
+    asks for an effect size and its precision together, which lets a reader catch exactly this.
+  sources: [consort-abstracts-2008, icmje-ai]
+  arithmetic:
+    - contains: [0.8, 3.9]
+      value: 4.2
+      is: false
+  moral: An interval must contain its own estimate.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-026
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    This 12-month study ran from March 2021 to February 2022. We recruited 240 households in two
+    counties. Median follow-up was 18 months. Water use fell in both counties.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "We recruited 240 households in two counties."
+    - text: "Median follow-up was 18 months."
+      best: true
+    - text: "Water use fell in both counties."
+  research_shows: >
+    A study that ran for 12 months cannot have followed half its households for 18 months or more.
+    The follow-up or the study dates are wrong. Errors like this read smoothly, which is why
+    authors, who ICMJE holds responsible for accuracy, need to check the numbers against each
+    other.
+  sources: [icmje-ai]
+  arithmetic:
+    - greater: [18, 12]
+      is: true
+      flaw: true
+  moral: Follow-up cannot outlast the study.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-027
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    This report was submitted in May 2024. It builds on our pilot study published in 2025, which
+    tested the survey in one district. Here we extend the survey to four districts. Response rates
+    were similar in all four.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "It builds on our pilot study published in 2025, which tested the survey in one district."
+      best: true
+    - text: "Here we extend the survey to four districts."
+    - text: "Response rates were similar in all four."
+  research_shows: >
+    A report submitted in 2024 cannot build on a study published in 2025. A citation dated after
+    the work that cites it is a sign the reference is wrong, or was never checked. ICMJE says
+    authors are responsible for the accuracy of their work, including references, whatever tools
+    helped draft it.
+  sources: [icmje-ai]
+  arithmetic:
+    - greater: [2025, 2024]
+      is: true
+      flaw: true
+  moral: A source cannot come after the work that cites it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-028
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We gave the new vaccine schedule to 80 healthy adults. Of the participants, 25 percent (n = 24)
+    reported mild side effects. No serious side effects occurred. Antibody levels rose in all
+    participants.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Of the participants, 25 percent (n = 24) reported mild side effects."
+      best: true
+    - text: "No serious side effects occurred."
+    - text: "Antibody levels rose in all participants."
+  research_shows: >
+    Twenty-four of 80 is 30 percent; 25 percent of 80 would be 20 people. The count and the
+    percentage disagree, so one is wrong. CONSORT asks for harms to be reported clearly, and
+    numbers that contradict each other leave the reader unable to tell how many were affected.
+  sources: [consort-abstracts-2008, icmje-ai]
+  arithmetic:
+    - percent: [24, 80]
+      equals: 30
+    - percent: [24, 80]
+      not: 25
+    - percent: [20, 80]
+      equals: 25
+  moral: A count and its percentage must agree.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-029
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We recruited 64 graduate students for the usability study. Participants' ages ranged from 22 to
+    34 years (mean 37). Each completed five tasks with the new interface. Most finished all five
+    tasks.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "We recruited 64 graduate students for the usability study."
+    - text: "Participants' ages ranged from 22 to 34 years (mean 37)."
+      best: true
+    - text: "Most finished all five tasks."
+  research_shows: >
+    An average cannot lie outside the range of the values it averages; 37 is above the oldest
+    participant's 34. The range or the mean is wrong. Fluent text slips past a quick read, which
+    is why ICMJE puts responsibility for accuracy on the authors.
+  sources: [icmje-ai]
+  arithmetic:
+    - contains: [22, 34]
+      value: 37
+      is: false
+  moral: A mean lies inside its range.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-030
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We invited 400 teachers to take part in the survey. In all, 260 teachers responded, a response
+    rate of 75 percent. Most respondents taught in public schools. Responses came from all 12
+    regions.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "In all, 260 teachers responded, a response rate of 75 percent."
+      best: true
+    - text: "Most respondents taught in public schools."
+    - text: "Responses came from all 12 regions."
+  research_shows: >
+    Two hundred sixty of 400 is 65 percent, not 75. A response rate matters because it tells the
+    reader how much of the invited group the results represent, so it needs to be right. ICMJE
+    holds authors responsible for the accuracy of what they submit.
+  sources: [icmje-ai]
+  arithmetic:
+    - percent: [260, 400]
+      equals: 65
+    - percent: [260, 400]
+      not: 75
+  moral: Do the division behind every rate.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-031
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    Each of the 30 participants completed two 45-minute sessions. In total, the study collected 30
+    hours of eye-tracking data. Sessions were held on separate days. Data from all sessions were
+    usable.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Each of the 30 participants completed two 45-minute sessions."
+    - text: "In total, the study collected 30 hours of eye-tracking data."
+      best: true
+    - text: "Sessions were held on separate days."
+  research_shows: >
+    Thirty participants times 2 sessions times 45 minutes is 2,700 minutes, and 2,700 divided by
+    60 is 45 hours, not 30. Either the total or the session details are wrong. Smooth prose can
+    carry an arithmetic slip, and ICMJE holds authors responsible for accuracy.
+  sources: [icmje-ai]
+  arithmetic:
+    - product: [30, 2, 45]
+      equals: 2700
+    - ratio: [2700, 60]
+      equals: 45
+    - ratio: [2700, 60]
+      not: 30
+  moral: Multiply it out before you report a total.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-032
+  type: reading-papers
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We tested the new screening test in 200 adults, 50 of whom had the condition. The test
+    correctly identified 45 of the 50, a sensitivity of 95 percent. It wrongly flagged 12 of the
+    150 without the condition. The test takes five minutes to run.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "The test correctly identified 45 of the 50, a sensitivity of 95 percent."
+      best: true
+    - text: "It wrongly flagged 12 of the 150 without the condition."
+    - text: "The test takes five minutes to run."
+  research_shows: >
+    Forty-five of 50 is 90 percent, so the sensitivity is 90 percent, not 95. The other numbers fit
+    together: 50 with the condition and 150 without make 200. Results reported as numbers can be
+    checked, which is the point of reporting them; ICMJE holds authors responsible for getting
+    them right.
+  sources: [icmje-ai, corpus-abstracts]
+  arithmetic:
+    - percent: [45, 50]
+      equals: 90
+    - percent: [45, 50]
+      not: 95
+    - sum: [50, 150]
+      equals: 200
+  moral: Recompute every percentage you can.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- sound (8)
+
+- id: read-033
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    We randomized 220 adults with insomnia to a six-week online sleep course or a waiting list. At
+    six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence
+    interval 8 to 20). We did not measure whether the benefit lasted beyond six weeks. The course
+    may help adults with insomnia fall asleep faster in the short term.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "At six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence interval 8 to 20)."
+    - text: "We did not measure whether the benefit lasted beyond six weeks."
+    - text: "The course may help adults with insomnia fall asleep faster in the short term."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    Nothing here overreaches. The design is randomized, the effect comes with its confidence
+    interval, the limitation is stated, and the conclusion is hedged ("may help") and limited to
+    the short term the study measured. This is what the CONSORT guidance for abstracts asks for:
+    an effect with its precision, and conclusions consistent with the results.
+  sources: [consort-abstracts-2008]
+  arithmetic:
+    - contains: [8, 20]
+      value: 14
+      is: true
+  moral: A good claim is the size of its evidence.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-034
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Across 40 streams, we counted mayflies and measured nearby farmland. Streams with more farmland
+    upstream had fewer mayflies. Because this is an observational survey, other differences
+    between streams could explain the pattern. Farmland is a candidate cause worth testing
+    directly.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Streams with more farmland upstream had fewer mayflies."
+    - text: "Because this is an observational survey, other differences between streams could explain the pattern."
+    - text: "Farmland is a candidate cause worth testing directly."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    The passage describes an association in association language, names the design's limit, and
+    calls farmland a candidate cause to test rather than the cause. That avoids the spin Chiu and
+    colleagues' review describes: attributing causality when the design does not allow it.
+  sources: [chiu-2017-spin]
+  moral: Name the pattern, name the limit, name the next test.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-035
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Two middle schools tried a new homework policy for one year, and two similar schools did not.
+    Math grades rose slightly more in the policy schools. With only four schools, chance
+    differences between schools could explain the gap. A larger trial with random assignment of
+    schools is needed.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Math grades rose slightly more in the policy schools."
+    - text: "With only four schools, chance differences between schools could explain the gap."
+    - text: "A larger trial with random assignment of schools is needed."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    The result is stated modestly ("slightly"), the small number of schools is named as a limit,
+    and the conclusion asks for a stronger test rather than recommending the policy. The CONSORT
+    guidance for abstracts notes that conclusions can say when more studies are needed.
+  sources: [consort-abstracts-2008]
+  moral: Saying "we need a better test" is a finding too.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-036
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    We benchmarked the new compression method on 12 public text collections. It produced files 18
+    percent smaller on average than the standard method. It was also about twice as slow to
+    compress. Whether the trade-off is worth it depends on the application.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "It produced files 18 percent smaller on average than the standard method."
+    - text: "It was also about twice as slow to compress."
+    - text: "Whether the trade-off is worth it depends on the application."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    The passage reports results in numbers, gives the cost along with the benefit, and leaves the
+    judgment to the reader's setting. The Corpus guide to abstracts asks for exactly this: results
+    stated in numbers rather than vague qualifiers, and conclusions that say how far they apply.
+  sources: [corpus-abstracts]
+  moral: Report the cost with the benefit.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-037
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    We invited 600 nurses at three hospitals to a survey on night-shift fatigue, and 390 responded
+    (65 percent). Most respondents reported feeling fatigued on most night shifts. Fatigue was
+    self-reported, so it may differ from measured alertness. Results may not apply to hospitals
+    with different staffing.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "Most respondents reported feeling fatigued on most night shifts."
+    - text: "Fatigue was self-reported, so it may differ from measured alertness."
+    - text: "Results may not apply to hospitals with different staffing."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    The response rate is reported and correct (390 of 600 is 65 percent), the claim is about what
+    respondents reported, and two limits are stated: self-report, and how far the results
+    generalize. Conclusions stay within the evidence, as the CONSORT guidance for abstracts asks.
+  sources: [consort-abstracts-2008, corpus-abstracts]
+  arithmetic:
+    - percent: [390, 600]
+      equals: 65
+  moral: Say what was measured, and say how.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-038
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    We tested the new battery cells at 25 degrees Celsius for 500 charge cycles. They kept 92
+    percent of their original capacity, compared with 85 percent for standard cells. We did not
+    test at high or low temperatures. Performance outside these conditions remains to be measured.
+  ask: Which sentence goes beyond what the evidence shows?
+  choices:
+    - text: "They kept 92 percent of their original capacity, compared with 85 percent for standard cells."
+    - text: "We did not test at high or low temperatures."
+    - text: "Performance outside these conditions remains to be measured."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    The test conditions are stated, the comparison is given in numbers, and the passage says
+    plainly what it did not test. Nothing is extrapolated beyond 25 degrees or 500 cycles, the
+    over-reach Chiu and colleagues' review describes as inappropriate extrapolation.
+  sources: [chiu-2017-spin, corpus-abstracts]
+  moral: State the conditions, and stay inside them.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-039
+  type: reading-papers
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 10 shows the share of trees with storm damage in thinned and unthinned forest plots.
+    Damage was lower in thinned plots at both sites. At Site 1, damage fell from 24 to 15 percent.
+    Because plots were not randomly assigned, other plot differences may contribute.
+  table:
+    caption: "Table 10. Trees with storm damage (percent)"
+    columns: [Site, Unthinned, Thinned]
+    rows:
+      - [Site 1, 24, 15]
+      - [Site 2, 31, 22]
+    words: "At Site 1, 24 percent of trees were damaged in unthinned plots and 15 percent in thinned; at Site 2, 31 and 22 percent."
+  ask: Which sentence goes beyond what the table shows?
+  choices:
+    - text: "Damage was lower in thinned plots at both sites."
+    - text: "At Site 1, damage fell from 24 to 15 percent."
+    - text: "Because plots were not randomly assigned, other plot differences may contribute."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    Each sentence matches the table: 15 is below 24 and 22 is below 31. The passage reports the
+    numbers and names the design's limit instead of claiming thinning caused the difference.
+    Reading the table against the text is the habit; here it confirms the text.
+  sources: [corpus-abstracts, chiu-2017-spin]
+  arithmetic:
+    - greater: [24, 15]
+      is: true
+    - greater: [31, 22]
+      is: true
+  moral: Sometimes the text is right, and checking is how you know.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: read-040
+  type: reading-papers
+  kind: sound
+  style: scene
+  prompt: >
+    We randomized 180 children with ear infections to antibiotics now or watchful waiting. Pain
+    lasted about half a day less with antibiotics. Diarrhea was more common with antibiotics, 14
+    children against 4. Parents and clinicians may weigh a slightly shorter illness against more
+    side effects.
+  ask: This is a coauthor's draft. Which sentence would you change before it goes out?
+  choices:
+    - text: "Pain lasted about half a day less with antibiotics."
+    - text: "Diarrhea was more common with antibiotics, 14 children against 4."
+    - text: "Parents and clinicians may weigh a slightly shorter illness against more side effects."
+    - text: "Nothing; the draft says only what its evidence shows."
+      best: true
+  research_shows: >
+    The draft is sound: it reports the benefit and the harm in numbers and leaves the trade-off
+    open. The CONSORT guidance for abstracts asks authors to report important harms and to balance
+    benefits and harms in their conclusions, which this draft does.
+  sources: [consort-abstracts-2008]
+  moral: Report the harms beside the benefit.
+  review: reviewed
+  reviewed_by: MAH

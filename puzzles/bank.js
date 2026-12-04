@@ -29,6 +29,10 @@ window.RESEARCHFABLES_BANK = {
   "peer-review": {
    "name": "Peer Review",
    "badge": "📝"
+  },
+  "reading-papers": {
+   "name": "Reading Papers",
+   "badge": "📄"
   }
  },
  "styles": {
@@ -708,9 +712,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Show you understood before you suggest.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0006d",
+     "qid": "read-001",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We followed 2,400 adults for five years and recorded how often they walked. Those who walked daily had fewer hospital stays than those who rarely walked. The difference held after adjusting for age and smoking. Daily walking prevents hospital stays.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Those who walked daily had fewer hospital stays than those who rarely walked.",
+      "Nothing here goes beyond the evidence.",
+      "Daily walking prevents hospital stays.",
+      "The difference held after adjusting for age and smoking."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "This was an observational study: people chose how often to walk. It can show that walking and fewer hospital stays go together, but \"prevents\" claims a cause. People who are already ill may walk less, and adjusting for two factors cannot rule out all the others. Chiu and colleagues' review of spin names attributing causality when the design does not allow it as one of its main forms.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "An association is not a cause until the design can show one.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0007",
@@ -816,9 +849,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "The person who measures should not know what they hope to see.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0007d",
+     "qid": "read-002",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We randomly assigned ninth graders in three schools in one city to peer tutoring or regular study hall. After one semester, tutored students scored 8 points higher on the district math test. The difference was larger than the test's typical year-to-year variation. Peer tutoring will raise math achievement for students of every age.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Peer tutoring will raise math achievement for students of every age.",
+      "After one semester, tutored students scored 8 points higher on the district math test.",
+      "The difference was larger than the test's typical year-to-year variation."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The randomized design supports a real effect for these ninth graders in these three schools. The last sentence stretches it to every age, which the study never tested. The CONSORT guidance for abstracts asks that conclusions stay consistent with the results and avoid over-generalisation.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "A result belongs to the people it was found in until shown elsewhere.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0008",
@@ -915,9 +982,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Name the gap, then name the bridge.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0008d",
+     "qid": "read-003",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We coated six steel test panels and left six uncoated, all in a salt-spray chamber for 90 days. Coated panels lost 40 percent less mass to corrosion than uncoated ones. All six coated panels showed less corrosion than every uncoated panel. This result proves the coating will protect bridges for decades.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Coated panels lost 40 percent less mass to corrosion than uncoated ones.",
+      "This result proves the coating will protect bridges for decades.",
+      "All six coated panels showed less corrosion than every uncoated panel.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Ninety days in a test chamber is not decades on a bridge, with its traffic, weather and repairs. One study rarely \"proves\" anything, and this one extrapolates far beyond what was tested. Chiu and colleagues' review lists overinterpretation and inappropriate extrapolation of results as a form of spin.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "A lab test shows what happened in the lab.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0009",
@@ -1018,9 +1114,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Say what you're looking for before you look.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0009d",
+     "qid": "read-004",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We tested a redesigned checkout page with 10,000 users in a randomized comparison. The average time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001). Error rates were the same in both versions. The redesign dramatically speeds up users' work.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Error rates were the same in both versions.",
+      "The average time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001).",
+      "The redesign dramatically speeds up users' work."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "With 10,000 users, even a 0.3-second difference gives a very small p-value. The p-value says the difference is unlikely to be chance, not that it is large: the American Statistical Association's statement says a p-value does not measure the size of an effect or the importance of a result. Less than a third of a second is not dramatic.",
+     "sources": [
+      {
+       "id": "asa-2016",
+       "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+       "url": "https://doi.org/10.1080/00031305.2016.1154108"
+      }
+     ],
+     "moral": "A tiny p-value can sit on a tiny effect.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0010",
@@ -1116,9 +1241,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Check the argument, not just the sentences.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0010d",
+     "qid": "read-005",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "In this randomized trial of an herbal supplement, the primary outcome was anxiety score at 12 weeks. Anxiety scores did not differ between the supplement and placebo groups. Participants taking the supplement reported sleeping slightly longer, a secondary outcome. The supplement is an effective treatment for anxiety.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "The supplement is an effective treatment for anxiety.",
+      "Anxiety scores did not differ between the supplement and placebo groups.",
+      "Nothing here goes beyond the evidence.",
+      "Participants taking the supplement reported sleeping slightly longer, a secondary outcome."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The trial was designed to answer one question, anxiety at 12 weeks, and the answer was no difference. Claiming the supplement treats anxiety anyway is the classic form of spin that Boutron and colleagues found to be common in abstracts of trials with nonsignificant primary outcomes. A secondary outcome cannot rescue the headline.",
+     "sources": [
+      {
+       "id": "boutron-2010-spin",
+       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+       "url": "https://doi.org/10.1001/jama.2010.651"
+      },
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "The primary outcome is the question the trial promised to answer.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0011",
@@ -1214,9 +1373,37 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "The missing studies count too.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0011d",
+     "qid": "read-006",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "scene",
+     "label": "Reading Papers",
+     "lead": "The situation",
+     "prompt": "Across 14 schools, students in the new reading program did no better than students in regular classes. After the results were in, we looked at 12 subgroups by school, grade and gender. Girls in one school improved more than any other group. The program works for girls.",
+     "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
+     "choices": [
+      "Across 14 schools, students in the new reading program did no better than students in regular classes.",
+      "Girls in one school improved more than any other group.",
+      "The program works for girls."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "With 12 subgroups examined after the results were known, one will look best by chance alone. Promoting it to a conclusion is selective reporting: Chiu and colleagues' review lists focusing on subgroup analyses when the main result is null as a form of spin. At most, the subgroup is an idea for a new study.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Look at enough subgroups and one will shine.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0012",
@@ -1318,9 +1505,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Check what was promised against what was reported.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0012d",
+     "qid": "read-007",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We compared a new blood pressure drug with placebo in 160 adults. After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21). There is a clear trend showing the drug lowers blood pressure. Side effects were similar in both groups.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Side effects were similar in both groups.",
+      "There is a clear trend showing the drug lowers blood pressure.",
+      "After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21)."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Calling a nonsignificant result a \"clear trend\" dresses up a difference the study could not tell apart from chance. Chiu and colleagues' review names describing nonsignificant results as trends among the forms of spin. The honest summary is that this trial did not show the drug lowers blood pressure.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      },
+      {
+       "id": "boutron-2010-spin",
+       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+       "url": "https://doi.org/10.1001/jama.2010.651"
+      }
+     ],
+     "moral": "A \"trend\" is often a result that did not reach the evidence.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0013",
@@ -1426,9 +1647,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Check what a study promised to measure, not just what it reports.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0013d",
+     "qid": "read-008",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We surveyed 85 software teams about their practices and their bug counts last year. Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed. Larger teams were more likely to review every change. Code review cuts bugs in half.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed.",
+      "Nothing here goes beyond the evidence.",
+      "Larger teams were more likely to review every change.",
+      "Code review cuts bugs in half."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A one-time survey compares teams that already differed, and the passage itself notes they differed in size. \"Cuts bugs in half\" claims that adopting review would cause the drop. Chiu and colleagues' review lists attributing causality when the design does not allow it as a form of spin.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Teams that differ in one way usually differ in others.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 4
   },
   {
    "id": "rf-d-0014",
@@ -1524,9 +1774,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Ask where everyone went, not just how many are left.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0014d",
+     "qid": "read-009",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "In mice with implanted tumors, compound K slowed tumor growth compared with untreated mice. The effect was seen at two different doses. No mice showed signs of toxicity during the four-week study. Cancer patients should ask their doctors about compound K.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "No mice showed signs of toxicity during the four-week study.",
+      "The effect was seen at two different doses.",
+      "Nothing here goes beyond the evidence.",
+      "Cancer patients should ask their doctors about compound K."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A mouse study is an early step; it says nothing yet about safety or benefit in people. Chiu and colleagues' review lists clinical recommendations the results do not support, including recommending a treatment before a trial in people, as a form of spin.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "What works in mice is a reason to test in people, not to treat them.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0015",
@@ -1637,9 +1916,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Who leaves a trial can change what it seems to show.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0015d",
+     "qid": "read-010",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "At the end of the course, 120 students answered a survey about their study habits. Most said they now plan their study time each week. Students who enjoyed the course reported studying more hours. The course improved students' study habits.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Most said they now plan their study time each week.",
+      "Nothing here goes beyond the evidence.",
+      "Students who enjoyed the course reported studying more hours.",
+      "The course improved students' study habits."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The survey was given once, at the end, with no measure before the course and no comparison group. It shows what students said afterwards, not that the course changed anything. Claiming improvement attributes a cause the design cannot show, a form of spin named in Chiu and colleagues' review.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Improvement needs a before, not just an after.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0016",
@@ -1740,9 +2048,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Not finding an effect is not the same as finding no effect.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0016d",
+     "qid": "read-011",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We randomized 300 patients with minor cuts to a low-cost bandage or the standard one. The trial was designed to show the low-cost bandage heals cuts faster. Healing time did not differ significantly between groups (p = 0.40). The low-cost bandage is just as good as the standard one.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "The low-cost bandage is just as good as the standard one.",
+      "The trial was designed to show the low-cost bandage heals cuts faster.",
+      "Healing time did not differ significantly between groups (p = 0.40)."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Failing to find a difference is not the same as showing there is none. A trial built to show one bandage is better cannot, by missing that, prove the two are equal. Chiu and colleagues' review names interpreting nonsignificant results as equal efficacy as a form of spin.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "No difference found is not no difference.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0017",
@@ -1848,9 +2185,42 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Ask who, or what, the study was done on.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0017d",
+     "qid": "read-012",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "scene",
+     "label": "Reading Papers",
+     "lead": "The situation",
+     "prompt": "We calibrated the new soil moisture sensor in the lab at 20 degrees Celsius. Its readings were within 2 percent of the reference instrument across ten soil samples. The sensor costs a tenth as much as the reference. The sensor is accurate in all field conditions.",
+     "ask": "This is a coauthor's draft abstract. Which sentence would you change before submitting?",
+     "choices": [
+      "The sensor costs a tenth as much as the reference.",
+      "The sensor is accurate in all field conditions.",
+      "Its readings were within 2 percent of the reference instrument across ten soil samples."
+     ],
+     "answer": 1,
+     "maxAttempts": 1,
+     "researchShows": "The tests were done at one temperature in a lab. Fields bring heat, cold, salt and rain the study never tried. An abstract's conclusions should say how far results generalize; the Corpus guide to abstracts asks conclusions to state their scope, and Chiu and colleagues' review lists inappropriate extrapolation as spin.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      },
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Say where it worked, not where it might.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0018",
@@ -1956,9 +2326,68 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Chance balances what you can't see; choosing doesn't.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0018d",
+     "qid": "read-013",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 1 shows first-year enrollment in the program from 2019 to 2023. Enrollment rose every year. Enrollment was higher in 2023 than in 2019. The largest single-year gain came between 2021 and 2022.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "The largest single-year gain came between 2021 and 2022.",
+      "Enrollment was higher in 2023 than in 2019.",
+      "Nothing here goes beyond the evidence.",
+      "Enrollment rose every year."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Enrollment fell from 432 in 2020 to 425 in 2021, so it did not rise every year. The other two sentences hold: 468 is more than 410, and the gain from 2021 to 2022 (26 students) is larger than 22, 17 or the dip. The Corpus guide to abstracts asks for results stated in numbers a reader can check, which is exactly how this one is caught.",
+     "table": {
+      "caption": "Table 1. First-year enrollment",
+      "columns": [
+       "Year",
+       "Students"
+      ],
+      "rows": [
+       [
+        "2019",
+        "410"
+       ],
+       [
+        "2020",
+        "432"
+       ],
+       [
+        "2021",
+        "425"
+       ],
+       [
+        "2022",
+        "451"
+       ],
+       [
+        "2023",
+        "468"
+       ]
+      ],
+      "words": "Enrollment was 410 in 2019, 432 in 2020, 425 in 2021, 451 in 2022 and 468 in 2023."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Check the numbers behind every summary word.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0019",
@@ -2055,9 +2484,64 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "A tool can run an analysis; only you can vouch for it.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0019d",
+     "qid": "read-014",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 2 compares the accuracy of two image classifiers on three test sets. Method A outperforms Method B on every test set. Method B does best on the Streets set. Both methods do worst on the Night set.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Method A outperforms Method B on every test set.",
+      "Both methods do worst on the Night set.",
+      "Method B does best on the Streets set.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "On Streets, Method B scored 92.5 and Method A 91.2, so A did not win every set. The other sentences hold: Streets is B's best set, and Night is the lowest for both. The CONSORT guidance for abstracts asks that conclusions stay consistent with the results reported.",
+     "table": {
+      "caption": "Table 2. Accuracy (percent) by test set",
+      "columns": [
+       "Test set",
+       "Method A",
+       "Method B"
+      ],
+      "rows": [
+       [
+        "Streets",
+        "91.2",
+        "92.5"
+       ],
+       [
+        "Parks",
+        "88.4",
+        "85.1"
+       ],
+       [
+        "Night",
+        "76.9",
+        "74.3"
+       ]
+      ],
+      "words": "On Streets, A scored 91.2 and B 92.5. On Parks, A 88.4 and B 85.1. On Night, A 76.9 and B 74.3."
+     },
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      }
+     ],
+     "moral": "\"Every\" needs every row.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0020",
@@ -2153,9 +2637,64 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Ask how big the trial needed to be, not just how big it was.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0020d",
+     "qid": "read-015",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 3 shows surgical-site infection rates before and after a new cleaning protocol. Infection rates doubled after the protocol began. The rise was seen in both hospitals. Hospital West had the higher rate in both periods.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Hospital West had the higher rate in both periods.",
+      "Infection rates doubled after the protocol began.",
+      "Nothing here goes beyond the evidence.",
+      "The rise was seen in both hospitals."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The rates rose by about half, not double: 6.2 is about 1.5 times 4.1, not 2 times, and 7.4 is about 1.5 times 5.0. The other two sentences hold. Getting the size of a change right matters as much as its direction; the CONSORT guidance for abstracts asks for the size of each result, not just whether it went up or down.",
+     "table": {
+      "caption": "Table 3. Infection rate (percent of operations)",
+      "columns": [
+       "Hospital",
+       "Before",
+       "After"
+      ],
+      "rows": [
+       [
+        "East",
+        "4.1",
+        "6.2"
+       ],
+       [
+        "West",
+        "5",
+        "7.4"
+       ]
+      ],
+      "words": "East went from 4.1 to 6.2 percent; West went from 5.0 to 7.4 percent."
+     },
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Up by half is not double.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0021",
@@ -2267,9 +2806,64 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "A pattern you found is a question, not yet an answer.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0021d",
+     "qid": "read-016",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 4 shows average reading scores before and after the summer program. Scores rose in every grade. Grade 3 gained the most points. The average score in grade 3 rose by 6 percent.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Grade 3 gained the most points.",
+      "The average score in grade 3 rose by 6 percent.",
+      "Nothing here goes beyond the evidence.",
+      "Scores rose in every grade."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Grade 3 rose 6 points, from 60 to 66, which is a 10 percent increase, not 6 percent. Points and percent are different measures, and mixing them changes the size of the claim. The other sentences hold: every grade rose, and grade 3's 6 points beat 4 and 3.",
+     "table": {
+      "caption": "Table 4. Average reading score (0 to 100)",
+      "columns": [
+       "Grade",
+       "Before",
+       "After"
+      ],
+      "rows": [
+       [
+        "Grade 3",
+        "60",
+        "66"
+       ],
+       [
+        "Grade 4",
+        "70",
+        "74"
+       ],
+       [
+        "Grade 5",
+        "75",
+        "78"
+       ]
+      ],
+      "words": "Grade 3 went from 60 to 66, grade 4 from 70 to 74, and grade 5 from 75 to 78."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Points and percent are not the same thing.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0022",
@@ -2372,9 +2966,64 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "A plan can change; a hidden change is the problem.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0022d",
+     "qid": "read-017",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 5 shows average test scores for three teaching methods. Group B scored highest. Group A scored lowest. All three groups had the same number of students.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "All three groups had the same number of students.",
+      "Group B scored highest.",
+      "Group A scored lowest."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Group C's average, 76.2, is higher than Group B's 74.5. A sentence like this is easy to write from memory and easy to miss in review, which is why each claim in the text should be checked against the table it describes.",
+     "table": {
+      "caption": "Table 5. Test scores by teaching method",
+      "columns": [
+       "Group",
+       "Students",
+       "Average score"
+      ],
+      "rows": [
+       [
+        "A",
+        "30",
+        "71"
+       ],
+       [
+        "B",
+        "30",
+        "74.5"
+       ],
+       [
+        "C",
+        "30",
+        "76.2"
+       ]
+      ],
+      "words": "Groups A, B and C each had 30 students; their averages were 71.0, 74.5 and 76.2."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Read the table, not your memory of it.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0023",
@@ -2471,9 +3120,60 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "When people know their group, ask how much of the result is expectation.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0023d",
+     "qid": "read-018",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 6 shows how many patients enrolled at each site. Across the three sites, 312 patients enrolled. Site 2 enrolled the most patients. Site 3 enrolled fewer than half as many as Site 2.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Across the three sites, 312 patients enrolled.",
+      "Site 2 enrolled the most patients.",
+      "Nothing here goes beyond the evidence.",
+      "Site 3 enrolled fewer than half as many as Site 2."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The sites add up to 302, not 312. The other sentences hold: 148 is the largest, and 60 is less than half of 148 (74). CONSORT asks trials to report the number of participants at each stage and in each analysis, so totals like this one are checked against the parts.",
+     "table": {
+      "caption": "Table 6. Enrollment by site",
+      "columns": [
+       "Site",
+       "Patients"
+      ],
+      "rows": [
+       [
+        "Site 1",
+        "94"
+       ],
+       [
+        "Site 2",
+        "148"
+       ],
+       [
+        "Site 3",
+        "60"
+       ]
+      ],
+      "words": "Site 1 enrolled 94 patients, Site 2 enrolled 148, and Site 3 enrolled 60."
+     },
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      }
+     ],
+     "moral": "Add the parts before you trust the total.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0024",
@@ -2569,9 +3269,59 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Asking for accuracy is not the same as checking for it.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0024d",
+     "qid": "read-019",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 7 shows the change in pain scores with two treatments, with 95 percent confidence intervals. Treatment A reduced pain by 1.8 points on average. Both treatments reduced pain. Treatment A's estimated effect was larger than Treatment B's.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Treatment A reduced pain by 1.8 points on average.",
+      "Treatment A's estimated effect was larger than Treatment B's.",
+      "Both treatments reduced pain."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Treatment B's confidence interval runs from -1.1 to 0.3 and includes 0, so the data are consistent with B having no effect at all. A's interval lies entirely below zero. The CONSORT guidance for abstracts asks for the effect size with its precision, such as a confidence interval, precisely so readers can see this.",
+     "table": {
+      "caption": "Table 7. Change in pain score (0 to 10)",
+      "columns": [
+       "Treatment",
+       "Change",
+       "95% CI"
+      ],
+      "rows": [
+       [
+        "A",
+        "-1.8",
+        "-2.6 to -1.0"
+       ],
+       [
+        "B",
+        "-0.4",
+        "-1.1 to 0.3"
+       ]
+      ],
+      "words": "A changed pain by -1.8 (interval -2.6 to -1.0); B by -0.4 (interval -1.1 to 0.3)."
+     },
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      }
+     ],
+     "moral": "An interval that includes zero includes no effect.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0025",
@@ -2816,9 +3566,60 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "When you stopped collecting is part of the result.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0026d",
+     "qid": "read-020",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Figure 2 shows average daily screen time by age group. Screen time increases steadily with age. The 13 to 15 group had the most screen time. Every group averaged more than 3 hours a day.",
+     "ask": "Which sentence does the figure not support?",
+     "choices": [
+      "Every group averaged more than 3 hours a day.",
+      "The 13 to 15 group had the most screen time.",
+      "Screen time increases steadily with age.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Screen time rises from 3.1 to 4.6 hours, then falls to 4.2 for the oldest group, so it does not increase steadily. The other sentences hold. Words like \"steadily\" summarize a shape; the Corpus guide to abstracts warns against vague summaries in place of the numbers.",
+     "table": {
+      "caption": "Figure 2. Average daily screen time (hours), shown as bars",
+      "columns": [
+       "Age group",
+       "Hours"
+      ],
+      "rows": [
+       [
+        "10 to 12",
+        "3.1"
+       ],
+       [
+        "13 to 15",
+        "4.6"
+       ],
+       [
+        "16 to 18",
+        "4.2"
+       ]
+      ],
+      "words": "The bars show 3.1 hours for ages 10 to 12, 4.6 for 13 to 15, and 4.2 for 16 to 18."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "A summary word must match the shape of the data.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "rf-d-0027",
@@ -2914,9 +3715,59 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Exaggeration spreads the error more than the story.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0027d",
+     "qid": "read-021",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 8 shows flu cases last winter in two towns. Town A had more cases than Town B. Town A had the higher infection rate. Town B is the smaller town.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Town A had more cases than Town B.",
+      "Nothing here goes beyond the evidence.",
+      "Town A had the higher infection rate.",
+      "Town B is the smaller town."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Town A had 3 cases per 1,000 people (120 of 40,000); Town B had 6 per 1,000 (90 of 15,000). More cases is not a higher rate when the populations differ. The other sentences hold.",
+     "table": {
+      "caption": "Table 8. Flu cases last winter",
+      "columns": [
+       "Town",
+       "Cases",
+       "Population"
+      ],
+      "rows": [
+       [
+        "Town A",
+        "120",
+        "40000"
+       ],
+       [
+        "Town B",
+        "90",
+        "15000"
+       ]
+      ],
+      "words": "Town A had 120 cases among 40,000 people; Town B had 90 cases among 15,000 people."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Compare rates, not counts, when groups differ in size.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0028",
@@ -3013,9 +3864,60 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "The people in the data are still people.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0028d",
+     "qid": "read-022",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 9 shows how 100 participants' symptoms changed after the program. Most participants improved. Fewer than one in five got worse. Fewer participants got worse than improved.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Fewer than one in five got worse.",
+      "Nothing here goes beyond the evidence.",
+      "Fewer participants got worse than improved.",
+      "Most participants improved."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Forty-five of 100 is less than half (50), so \"most\" is wrong: more participants did not improve (55) than did. The other sentences hold: 17 is fewer than 20, and 17 is fewer than 45.",
+     "table": {
+      "caption": "Table 9. Change in symptoms after the program",
+      "columns": [
+       "Outcome",
+       "Participants"
+      ],
+      "rows": [
+       [
+        "Improved",
+        "45"
+       ],
+       [
+        "No change",
+        "38"
+       ],
+       [
+        "Worse",
+        "17"
+       ]
+      ],
+      "words": "Of 100 participants, 45 improved, 38 had no change, and 17 got worse."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "\"Most\" means more than half.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0029",
@@ -3111,9 +4013,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "A famous name on a website is a claim, not a credential.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0029d",
+     "qid": "read-023",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We enrolled 120 adults with knee pain. We randomized 58 to a home exercise program and 60 to usual care. All randomized participants completed the study and were analyzed. Pain scores improved more with exercise.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "We enrolled 120 adults with knee pain.",
+      "All randomized participants completed the study and were analyzed.",
+      "Pain scores improved more with exercise."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "The groups add up to 118, not 120, and the passage says everyone randomized was analyzed, so two people are unaccounted for. One of the numbers is wrong. CONSORT asks trials to report the number of participants at every stage, with a flow diagram, so a reader can see where everyone went. Fluent text can still carry a wrong number, and ICMJE holds authors responsible for the accuracy of everything they submit.",
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      },
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Make the groups add up to the whole.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0030",
@@ -3209,9 +4145,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Before-and-after needs a without-to-compare.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0030d",
+     "qid": "read-024",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We asked 500 students which way they preferred to take the course. Each student chose exactly one option. Of the students, 62 percent chose online, 31 percent in person, and 15 percent a hybrid format. Online was the most popular choice.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Of the students, 62 percent chose online, 31 percent in person, and 15 percent a hybrid format.",
+      "Each student chose exactly one option.",
+      "Online was the most popular choice."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "If each student chose exactly one option, the shares must add up to 100 percent; these add up to 108. At least one number is wrong. Confident, well-formed text can hide this kind of slip, and ICMJE holds authors responsible for the accuracy of their submitted work.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Shares of one choice add to 100.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0031",
@@ -3312,9 +4277,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Ask what the data were collected for before asking them something new.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0031d",
+     "qid": "read-025",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Students who used the practice app scored higher on the final exam. The mean difference was 4.2 points (95 percent confidence interval 0.8 to 3.9). The difference held across all three classes. We recommend further trials in other schools.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "The difference held across all three classes.",
+      "We recommend further trials in other schools.",
+      "The mean difference was 4.2 points (95 percent confidence interval 0.8 to 3.9)."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "A confidence interval is built around its estimate, so it must contain it; 4.2 lies outside 0.8 to 3.9. Either the estimate or the interval is wrong. The CONSORT guidance for abstracts asks for an effect size and its precision together, which lets a reader catch exactly this.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      },
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "An interval must contain its own estimate.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0032",
@@ -3415,9 +4414,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "\"Was effective here\" and \"is effective\" are different claims.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0032d",
+     "qid": "read-026",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "This 12-month study ran from March 2021 to February 2022. We recruited 240 households in two counties. Median follow-up was 18 months. Water use fell in both counties.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Median follow-up was 18 months.",
+      "We recruited 240 households in two counties.",
+      "Water use fell in both counties."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "A study that ran for 12 months cannot have followed half its households for 18 months or more. The follow-up or the study dates are wrong. Errors like this read smoothly, which is why authors, who ICMJE holds responsible for accuracy, need to check the numbers against each other.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Follow-up cannot outlast the study.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0033",
@@ -3513,9 +4541,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Say where the data are, even if the answer is \"not shareable\".",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0033d",
+     "qid": "read-027",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "This report was submitted in May 2024. It builds on our pilot study published in 2025, which tested the survey in one district. Here we extend the survey to four districts. Response rates were similar in all four.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "It builds on our pilot study published in 2025, which tested the survey in one district.",
+      "Response rates were similar in all four.",
+      "Here we extend the survey to four districts."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "A report submitted in 2024 cannot build on a study published in 2025. A citation dated after the work that cites it is a sign the reference is wrong, or was never checked. ICMJE says authors are responsible for the accuracy of their work, including references, whatever tools helped draft it.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "A source cannot come after the work that cites it.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0034",
@@ -3612,9 +4669,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Mistakes need correcting; misconduct is something else.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0034d",
+     "qid": "read-028",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We gave the new vaccine schedule to 80 healthy adults. Of the participants, 25 percent (n = 24) reported mild side effects. No serious side effects occurred. Antibody levels rose in all participants.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "No serious side effects occurred.",
+      "Of the participants, 25 percent (n = 24) reported mild side effects.",
+      "Antibody levels rose in all participants."
+     ],
+     "answer": 1,
+     "maxAttempts": 1,
+     "researchShows": "Twenty-four of 80 is 30 percent; 25 percent of 80 would be 20 people. The count and the percentage disagree, so one is wrong. CONSORT asks for harms to be reported clearly, and numbers that contradict each other leave the reader unable to tell how many were affected.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      },
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "A count and its percentage must agree.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0035",
@@ -3712,9 +4803,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Authorship is earned by the work on the paper, not the role in the group.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0035d",
+     "qid": "read-029",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We recruited 64 graduate students for the usability study. Participants' ages ranged from 22 to 34 years (mean 37). Each completed five tasks with the new interface. Most finished all five tasks.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Participants' ages ranged from 22 to 34 years (mean 37).",
+      "We recruited 64 graduate students for the usability study.",
+      "Most finished all five tasks."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "An average cannot lie outside the range of the values it averages; 37 is above the oldest participant's 34. The range or the mean is wrong. Fluent text slips past a quick read, which is why ICMJE puts responsibility for accuracy on the authors.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "A mean lies inside its range.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0036",
@@ -3811,9 +4931,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Leaving data out silently changes the record.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0036d",
+     "qid": "read-030",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We invited 400 teachers to take part in the survey. In all, 260 teachers responded, a response rate of 75 percent. Most respondents taught in public schools. Responses came from all 12 regions.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Responses came from all 12 regions.",
+      "In all, 260 teachers responded, a response rate of 75 percent.",
+      "Most respondents taught in public schools."
+     ],
+     "answer": 1,
+     "maxAttempts": 1,
+     "researchShows": "Two hundred sixty of 400 is 65 percent, not 75. A response rate matters because it tells the reader how much of the invited group the results represent, so it needs to be right. ICMJE holds authors responsible for the accuracy of what they submit.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Do the division behind every rate.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0037",
@@ -3910,9 +5059,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "The error rate belongs to the procedure, not to one decision.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0037d",
+     "qid": "read-031",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Each of the 30 participants completed two 45-minute sessions. In total, the study collected 30 hours of eye-tracking data. Sessions were held on separate days. Data from all sessions were usable.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Each of the 30 participants completed two 45-minute sessions.",
+      "In total, the study collected 30 hours of eye-tracking data.",
+      "Sessions were held on separate days."
+     ],
+     "answer": 1,
+     "maxAttempts": 1,
+     "researchShows": "Thirty participants times 2 sessions times 45 minutes is 2,700 minutes, and 2,700 divided by 60 is 45 hours, not 30. Either the total or the session details are wrong. Smooth prose can carry an arithmetic slip, and ICMJE holds authors responsible for accuracy.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      }
+     ],
+     "moral": "Multiply it out before you report a total.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0038",
@@ -4010,9 +5188,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Credit everyone who helped, in the right place.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0038d",
+     "qid": "read-032",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We tested the new screening test in 200 adults, 50 of whom had the condition. The test correctly identified 45 of the 50, a sensitivity of 95 percent. It wrongly flagged 12 of the 150 without the condition. The test takes five minutes to run.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "The test takes five minutes to run.",
+      "It wrongly flagged 12 of the 150 without the condition.",
+      "The test correctly identified 45 of the 50, a sensitivity of 95 percent."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "Forty-five of 50 is 90 percent, so the sensitivity is 90 percent, not 95. The other numbers fit together: 50 with the condition and 150 without make 200. Results reported as numbers can be checked, which is the point of reporting them; ICMJE holds authors responsible for getting them right.",
+     "sources": [
+      {
+       "id": "icmje-ai",
+       "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+       "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+       "checked": "2026-11-30"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Recompute every percentage you can.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0039",
@@ -4109,9 +5321,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "A manuscript under review isn't yours to share.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0039d",
+     "qid": "read-033",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We randomized 220 adults with insomnia to a six-week online sleep course or a waiting list. At six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence interval 8 to 20). We did not measure whether the benefit lasted beyond six weeks. The course may help adults with insomnia fall asleep faster in the short term.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "We did not measure whether the benefit lasted beyond six weeks.",
+      "Nothing here goes beyond the evidence.",
+      "At six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence interval 8 to 20).",
+      "The course may help adults with insomnia fall asleep faster in the short term."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Nothing here overreaches. The design is randomized, the effect comes with its confidence interval, the limitation is stated, and the conclusion is hedged (\"may help\") and limited to the short term the study measured. This is what the CONSORT guidance for abstracts asks for: an effect with its precision, and conclusions consistent with the results.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      }
+     ],
+     "moral": "A good claim is the size of its evidence.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0040",
@@ -4208,9 +5449,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "What you learn as a reviewer stays in the review.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0040d",
+     "qid": "read-034",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Across 40 streams, we counted mayflies and measured nearby farmland. Streams with more farmland upstream had fewer mayflies. Because this is an observational survey, other differences between streams could explain the pattern. Farmland is a candidate cause worth testing directly.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Because this is an observational survey, other differences between streams could explain the pattern.",
+      "Farmland is a candidate cause worth testing directly.",
+      "Streams with more farmland upstream had fewer mayflies."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The passage describes an association in association language, names the design's limit, and calls farmland a candidate cause to test rather than the cause. That avoids the spin Chiu and colleagues' review describes: attributing causality when the design does not allow it.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Name the pattern, name the limit, name the next test.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0041",
@@ -4306,9 +5576,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "After the study, ask what the interval rules out, not what the power was.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0041d",
+     "qid": "read-035",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Two middle schools tried a new homework policy for one year, and two similar schools did not. Math grades rose slightly more in the policy schools. With only four schools, chance differences between schools could explain the gap. A larger trial with random assignment of schools is needed.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "With only four schools, chance differences between schools could explain the gap.",
+      "Nothing here goes beyond the evidence.",
+      "A larger trial with random assignment of schools is needed.",
+      "Math grades rose slightly more in the policy schools."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The result is stated modestly (\"slightly\"), the small number of schools is named as a limit, and the conclusion asks for a stronger test rather than recommending the policy. The CONSORT guidance for abstracts notes that conclusions can say when more studies are needed.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      }
+     ],
+     "moral": "Saying \"we need a better test\" is a finding too.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0042",
@@ -4409,9 +5708,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Know which version of the code made which result.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0042d",
+     "qid": "read-036",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We benchmarked the new compression method on 12 public text collections. It produced files 18 percent smaller on average than the standard method. It was also about twice as slow to compress. Whether the trade-off is worth it depends on the application.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "It was also about twice as slow to compress.",
+      "Nothing here goes beyond the evidence.",
+      "Whether the trade-off is worth it depends on the application.",
+      "It produced files 18 percent smaller on average than the standard method."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The passage reports results in numbers, gives the cost along with the benefit, and leaves the judgment to the reader's setting. The Corpus guide to abstracts asks for exactly this: results stated in numbers rather than vague qualifiers, and conclusions that say how far they apply.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Report the cost with the benefit.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0043",
@@ -4507,9 +5835,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Every mark on a chart should help show the data.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0043d",
+     "qid": "read-037",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We invited 600 nurses at three hospitals to a survey on night-shift fatigue, and 390 responded (65 percent). Most respondents reported feeling fatigued on most night shifts. Fatigue was self-reported, so it may differ from measured alertness. Results may not apply to hospitals with different staffing.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Fatigue was self-reported, so it may differ from measured alertness.",
+      "Results may not apply to hospitals with different staffing.",
+      "Most respondents reported feeling fatigued on most night shifts.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The response rate is reported and correct (390 of 600 is 65 percent), the claim is about what respondents reported, and two limits are stated: self-report, and how far the results generalize. Conclusions stay within the evidence, as the CONSORT guidance for abstracts asks.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Say what was measured, and say how.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0044",
@@ -4605,9 +5967,43 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Leave a map for whoever comes next, including you.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0044d",
+     "qid": "read-038",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We tested the new battery cells at 25 degrees Celsius for 500 charge cycles. They kept 92 percent of their original capacity, compared with 85 percent for standard cells. We did not test at high or low temperatures. Performance outside these conditions remains to be measured.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "We did not test at high or low temperatures.",
+      "Nothing here goes beyond the evidence.",
+      "They kept 92 percent of their original capacity, compared with 85 percent for standard cells.",
+      "Performance outside these conditions remains to be measured."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The test conditions are stated, the comparison is given in numbers, and the passage says plainly what it did not test. Nothing is extrapolated beyond 25 degrees or 500 cycles, the over-reach Chiu and colleagues' review describes as inappropriate extrapolation.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "State the conditions, and stay inside them.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0045",
@@ -4968,9 +6364,64 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "Don't use the criteria to shut people out.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0047d",
+     "qid": "read-039",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "Table 10 shows the share of trees with storm damage in thinned and unthinned forest plots. Damage was lower in thinned plots at both sites. At Site 1, damage fell from 24 to 15 percent. Because plots were not randomly assigned, other plot differences may contribute.",
+     "ask": "Which sentence goes beyond what the table shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "At Site 1, damage fell from 24 to 15 percent.",
+      "Damage was lower in thinned plots at both sites.",
+      "Because plots were not randomly assigned, other plot differences may contribute."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Each sentence matches the table: 15 is below 24 and 22 is below 31. The passage reports the numbers and names the design's limit instead of claiming thinning caused the difference. Reading the table against the text is the habit; here it confirms the text.",
+     "table": {
+      "caption": "Table 10. Trees with storm damage (percent)",
+      "columns": [
+       "Site",
+       "Unthinned",
+       "Thinned"
+      ],
+      "rows": [
+       [
+        "Site 1",
+        "24",
+        "15"
+       ],
+       [
+        "Site 2",
+        "31",
+        "22"
+       ]
+      ],
+      "words": "At Site 1, 24 percent of trees were damaged in unthinned plots and 15 percent in thinned; at Site 2, 31 and 22 percent."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      },
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Sometimes the text is right, and checking is how you know.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0048",
@@ -5071,9 +6522,38 @@ window.RESEARCHFABLES_BANK = {
      ],
      "moral": "The measurements left out change what the one shown means.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0048d",
+     "qid": "read-040",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "scene",
+     "label": "Reading Papers",
+     "lead": "The situation",
+     "prompt": "We randomized 180 children with ear infections to antibiotics now or watchful waiting. Pain lasted about half a day less with antibiotics. Diarrhea was more common with antibiotics, 14 children against 4. Parents and clinicians may weigh a slightly shorter illness against more side effects.",
+     "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
+     "choices": [
+      "Pain lasted about half a day less with antibiotics.",
+      "Nothing; the draft says only what its evidence shows.",
+      "Parents and clinicians may weigh a slightly shorter illness against more side effects.",
+      "Diarrhea was more common with antibiotics, 14 children against 4."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The draft is sound: it reports the benefit and the harm in numbers and leaves the trade-off open. The CONSORT guidance for abstracts asks authors to report important harms and to balance benefits and harms in their conclusions, which this draft does.",
+     "sources": [
+      {
+       "id": "consort-abstracts-2008",
+       "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+      }
+     ],
+     "moral": "Report the harms beside the benefit.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0049",
@@ -11317,6 +12797,1682 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "moral": "Pick the tool for the figure, not the figure for the tool.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-001",
+   "serial": 164,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-001",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We followed 2,400 adults for five years and recorded how often they walked. Those who walked daily had fewer hospital stays than those who rarely walked. The difference held after adjusting for age and smoking. Daily walking prevents hospital stays.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Those who walked daily had fewer hospital stays than those who rarely walked.",
+    "Nothing here goes beyond the evidence.",
+    "Daily walking prevents hospital stays.",
+    "The difference held after adjusting for age and smoking."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "This was an observational study: people chose how often to walk. It can show that walking and fewer hospital stays go together, but \"prevents\" claims a cause. People who are already ill may walk less, and adjusting for two factors cannot rule out all the others. Chiu and colleagues' review of spin names attributing causality when the design does not allow it as one of its main forms.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "An association is not a cause until the design can show one.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-002",
+   "serial": 165,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-002",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We randomly assigned ninth graders in three schools in one city to peer tutoring or regular study hall. After one semester, tutored students scored 8 points higher on the district math test. The difference was larger than the test's typical year-to-year variation. Peer tutoring will raise math achievement for students of every age.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Peer tutoring will raise math achievement for students of every age.",
+    "After one semester, tutored students scored 8 points higher on the district math test.",
+    "The difference was larger than the test's typical year-to-year variation."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The randomized design supports a real effect for these ninth graders in these three schools. The last sentence stretches it to every age, which the study never tested. The CONSORT guidance for abstracts asks that conclusions stay consistent with the results and avoid over-generalisation.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "A result belongs to the people it was found in until shown elsewhere.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-003",
+   "serial": 166,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-003",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We coated six steel test panels and left six uncoated, all in a salt-spray chamber for 90 days. Coated panels lost 40 percent less mass to corrosion than uncoated ones. All six coated panels showed less corrosion than every uncoated panel. This result proves the coating will protect bridges for decades.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Coated panels lost 40 percent less mass to corrosion than uncoated ones.",
+    "This result proves the coating will protect bridges for decades.",
+    "All six coated panels showed less corrosion than every uncoated panel.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Ninety days in a test chamber is not decades on a bridge, with its traffic, weather and repairs. One study rarely \"proves\" anything, and this one extrapolates far beyond what was tested. Chiu and colleagues' review lists overinterpretation and inappropriate extrapolation of results as a form of spin.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "A lab test shows what happened in the lab.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-004",
+   "serial": 167,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-004",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We tested a redesigned checkout page with 10,000 users in a randomized comparison. The average time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001). Error rates were the same in both versions. The redesign dramatically speeds up users' work.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Error rates were the same in both versions.",
+    "The average time to complete a purchase fell from 41.2 to 40.9 seconds (p < 0.001).",
+    "The redesign dramatically speeds up users' work."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "With 10,000 users, even a 0.3-second difference gives a very small p-value. The p-value says the difference is unlikely to be chance, not that it is large: the American Statistical Association's statement says a p-value does not measure the size of an effect or the importance of a result. Less than a third of a second is not dramatic.",
+   "sources": [
+    {
+     "id": "asa-2016",
+     "citation": "Wasserstein, R. L., and Lazar, N. A. \"The ASA's Statement on p-Values: Context, Process, and Purpose.\" The American Statistician, 2016.",
+     "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    }
+   ],
+   "moral": "A tiny p-value can sit on a tiny effect.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-005",
+   "serial": 168,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-005",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "In this randomized trial of an herbal supplement, the primary outcome was anxiety score at 12 weeks. Anxiety scores did not differ between the supplement and placebo groups. Participants taking the supplement reported sleeping slightly longer, a secondary outcome. The supplement is an effective treatment for anxiety.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "The supplement is an effective treatment for anxiety.",
+    "Anxiety scores did not differ between the supplement and placebo groups.",
+    "Nothing here goes beyond the evidence.",
+    "Participants taking the supplement reported sleeping slightly longer, a secondary outcome."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The trial was designed to answer one question, anxiety at 12 weeks, and the answer was no difference. Claiming the supplement treats anxiety anyway is the classic form of spin that Boutron and colleagues found to be common in abstracts of trials with nonsignificant primary outcomes. A secondary outcome cannot rescue the headline.",
+   "sources": [
+    {
+     "id": "boutron-2010-spin",
+     "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+     "url": "https://doi.org/10.1001/jama.2010.651"
+    },
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "The primary outcome is the question the trial promised to answer.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-006",
+   "serial": 169,
+   "concept": "reading-papers",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "read-006",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "scene",
+   "label": "Reading Papers",
+   "lead": "The situation",
+   "prompt": "Across 14 schools, students in the new reading program did no better than students in regular classes. After the results were in, we looked at 12 subgroups by school, grade and gender. Girls in one school improved more than any other group. The program works for girls.",
+   "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
+   "choices": [
+    "Across 14 schools, students in the new reading program did no better than students in regular classes.",
+    "Girls in one school improved more than any other group.",
+    "The program works for girls."
+   ],
+   "answer": 2,
+   "maxAttempts": 1,
+   "researchShows": "With 12 subgroups examined after the results were known, one will look best by chance alone. Promoting it to a conclusion is selective reporting: Chiu and colleagues' review lists focusing on subgroup analyses when the main result is null as a form of spin. At most, the subgroup is an idea for a new study.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Look at enough subgroups and one will shine.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-007",
+   "serial": 170,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-007",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We compared a new blood pressure drug with placebo in 160 adults. After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21). There is a clear trend showing the drug lowers blood pressure. Side effects were similar in both groups.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Side effects were similar in both groups.",
+    "There is a clear trend showing the drug lowers blood pressure.",
+    "After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21)."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Calling a nonsignificant result a \"clear trend\" dresses up a difference the study could not tell apart from chance. Chiu and colleagues' review names describing nonsignificant results as trends among the forms of spin. The honest summary is that this trial did not show the drug lowers blood pressure.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    },
+    {
+     "id": "boutron-2010-spin",
+     "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+     "url": "https://doi.org/10.1001/jama.2010.651"
+    }
+   ],
+   "moral": "A \"trend\" is often a result that did not reach the evidence.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-008",
+   "serial": 171,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-008",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We surveyed 85 software teams about their practices and their bug counts last year. Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed. Larger teams were more likely to review every change. Code review cuts bugs in half.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed.",
+    "Nothing here goes beyond the evidence.",
+    "Larger teams were more likely to review every change.",
+    "Code review cuts bugs in half."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A one-time survey compares teams that already differed, and the passage itself notes they differed in size. \"Cuts bugs in half\" claims that adopting review would cause the drop. Chiu and colleagues' review lists attributing causality when the design does not allow it as a form of spin.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Teams that differ in one way usually differ in others.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-009",
+   "serial": 172,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-009",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "In mice with implanted tumors, compound K slowed tumor growth compared with untreated mice. The effect was seen at two different doses. No mice showed signs of toxicity during the four-week study. Cancer patients should ask their doctors about compound K.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "No mice showed signs of toxicity during the four-week study.",
+    "The effect was seen at two different doses.",
+    "Nothing here goes beyond the evidence.",
+    "Cancer patients should ask their doctors about compound K."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "A mouse study is an early step; it says nothing yet about safety or benefit in people. Chiu and colleagues' review lists clinical recommendations the results do not support, including recommending a treatment before a trial in people, as a form of spin.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "What works in mice is a reason to test in people, not to treat them.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-010",
+   "serial": 173,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-010",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "At the end of the course, 120 students answered a survey about their study habits. Most said they now plan their study time each week. Students who enjoyed the course reported studying more hours. The course improved students' study habits.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Most said they now plan their study time each week.",
+    "Nothing here goes beyond the evidence.",
+    "Students who enjoyed the course reported studying more hours.",
+    "The course improved students' study habits."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The survey was given once, at the end, with no measure before the course and no comparison group. It shows what students said afterwards, not that the course changed anything. Claiming improvement attributes a cause the design cannot show, a form of spin named in Chiu and colleagues' review.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Improvement needs a before, not just an after.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-011",
+   "serial": 174,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-011",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We randomized 300 patients with minor cuts to a low-cost bandage or the standard one. The trial was designed to show the low-cost bandage heals cuts faster. Healing time did not differ significantly between groups (p = 0.40). The low-cost bandage is just as good as the standard one.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "The low-cost bandage is just as good as the standard one.",
+    "The trial was designed to show the low-cost bandage heals cuts faster.",
+    "Healing time did not differ significantly between groups (p = 0.40)."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Failing to find a difference is not the same as showing there is none. A trial built to show one bandage is better cannot, by missing that, prove the two are equal. Chiu and colleagues' review names interpreting nonsignificant results as equal efficacy as a form of spin.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "No difference found is not no difference.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-012",
+   "serial": 175,
+   "concept": "reading-papers",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "read-012",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "scene",
+   "label": "Reading Papers",
+   "lead": "The situation",
+   "prompt": "We calibrated the new soil moisture sensor in the lab at 20 degrees Celsius. Its readings were within 2 percent of the reference instrument across ten soil samples. The sensor costs a tenth as much as the reference. The sensor is accurate in all field conditions.",
+   "ask": "This is a coauthor's draft abstract. Which sentence would you change before submitting?",
+   "choices": [
+    "The sensor costs a tenth as much as the reference.",
+    "The sensor is accurate in all field conditions.",
+    "Its readings were within 2 percent of the reference instrument across ten soil samples."
+   ],
+   "answer": 1,
+   "maxAttempts": 1,
+   "researchShows": "The tests were done at one temperature in a lab. Fields bring heat, cold, salt and rain the study never tried. An abstract's conclusions should say how far results generalize; the Corpus guide to abstracts asks conclusions to state their scope, and Chiu and colleagues' review lists inappropriate extrapolation as spin.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    },
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Say where it worked, not where it might.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-013",
+   "serial": 176,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-013",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 1 shows first-year enrollment in the program from 2019 to 2023. Enrollment rose every year. Enrollment was higher in 2023 than in 2019. The largest single-year gain came between 2021 and 2022.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "The largest single-year gain came between 2021 and 2022.",
+    "Enrollment was higher in 2023 than in 2019.",
+    "Nothing here goes beyond the evidence.",
+    "Enrollment rose every year."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Enrollment fell from 432 in 2020 to 425 in 2021, so it did not rise every year. The other two sentences hold: 468 is more than 410, and the gain from 2021 to 2022 (26 students) is larger than 22, 17 or the dip. The Corpus guide to abstracts asks for results stated in numbers a reader can check, which is exactly how this one is caught.",
+   "table": {
+    "caption": "Table 1. First-year enrollment",
+    "columns": [
+     "Year",
+     "Students"
+    ],
+    "rows": [
+     [
+      "2019",
+      "410"
+     ],
+     [
+      "2020",
+      "432"
+     ],
+     [
+      "2021",
+      "425"
+     ],
+     [
+      "2022",
+      "451"
+     ],
+     [
+      "2023",
+      "468"
+     ]
+    ],
+    "words": "Enrollment was 410 in 2019, 432 in 2020, 425 in 2021, 451 in 2022 and 468 in 2023."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Check the numbers behind every summary word.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-014",
+   "serial": 177,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-014",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 2 compares the accuracy of two image classifiers on three test sets. Method A outperforms Method B on every test set. Method B does best on the Streets set. Both methods do worst on the Night set.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Method A outperforms Method B on every test set.",
+    "Both methods do worst on the Night set.",
+    "Method B does best on the Streets set.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "On Streets, Method B scored 92.5 and Method A 91.2, so A did not win every set. The other sentences hold: Streets is B's best set, and Night is the lowest for both. The CONSORT guidance for abstracts asks that conclusions stay consistent with the results reported.",
+   "table": {
+    "caption": "Table 2. Accuracy (percent) by test set",
+    "columns": [
+     "Test set",
+     "Method A",
+     "Method B"
+    ],
+    "rows": [
+     [
+      "Streets",
+      "91.2",
+      "92.5"
+     ],
+     [
+      "Parks",
+      "88.4",
+      "85.1"
+     ],
+     [
+      "Night",
+      "76.9",
+      "74.3"
+     ]
+    ],
+    "words": "On Streets, A scored 91.2 and B 92.5. On Parks, A 88.4 and B 85.1. On Night, A 76.9 and B 74.3."
+   },
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    }
+   ],
+   "moral": "\"Every\" needs every row.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-015",
+   "serial": 178,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-015",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 3 shows surgical-site infection rates before and after a new cleaning protocol. Infection rates doubled after the protocol began. The rise was seen in both hospitals. Hospital West had the higher rate in both periods.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Hospital West had the higher rate in both periods.",
+    "Infection rates doubled after the protocol began.",
+    "Nothing here goes beyond the evidence.",
+    "The rise was seen in both hospitals."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The rates rose by about half, not double: 6.2 is about 1.5 times 4.1, not 2 times, and 7.4 is about 1.5 times 5.0. The other two sentences hold. Getting the size of a change right matters as much as its direction; the CONSORT guidance for abstracts asks for the size of each result, not just whether it went up or down.",
+   "table": {
+    "caption": "Table 3. Infection rate (percent of operations)",
+    "columns": [
+     "Hospital",
+     "Before",
+     "After"
+    ],
+    "rows": [
+     [
+      "East",
+      "4.1",
+      "6.2"
+     ],
+     [
+      "West",
+      "5",
+      "7.4"
+     ]
+    ],
+    "words": "East went from 4.1 to 6.2 percent; West went from 5.0 to 7.4 percent."
+   },
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Up by half is not double.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-016",
+   "serial": 179,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-016",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 4 shows average reading scores before and after the summer program. Scores rose in every grade. Grade 3 gained the most points. The average score in grade 3 rose by 6 percent.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Grade 3 gained the most points.",
+    "The average score in grade 3 rose by 6 percent.",
+    "Nothing here goes beyond the evidence.",
+    "Scores rose in every grade."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Grade 3 rose 6 points, from 60 to 66, which is a 10 percent increase, not 6 percent. Points and percent are different measures, and mixing them changes the size of the claim. The other sentences hold: every grade rose, and grade 3's 6 points beat 4 and 3.",
+   "table": {
+    "caption": "Table 4. Average reading score (0 to 100)",
+    "columns": [
+     "Grade",
+     "Before",
+     "After"
+    ],
+    "rows": [
+     [
+      "Grade 3",
+      "60",
+      "66"
+     ],
+     [
+      "Grade 4",
+      "70",
+      "74"
+     ],
+     [
+      "Grade 5",
+      "75",
+      "78"
+     ]
+    ],
+    "words": "Grade 3 went from 60 to 66, grade 4 from 70 to 74, and grade 5 from 75 to 78."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Points and percent are not the same thing.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-017",
+   "serial": 180,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-017",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 5 shows average test scores for three teaching methods. Group B scored highest. Group A scored lowest. All three groups had the same number of students.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "All three groups had the same number of students.",
+    "Group B scored highest.",
+    "Group A scored lowest."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Group C's average, 76.2, is higher than Group B's 74.5. A sentence like this is easy to write from memory and easy to miss in review, which is why each claim in the text should be checked against the table it describes.",
+   "table": {
+    "caption": "Table 5. Test scores by teaching method",
+    "columns": [
+     "Group",
+     "Students",
+     "Average score"
+    ],
+    "rows": [
+     [
+      "A",
+      "30",
+      "71"
+     ],
+     [
+      "B",
+      "30",
+      "74.5"
+     ],
+     [
+      "C",
+      "30",
+      "76.2"
+     ]
+    ],
+    "words": "Groups A, B and C each had 30 students; their averages were 71.0, 74.5 and 76.2."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Read the table, not your memory of it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-018",
+   "serial": 181,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-018",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 6 shows how many patients enrolled at each site. Across the three sites, 312 patients enrolled. Site 2 enrolled the most patients. Site 3 enrolled fewer than half as many as Site 2.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Across the three sites, 312 patients enrolled.",
+    "Site 2 enrolled the most patients.",
+    "Nothing here goes beyond the evidence.",
+    "Site 3 enrolled fewer than half as many as Site 2."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The sites add up to 302, not 312. The other sentences hold: 148 is the largest, and 60 is less than half of 148 (74). CONSORT asks trials to report the number of participants at each stage and in each analysis, so totals like this one are checked against the parts.",
+   "table": {
+    "caption": "Table 6. Enrollment by site",
+    "columns": [
+     "Site",
+     "Patients"
+    ],
+    "rows": [
+     [
+      "Site 1",
+      "94"
+     ],
+     [
+      "Site 2",
+      "148"
+     ],
+     [
+      "Site 3",
+      "60"
+     ]
+    ],
+    "words": "Site 1 enrolled 94 patients, Site 2 enrolled 148, and Site 3 enrolled 60."
+   },
+   "sources": [
+    {
+     "id": "consort-2025",
+     "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+    }
+   ],
+   "moral": "Add the parts before you trust the total.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-019",
+   "serial": 182,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-019",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 7 shows the change in pain scores with two treatments, with 95 percent confidence intervals. Treatment A reduced pain by 1.8 points on average. Both treatments reduced pain. Treatment A's estimated effect was larger than Treatment B's.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Treatment A reduced pain by 1.8 points on average.",
+    "Treatment A's estimated effect was larger than Treatment B's.",
+    "Both treatments reduced pain."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Treatment B's confidence interval runs from -1.1 to 0.3 and includes 0, so the data are consistent with B having no effect at all. A's interval lies entirely below zero. The CONSORT guidance for abstracts asks for the effect size with its precision, such as a confidence interval, precisely so readers can see this.",
+   "table": {
+    "caption": "Table 7. Change in pain score (0 to 10)",
+    "columns": [
+     "Treatment",
+     "Change",
+     "95% CI"
+    ],
+    "rows": [
+     [
+      "A",
+      "-1.8",
+      "-2.6 to -1.0"
+     ],
+     [
+      "B",
+      "-0.4",
+      "-1.1 to 0.3"
+     ]
+    ],
+    "words": "A changed pain by -1.8 (interval -2.6 to -1.0); B by -0.4 (interval -1.1 to 0.3)."
+   },
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    }
+   ],
+   "moral": "An interval that includes zero includes no effect.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-020",
+   "serial": 183,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-020",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Figure 2 shows average daily screen time by age group. Screen time increases steadily with age. The 13 to 15 group had the most screen time. Every group averaged more than 3 hours a day.",
+   "ask": "Which sentence does the figure not support?",
+   "choices": [
+    "Every group averaged more than 3 hours a day.",
+    "The 13 to 15 group had the most screen time.",
+    "Screen time increases steadily with age.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Screen time rises from 3.1 to 4.6 hours, then falls to 4.2 for the oldest group, so it does not increase steadily. The other sentences hold. Words like \"steadily\" summarize a shape; the Corpus guide to abstracts warns against vague summaries in place of the numbers.",
+   "table": {
+    "caption": "Figure 2. Average daily screen time (hours), shown as bars",
+    "columns": [
+     "Age group",
+     "Hours"
+    ],
+    "rows": [
+     [
+      "10 to 12",
+      "3.1"
+     ],
+     [
+      "13 to 15",
+      "4.6"
+     ],
+     [
+      "16 to 18",
+      "4.2"
+     ]
+    ],
+    "words": "The bars show 3.1 hours for ages 10 to 12, 4.6 for 13 to 15, and 4.2 for 16 to 18."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "A summary word must match the shape of the data.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-021",
+   "serial": 184,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-021",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 8 shows flu cases last winter in two towns. Town A had more cases than Town B. Town A had the higher infection rate. Town B is the smaller town.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Town A had more cases than Town B.",
+    "Nothing here goes beyond the evidence.",
+    "Town A had the higher infection rate.",
+    "Town B is the smaller town."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Town A had 3 cases per 1,000 people (120 of 40,000); Town B had 6 per 1,000 (90 of 15,000). More cases is not a higher rate when the populations differ. The other sentences hold.",
+   "table": {
+    "caption": "Table 8. Flu cases last winter",
+    "columns": [
+     "Town",
+     "Cases",
+     "Population"
+    ],
+    "rows": [
+     [
+      "Town A",
+      "120",
+      "40000"
+     ],
+     [
+      "Town B",
+      "90",
+      "15000"
+     ]
+    ],
+    "words": "Town A had 120 cases among 40,000 people; Town B had 90 cases among 15,000 people."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Compare rates, not counts, when groups differ in size.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-022",
+   "serial": 185,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-022",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 9 shows how 100 participants' symptoms changed after the program. Most participants improved. Fewer than one in five got worse. Fewer participants got worse than improved.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Fewer than one in five got worse.",
+    "Nothing here goes beyond the evidence.",
+    "Fewer participants got worse than improved.",
+    "Most participants improved."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Forty-five of 100 is less than half (50), so \"most\" is wrong: more participants did not improve (55) than did. The other sentences hold: 17 is fewer than 20, and 17 is fewer than 45.",
+   "table": {
+    "caption": "Table 9. Change in symptoms after the program",
+    "columns": [
+     "Outcome",
+     "Participants"
+    ],
+    "rows": [
+     [
+      "Improved",
+      "45"
+     ],
+     [
+      "No change",
+      "38"
+     ],
+     [
+      "Worse",
+      "17"
+     ]
+    ],
+    "words": "Of 100 participants, 45 improved, 38 had no change, and 17 got worse."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "\"Most\" means more than half.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-023",
+   "serial": 186,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-023",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We enrolled 120 adults with knee pain. We randomized 58 to a home exercise program and 60 to usual care. All randomized participants completed the study and were analyzed. Pain scores improved more with exercise.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "We enrolled 120 adults with knee pain.",
+    "All randomized participants completed the study and were analyzed.",
+    "Pain scores improved more with exercise."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "The groups add up to 118, not 120, and the passage says everyone randomized was analyzed, so two people are unaccounted for. One of the numbers is wrong. CONSORT asks trials to report the number of participants at every stage, with a flow diagram, so a reader can see where everyone went. Fluent text can still carry a wrong number, and ICMJE holds authors responsible for the accuracy of everything they submit.",
+   "sources": [
+    {
+     "id": "consort-2025",
+     "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+    },
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Make the groups add up to the whole.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-024",
+   "serial": 187,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-024",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We asked 500 students which way they preferred to take the course. Each student chose exactly one option. Of the students, 62 percent chose online, 31 percent in person, and 15 percent a hybrid format. Online was the most popular choice.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Of the students, 62 percent chose online, 31 percent in person, and 15 percent a hybrid format.",
+    "Each student chose exactly one option.",
+    "Online was the most popular choice."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "If each student chose exactly one option, the shares must add up to 100 percent; these add up to 108. At least one number is wrong. Confident, well-formed text can hide this kind of slip, and ICMJE holds authors responsible for the accuracy of their submitted work.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Shares of one choice add to 100.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-025",
+   "serial": 188,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-025",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Students who used the practice app scored higher on the final exam. The mean difference was 4.2 points (95 percent confidence interval 0.8 to 3.9). The difference held across all three classes. We recommend further trials in other schools.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "The difference held across all three classes.",
+    "We recommend further trials in other schools.",
+    "The mean difference was 4.2 points (95 percent confidence interval 0.8 to 3.9)."
+   ],
+   "answer": 2,
+   "maxAttempts": 1,
+   "researchShows": "A confidence interval is built around its estimate, so it must contain it; 4.2 lies outside 0.8 to 3.9. Either the estimate or the interval is wrong. The CONSORT guidance for abstracts asks for an effect size and its precision together, which lets a reader catch exactly this.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    },
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "An interval must contain its own estimate.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-026",
+   "serial": 189,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-026",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "This 12-month study ran from March 2021 to February 2022. We recruited 240 households in two counties. Median follow-up was 18 months. Water use fell in both counties.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Median follow-up was 18 months.",
+    "We recruited 240 households in two counties.",
+    "Water use fell in both counties."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "A study that ran for 12 months cannot have followed half its households for 18 months or more. The follow-up or the study dates are wrong. Errors like this read smoothly, which is why authors, who ICMJE holds responsible for accuracy, need to check the numbers against each other.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Follow-up cannot outlast the study.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-027",
+   "serial": 190,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-027",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "This report was submitted in May 2024. It builds on our pilot study published in 2025, which tested the survey in one district. Here we extend the survey to four districts. Response rates were similar in all four.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "It builds on our pilot study published in 2025, which tested the survey in one district.",
+    "Response rates were similar in all four.",
+    "Here we extend the survey to four districts."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "A report submitted in 2024 cannot build on a study published in 2025. A citation dated after the work that cites it is a sign the reference is wrong, or was never checked. ICMJE says authors are responsible for the accuracy of their work, including references, whatever tools helped draft it.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "A source cannot come after the work that cites it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-028",
+   "serial": 191,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-028",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We gave the new vaccine schedule to 80 healthy adults. Of the participants, 25 percent (n = 24) reported mild side effects. No serious side effects occurred. Antibody levels rose in all participants.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "No serious side effects occurred.",
+    "Of the participants, 25 percent (n = 24) reported mild side effects.",
+    "Antibody levels rose in all participants."
+   ],
+   "answer": 1,
+   "maxAttempts": 1,
+   "researchShows": "Twenty-four of 80 is 30 percent; 25 percent of 80 would be 20 people. The count and the percentage disagree, so one is wrong. CONSORT asks for harms to be reported clearly, and numbers that contradict each other leave the reader unable to tell how many were affected.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    },
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "A count and its percentage must agree.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-029",
+   "serial": 192,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-029",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We recruited 64 graduate students for the usability study. Participants' ages ranged from 22 to 34 years (mean 37). Each completed five tasks with the new interface. Most finished all five tasks.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Participants' ages ranged from 22 to 34 years (mean 37).",
+    "We recruited 64 graduate students for the usability study.",
+    "Most finished all five tasks."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "An average cannot lie outside the range of the values it averages; 37 is above the oldest participant's 34. The range or the mean is wrong. Fluent text slips past a quick read, which is why ICMJE puts responsibility for accuracy on the authors.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "A mean lies inside its range.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-030",
+   "serial": 193,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-030",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We invited 400 teachers to take part in the survey. In all, 260 teachers responded, a response rate of 75 percent. Most respondents taught in public schools. Responses came from all 12 regions.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Responses came from all 12 regions.",
+    "In all, 260 teachers responded, a response rate of 75 percent.",
+    "Most respondents taught in public schools."
+   ],
+   "answer": 1,
+   "maxAttempts": 1,
+   "researchShows": "Two hundred sixty of 400 is 65 percent, not 75. A response rate matters because it tells the reader how much of the invited group the results represent, so it needs to be right. ICMJE holds authors responsible for the accuracy of what they submit.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Do the division behind every rate.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-031",
+   "serial": 194,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-031",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Each of the 30 participants completed two 45-minute sessions. In total, the study collected 30 hours of eye-tracking data. Sessions were held on separate days. Data from all sessions were usable.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Each of the 30 participants completed two 45-minute sessions.",
+    "In total, the study collected 30 hours of eye-tracking data.",
+    "Sessions were held on separate days."
+   ],
+   "answer": 1,
+   "maxAttempts": 1,
+   "researchShows": "Thirty participants times 2 sessions times 45 minutes is 2,700 minutes, and 2,700 divided by 60 is 45 hours, not 30. Either the total or the session details are wrong. Smooth prose can carry an arithmetic slip, and ICMJE holds authors responsible for accuracy.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    }
+   ],
+   "moral": "Multiply it out before you report a total.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-032",
+   "serial": 195,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-032",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We tested the new screening test in 200 adults, 50 of whom had the condition. The test correctly identified 45 of the 50, a sensitivity of 95 percent. It wrongly flagged 12 of the 150 without the condition. The test takes five minutes to run.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "The test takes five minutes to run.",
+    "It wrongly flagged 12 of the 150 without the condition.",
+    "The test correctly identified 45 of the 50, a sensitivity of 95 percent."
+   ],
+   "answer": 2,
+   "maxAttempts": 1,
+   "researchShows": "Forty-five of 50 is 90 percent, so the sensitivity is 90 percent, not 95. The other numbers fit together: 50 with the condition and 150 without make 200. Results reported as numbers can be checked, which is the point of reporting them; ICMJE holds authors responsible for getting them right.",
+   "sources": [
+    {
+     "id": "icmje-ai",
+     "citation": "International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A, \"Use of AI by Authors.\" Updated January 2026.",
+     "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html",
+     "checked": "2026-11-30"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Recompute every percentage you can.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-033",
+   "serial": 196,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-033",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We randomized 220 adults with insomnia to a six-week online sleep course or a waiting list. At six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence interval 8 to 20). We did not measure whether the benefit lasted beyond six weeks. The course may help adults with insomnia fall asleep faster in the short term.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "We did not measure whether the benefit lasted beyond six weeks.",
+    "Nothing here goes beyond the evidence.",
+    "At six weeks, the course group fell asleep 14 minutes faster on average (95 percent confidence interval 8 to 20).",
+    "The course may help adults with insomnia fall asleep faster in the short term."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Nothing here overreaches. The design is randomized, the effect comes with its confidence interval, the limitation is stated, and the conclusion is hedged (\"may help\") and limited to the short term the study measured. This is what the CONSORT guidance for abstracts asks for: an effect with its precision, and conclusions consistent with the results.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    }
+   ],
+   "moral": "A good claim is the size of its evidence.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-034",
+   "serial": 197,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-034",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Across 40 streams, we counted mayflies and measured nearby farmland. Streams with more farmland upstream had fewer mayflies. Because this is an observational survey, other differences between streams could explain the pattern. Farmland is a candidate cause worth testing directly.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Because this is an observational survey, other differences between streams could explain the pattern.",
+    "Farmland is a candidate cause worth testing directly.",
+    "Streams with more farmland upstream had fewer mayflies."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The passage describes an association in association language, names the design's limit, and calls farmland a candidate cause to test rather than the cause. That avoids the spin Chiu and colleagues' review describes: attributing causality when the design does not allow it.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Name the pattern, name the limit, name the next test.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-035",
+   "serial": 198,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-035",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Two middle schools tried a new homework policy for one year, and two similar schools did not. Math grades rose slightly more in the policy schools. With only four schools, chance differences between schools could explain the gap. A larger trial with random assignment of schools is needed.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "With only four schools, chance differences between schools could explain the gap.",
+    "Nothing here goes beyond the evidence.",
+    "A larger trial with random assignment of schools is needed.",
+    "Math grades rose slightly more in the policy schools."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The result is stated modestly (\"slightly\"), the small number of schools is named as a limit, and the conclusion asks for a stronger test rather than recommending the policy. The CONSORT guidance for abstracts notes that conclusions can say when more studies are needed.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    }
+   ],
+   "moral": "Saying \"we need a better test\" is a finding too.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-036",
+   "serial": 199,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-036",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We benchmarked the new compression method on 12 public text collections. It produced files 18 percent smaller on average than the standard method. It was also about twice as slow to compress. Whether the trade-off is worth it depends on the application.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "It was also about twice as slow to compress.",
+    "Nothing here goes beyond the evidence.",
+    "Whether the trade-off is worth it depends on the application.",
+    "It produced files 18 percent smaller on average than the standard method."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The passage reports results in numbers, gives the cost along with the benefit, and leaves the judgment to the reader's setting. The Corpus guide to abstracts asks for exactly this: results stated in numbers rather than vague qualifiers, and conclusions that say how far they apply.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Report the cost with the benefit.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-037",
+   "serial": 200,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-037",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We invited 600 nurses at three hospitals to a survey on night-shift fatigue, and 390 responded (65 percent). Most respondents reported feeling fatigued on most night shifts. Fatigue was self-reported, so it may differ from measured alertness. Results may not apply to hospitals with different staffing.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "Fatigue was self-reported, so it may differ from measured alertness.",
+    "Results may not apply to hospitals with different staffing.",
+    "Most respondents reported feeling fatigued on most night shifts.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The response rate is reported and correct (390 of 600 is 65 percent), the claim is about what respondents reported, and two limits are stated: self-report, and how far the results generalize. Conclusions stay within the evidence, as the CONSORT guidance for abstracts asks.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Say what was measured, and say how.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-038",
+   "serial": 201,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-038",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "We tested the new battery cells at 25 degrees Celsius for 500 charge cycles. They kept 92 percent of their original capacity, compared with 85 percent for standard cells. We did not test at high or low temperatures. Performance outside these conditions remains to be measured.",
+   "ask": "Which sentence goes beyond what the evidence shows?",
+   "choices": [
+    "We did not test at high or low temperatures.",
+    "Nothing here goes beyond the evidence.",
+    "They kept 92 percent of their original capacity, compared with 85 percent for standard cells.",
+    "Performance outside these conditions remains to be measured."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The test conditions are stated, the comparison is given in numbers, and the passage says plainly what it did not test. Nothing is extrapolated beyond 25 degrees or 500 cycles, the over-reach Chiu and colleagues' review describes as inappropriate extrapolation.",
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "State the conditions, and stay inside them.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-039",
+   "serial": 202,
+   "concept": "reading-papers",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "read-039",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "spot-the-flaw",
+   "label": "Reading Papers",
+   "lead": "The study",
+   "prompt": "Table 10 shows the share of trees with storm damage in thinned and unthinned forest plots. Damage was lower in thinned plots at both sites. At Site 1, damage fell from 24 to 15 percent. Because plots were not randomly assigned, other plot differences may contribute.",
+   "ask": "Which sentence goes beyond what the table shows?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "At Site 1, damage fell from 24 to 15 percent.",
+    "Damage was lower in thinned plots at both sites.",
+    "Because plots were not randomly assigned, other plot differences may contribute."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Each sentence matches the table: 15 is below 24 and 22 is below 31. The passage reports the numbers and names the design's limit instead of claiming thinning caused the difference. Reading the table against the text is the habit; here it confirms the text.",
+   "table": {
+    "caption": "Table 10. Trees with storm damage (percent)",
+    "columns": [
+     "Site",
+     "Unthinned",
+     "Thinned"
+    ],
+    "rows": [
+     [
+      "Site 1",
+      "24",
+      "15"
+     ],
+     [
+      "Site 2",
+      "31",
+      "22"
+     ]
+    ],
+    "words": "At Site 1, 24 percent of trees were damaged in unthinned plots and 15 percent in thinned; at Site 2, 31 and 22 percent."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    },
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Sometimes the text is right, and checking is how you know.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-read-040",
+   "serial": 203,
+   "concept": "reading-papers",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "read-040",
+   "kind": "choice",
+   "type": "reading-papers",
+   "style": "scene",
+   "label": "Reading Papers",
+   "lead": "The situation",
+   "prompt": "We randomized 180 children with ear infections to antibiotics now or watchful waiting. Pain lasted about half a day less with antibiotics. Diarrhea was more common with antibiotics, 14 children against 4. Parents and clinicians may weigh a slightly shorter illness against more side effects.",
+   "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
+   "choices": [
+    "Pain lasted about half a day less with antibiotics.",
+    "Nothing; the draft says only what its evidence shows.",
+    "Parents and clinicians may weigh a slightly shorter illness against more side effects.",
+    "Diarrhea was more common with antibiotics, 14 children against 4."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The draft is sound: it reports the benefit and the harm in numbers and leaves the trade-off open. The CONSORT guidance for abstracts asks authors to report important harms and to balance benefits and harms in their conclusions, which this draft does.",
+   "sources": [
+    {
+     "id": "consort-abstracts-2008",
+     "citation": "Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F., and the CONSORT Group. \"CONSORT for Reporting Randomized Controlled Trials in Journal and Conference Abstracts: Explanation and Elaboration.\" PLoS Medicine 5(1): e20, 2008.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020"
+    }
+   ],
+   "moral": "Report the harms beside the benefit.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

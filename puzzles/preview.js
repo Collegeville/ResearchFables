@@ -7045,6 +7045,1047 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0054",
+   "serial": 54,
+   "date": "2027-01-22",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0054a",
+     "qid": "stat-043",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A p-value of 0.04 means there is a 4% chance that the result was produced by chance alone.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, that is exactly what a p-value measures.",
+      "No, it means a 4% chance that a measurement was wrong.",
+      "No. A p-value is calculated by assuming that chance alone is at work, so it can't also be the probability that chance produced the result.",
+      "Yes, and so a 96% chance that the effect is real."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list this as a common misinterpretation and call it backwards: a p-value is computed assuming that chance alone is operating, along with every other assumption of the statistical model. It describes how well the data fit that model, not the probability that chance produced them.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "A p-value assumes chance; it can't measure it.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0054b",
+     "qid": "design-039",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "A short note saying which program you ran is enough to reproduce a result later.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as you also remember the main settings.",
+      "No. Record every step that produced the result, including each program's name and version and the parameters and inputs it used.",
+      "No, you need to save a screenshot of the output.",
+      "Yes, the program will do the same thing again."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Sandve and colleagues' first rule for reproducible research is to keep track of how every result was produced: the whole sequence of steps, with the name and version of each program and its parameters and inputs. They warn that notes kept by hand can easily get out of sync with how the analysis was really done.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Record the recipe, not just the dish.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0054c",
+     "qid": "fair-029",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "spot-the-flaw",
+     "label": "Fair Studies",
+     "lead": "The study",
+     "prompt": "A researcher edits an image of an experiment's results to remove a band that didn't fit the expected pattern, then publishes the edited image.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It's only wrong if the band turns out to matter.",
+      "It's only wrong if someone else made the original image.",
+      "Nothing: editing an image is just presentation.",
+      "This is falsification: changing or omitting results so that the published record doesn't show what really happened."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Office of Research Integrity defines falsification as manipulating research materials, equipment or processes, or changing or omitting data or results such that the research is not accurately represented in the research record.",
+     "sources": [
+      {
+       "id": "ori-misconduct",
+       "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+       "url": "https://ori.hhs.gov/definition-research-misconduct",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Tidy the picture, not the truth.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0054d",
+     "qid": "src-018",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Because a journal's impact factor is high, a typical paper in it is cited about that often.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Citations within a journal are highly skewed: a few papers are cited a great deal and most far less, so a journal's average says little about any one paper.",
+      "Yes, the impact factor is each paper's citation count.",
+      "No, a typical paper is cited more often than that.",
+      "Yes, the editors make sure of that."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The San Francisco Declaration on Research Assessment (DORA) points out that citation distributions within journals are highly skewed. It recommends not using journal-based metrics such as the impact factor as a stand-in for the quality of individual articles.",
+     "sources": [
+      {
+       "id": "dora-2012",
+       "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+       "url": "https://sfdora.org/read/"
+      }
+     ],
+     "moral": "Judge the paper, not the journal's average.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0055",
+   "serial": 55,
+   "date": "2027-01-23",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0055a",
+     "qid": "ai-023",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "Under \"Boundaries\", a student's personal AI policy says: \"I won't overuse AI.\"",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It's too vague to stop anyone in the moment; a boundary should name specific situations where AI won't be used at all.",
+      "Nothing: it is a clear rule.",
+      "It should ban AI completely instead.",
+      "Nothing, because a policy doesn't need boundaries."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The Corpus AI Usage Policy Development Kit asks for boundaries as specific situations you can recognize in the moment. It lists boundaries so vague they would never actually stop you, such as \"I won't overuse it\", as a common pitfall.",
+     "sources": [
+      {
+       "id": "corpus-ai-usage-policy",
+       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+      }
+     ],
+     "moral": "A boundary you can't recognize won't hold.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0055b",
+     "qid": "rev-017",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "\"Good job\" is a useful thing to write in the strengths part of a review.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, a review shouldn't mention strengths at all.",
+      "Yes, and the more often the better.",
+      "Not on its own. Strengths should be specific, so the author knows what's working: for example, that the evaluation used several genuinely different cases.",
+      "Yes, encouragement is all a strengths section needs."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Corpus guide Effective Reviews lists vague praise or criticism, such as \"good job\" and \"needs work\", as a common pitfall, and its checklist asks for strengths that are specific, not generic praise.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Praise is feedback too; make it specific.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0055c",
+     "qid": "stat-044",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "Two studies test the same hypothesis and both report p = 0.003. A review concludes that the two studies found the same result.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: identical p-values mean identical findings.",
+      "The review should have averaged the two p-values.",
+      "The review should have required p < 0.001 before comparing them.",
+      "The same p-value can come from very different estimated effects; the review should compare the estimates themselves."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list \"studies with the same P value agree\" as a misinterpretation. In their example, two studies with mean differences of 3 and 12 both give P = 0.003, because one estimate is more precise than the other. Whether studies agree is judged by comparing their estimates directly.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "Compare the effects, not the p-values.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0055d",
+     "qid": "design-040",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "Your analysis saves only one summary number for each experiment. A colleague asks whether the summaries could be hiding something unusual in the individual measurements.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Tell them the summary is all that matters.",
+      "Rerun the analysis and hope the numbers come out the same.",
+      "Set up the analysis to also save the detailed values behind each summary, so they can be inspected.",
+      "Report the summaries with more decimal places."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Sandve and colleagues' eighth rule is to generate hierarchical analysis output, with layers of increasing detail that can be inspected. It is often useful to look at the detailed values underlying the summaries, to check and fully understand the main result.",
+     "sources": [
+      {
+       "id": "sandve-2013-reproducible",
+       "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+      }
+     ],
+     "moral": "Keep the layers under the summary.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0056",
+   "serial": 56,
+   "date": "2027-01-24",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0056a",
+     "qid": "fair-030",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If you disagree with how a colleague interpreted their data, that's research misconduct you should report.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, because misconduct only covers plagiarism.",
+      "Yes, if you are senior to them.",
+      "Yes, any wrong interpretation is misconduct.",
+      "No. Research misconduct means fabrication, falsification or plagiarism; it doesn't include honest error or differences of opinion."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Office of Research Integrity defines research misconduct as fabrication, falsification or plagiarism, and says it does not include honest error or differences of opinion.",
+     "sources": [
+      {
+       "id": "ori-misconduct",
+       "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+       "url": "https://ori.hhs.gov/definition-research-misconduct",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "Disagreement is science, not misconduct.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0056b",
+     "qid": "src-019",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "A journal's impact factor is a neutral number that its editors can't influence.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, but only authors can influence it.",
+      "Right, it is calculated automatically.",
+      "Right, unless the journal is predatory.",
+      "No. Impact factors can be manipulated, or gamed, by editorial policy, one of several reasons not to treat them as a measure of quality."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "DORA notes that journal impact factors can be manipulated, or \"gamed\", by editorial policy, among several well-documented weaknesses as a tool for research assessment.",
+     "sources": [
+      {
+       "id": "dora-2012",
+       "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+       "url": "https://sfdora.org/read/"
+      }
+     ],
+     "moral": "A number that can be gamed can't settle quality.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0056c",
+     "qid": "ai-024",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste into an AI tool.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, but only for work documents.",
+      "Right, what goes into a tool stays private anyway.",
+      "Right, only the finished work matters.",
+      "No. A complete policy also says what you will and won't share with a tool, and why."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "One of the five questions in the Corpus AI Usage Policy Development Kit is about privacy: what data-protection practices you'll follow, including what you will and won't paste into a tool, and why.",
+     "sources": [
+      {
+       "id": "corpus-ai-usage-policy",
+       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+      }
+     ],
+     "moral": "Decide what goes in before you type.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0057",
+   "serial": 57,
+   "date": "2027-01-25",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0057a",
+     "qid": "rev-018",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A reviewer's comments on a draft are all about the paper's structure and story line. None say whether its technical content is sound.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should have ended with a score.",
+      "It never checks whether the technical content is correct; a review should cover the substance as well as the story.",
+      "Nothing: structure is what reviewers are for.",
+      "It should have been about grammar instead."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Effective Reviews names two opposite pitfalls: reviewing only at the sentence level while ignoring the story, and commenting only on structure while ignoring whether the technical content is actually sound.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "A good story can still be wrong.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0057b",
+     "qid": "stat-045",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "A study reports an effect with a 95% confidence interval from 2 to 10. You are planning to repeat the study and wonder what estimate to expect.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Be 95% sure the new estimate will fall between 2 and 10.",
+      "Expect the repeat to find no effect at all.",
+      "The new estimate could well fall outside 2 to 10: the chance that a future estimate lands inside the current interval is usually much less than 95%.",
+      "Expect the new estimate to be exactly 6, the middle of the interval."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list \"a 95% interval predicts that 95% of future estimates will fall inside it\" as a misinterpretation. The 95% describes how often intervals computed this way cover the true value over many studies. The chance that a future estimate falls inside the current interval is usually much less than 95%.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "An interval is about the true value, not the next study.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0057c",
+     "qid": "design-041",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Data are best shared in the file format of whatever program was used to collect them.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, that keeps the original exactly as it was.",
+      "Not if that format is closed or proprietary: convert the data to an open format such as CSV, JSON or HDF5, so anyone can read them.",
+      "Yes, anyone who needs the data can buy the same program.",
+      "No, data should only be shared as printed tables."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues' good enough practices in scientific computing recommend converting data from closed, proprietary formats to open, nonproprietary ones, such as CSV, JSON, YAML, XML or HDF5.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Share data in a format anyone can open.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0058",
+   "serial": 58,
+   "date": "2027-01-26",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0058a",
+     "qid": "fair-031",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Preregistering a study means you can't explore the data for anything you didn't plan.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, and unplanned results can be reported as if they were planned.",
+      "No. You can still explore; preregistration makes clear which analyses were planned in advance and which came after seeing the data.",
+      "Right, so exploratory studies can't be preregistered.",
+      "Right, any unplanned analysis is forbidden."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Nosek and colleagues write that preregistration does not favor prediction over postdiction: its purpose is to make clear which is which. Researchers can still explore the data for discoveries that suggest new hypotheses, as long as those are reported as exploratory.",
+     "sources": [
+      {
+       "id": "nosek-2018-preregistration",
+       "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+      }
+     ],
+     "moral": "Explore freely; label honestly.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0058b",
+     "qid": "src-020",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A committee is judging a researcher's work. It plans to count only their journal papers, and ignore the widely used datasets and software they have published.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Count software only if it is sold commercially.",
+      "Count only papers; datasets and software aren't research.",
+      "Consider the value and impact of all their research outputs, including datasets and software, not only papers.",
+      "Count each dataset as a fraction of a paper."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "DORA recommends that funders and institutions consider the value and impact of all research outputs, including datasets and software, in addition to research publications.",
+     "sources": [
+      {
+       "id": "dora-2012",
+       "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+       "url": "https://sfdora.org/read/"
+      }
+     ],
+     "moral": "Data and software are research too.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0058c",
+     "qid": "ai-025",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "Once you've written a personal AI policy, you can keep following it as it is.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, write a new one from scratch for every assignment.",
+      "Yes, as long as it was specific to begin with.",
+      "Yes, changing it would be inconsistent.",
+      "No. Revisit it as the tools, your work and your own judgment change."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Corpus AI Usage Policy Development Kit lists writing the policy once and never revisiting it, as tools, coursework or your own judgment change, as a common pitfall.",
+     "sources": [
+      {
+       "id": "corpus-ai-usage-policy",
+       "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+      }
+     ],
+     "moral": "A policy ages as fast as the tools.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0059",
+   "serial": 59,
+   "date": "2027-01-27",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0059a",
+     "qid": "rev-019",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "Reviewing a draft, you notice that its conclusion just repeats the points made earlier, one by one.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Say nothing; repetition reinforces the message.",
+      "Suggest deleting the conclusion.",
+      "Write \"weak conclusion\" and move on.",
+      "Suggest that the conclusion synthesize those points and tie them back to the original problem."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Effective Reviews rubric includes story integrity: does the piece have a real beginning, middle and end, and does the conclusion synthesize the points rather than just repeat them? Its worked example praises a conclusion that ties the result back to the original problem.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "A conclusion should add up, not list again.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0059b",
+     "qid": "stat-046",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "Two studies estimate the same effect. Study A's 95% confidence interval includes zero; Study B's doesn't. A summary calls Study B the more precise of the two.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: excluding zero is what makes a study precise.",
+      "Precision is shown by how wide an interval is, not by whether it includes zero; B's interval could even be the wider one.",
+      "The summary should have called Study A the more precise.",
+      "Precision can't be judged from confidence intervals at all."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Greenland and colleagues list this as a misinterpretation. When the model is correct, precision is measured by the width of the confidence interval. An interval can exclude zero because its estimate is far from zero, even if it is wider, and so less precise, than an interval that includes zero.",
+     "sources": [
+      {
+       "id": "greenland-2016",
+       "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+      }
+     ],
+     "moral": "Precision is width.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0059c",
+     "qid": "design-042",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "Your analysis needs a standard statistical routine. You plan to write your own version from scratch, since you know the formula.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Copy a version from a forum post without checking it.",
+      "Write your own; code you wrote yourself is always more trustworthy.",
+      "First look for a well-maintained library that already does it, and test the library before relying on it.",
+      "Skip the routine and estimate the result by eye."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend always searching for well-maintained software libraries that do what you need before writing new code, and testing libraries before relying on them.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Reuse well, and check what you reuse.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0060",
+   "serial": 60,
+   "date": "2027-01-28",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0060a",
+     "qid": "fair-032",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "You want to test a prediction using a large public dataset that was collected years ago. You haven't looked at the data yet.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Look at the data first, then write the plan to match.",
+      "Preregistration only matters for clinical trials.",
+      "Preregister your analysis plan before you look, and report what you did and didn't know about the dataset in advance.",
+      "Don't bother: existing data can never be preregistered."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Nosek and colleagues note that \"pure\" preregistration is still possible with existing data if no one has observed the data. Where the analysts aren't fully blind to the data, they recommend registering the analysis plan and reporting transparently what was and wasn't known about the dataset in advance.",
+     "sources": [
+      {
+       "id": "nosek-2018-preregistration",
+       "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+      }
+     ],
+     "moral": "Plan before you peek, and say what you knew.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0060b",
+     "qid": "src-021",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A report predicts that a new programming language will replace an older one within five years, because benchmarks show it runs faster.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept it: faster technology always wins.",
+      "Ask what the prediction leaves out: whether a technology is adopted also depends on people and organizations, not just on speed.",
+      "Accept it, if the benchmarks were run carefully.",
+      "Reject it: predictions about technology are always wrong."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Corpus guide Predictions That Work notes that good technology decisions aren't purely technical: human behavior and social systems are major factors. Treating a prediction as purely technical while ignoring them is one of its common pitfalls.",
+     "sources": [
+      {
+       "id": "corpus-predictions",
+       "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+      }
+     ],
+     "moral": "Technology spreads through people.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0060c",
+     "qid": "ai-026",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "You use an AI tool for a first pass at reviewing a classmate's article, then correct what it got wrong. You plan to hand in only your finished review.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Hand in the finished review and don't mention the AI.",
+      "Merge everything into one document so it reads smoothly.",
+      "Hand in only the AI's review, since it came first.",
+      "Hand in the AI's original output, your assessment of it and your finished review as separate parts, so there's a record of what you contributed."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Corpus AI-Assisted Reviewing workflow asks reviewers to submit three separate parts: the original AI content, their assessment of it, and their modified review. Collapsing them loses the record of what the reviewer actually contributed.",
+     "sources": [
+      {
+       "id": "corpus-ai-assisted-reviewing",
+       "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
+      }
+     ],
+     "moral": "Keep the record of your own part.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0061",
+   "serial": 61,
+   "date": "2027-01-29",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0061a",
+     "qid": "rev-020",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You agreed to review a manuscript within three weeks, but a busy month means you probably can't.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Send it in late without saying anything.",
+      "Pass the manuscript to a friend to review instead.",
+      "Write a quick review on time without reading carefully.",
+      "Tell the editor promptly, so they can extend the deadline or find another reviewer."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "ICMJE expects reviewers to respond promptly to requests to review and to submit reviews within the time agreed, and their comments to be constructive, honest and polite.",
+     "sources": [
+      {
+       "id": "icmje-peer-review",
+       "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+       "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+       "checked": "2026-12-01"
+      }
+     ],
+     "moral": "A late review holds up the author too.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0061b",
+     "qid": "stat-047",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "If some values in a dataset were missing, the report needn't say how the analysis handled them.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, but only if the missing values were deleted.",
+      "No. Ethical guidelines ask analysts to tell readers how the data were processed, including how missing data were handled, so readers can judge the results.",
+      "Right, missing values are a technical detail.",
+      "Right, as long as only a few were missing."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The American Statistical Association's Ethical Guidelines for Statistical Practice ask practitioners to communicate data processing and transformation procedures, including missing data handling. Readers can't judge a result without knowing how the gaps in the data were dealt with.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "Say what you did with the gaps.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0061c",
+     "qid": "design-043",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Others can't tell whether your analysis code runs unless they have your full dataset.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, they can tell just by reading the code.",
+      "Right, so the code shouldn't be shared until the data can be.",
+      "Not if you provide a small example or test dataset that anyone, including you, can run the code on.",
+      "Right, code can only be checked on the real data."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend providing a simple example or test dataset that users, including yourself, can run, to check that the code works.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Ship a small example with the code.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0062",
+   "serial": 62,
+   "date": "2027-01-30",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0062a",
+     "qid": "fair-033",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Observer bias only happens when researchers deliberately record results the way they want them.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, it only happens with automated measurements.",
+      "Right, it's another word for fraud.",
+      "Right, honest researchers can't have observer bias.",
+      "No. Observers may not be aware of what's influencing how they record information, which is why outcome assessors are blinded and trained."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The Catalogue of Bias notes that observers may be somewhat conscious of their own biases, or may be unaware of what influences their decisions when recording study information. A key prevention is blinding outcome assessors to which participants were exposed; training observers in how to record findings also helps.",
+     "sources": [
+      {
+       "id": "cob-observer-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Observer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/observer-bias/"
+      }
+     ],
+     "moral": "Bias doesn't need intent; blinding helps anyway.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0062b",
+     "qid": "stat-048",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Ethical guidelines for statistics apply only to people whose job title is statistician.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, they apply only to members of statistical societies.",
+      "Right, plus anyone who has a statistics degree.",
+      "No. They apply to anyone who does statistical work, whatever their job title, profession or degree.",
+      "Right, other people aren't trained to follow them."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ASA's Ethical Guidelines define a statistical practitioner as anyone who engages in statistical practice, regardless of job title, profession, level or field of degree. A biologist or an engineer analyzing data carries the same responsibilities.",
+     "sources": [
+      {
+       "id": "asa-ethics-2022",
+       "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+       "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+      }
+     ],
+     "moral": "If you do the statistics, the ethics are yours.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0062c",
+     "qid": "design-044",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "You want other researchers to be able to find and cite the dataset behind your paper, and plan to post it on your personal web page.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Don't post it; email it to anyone who asks.",
+      "Put only the summary statistics in the paper.",
+      "Submit it to a reputable repository that gives it a DOI, so others can access and cite it.",
+      "A personal web page is the best place for it."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilson and colleagues recommend submitting data to a reputable DOI-issuing repository so that others can access and cite it.",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Give your data a lasting address.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0063",
+   "serial": 63,
+   "date": "2027-01-31",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0063a",
+     "qid": "fair-034",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "A study of a new exercise program carries a small risk of injury. The researcher worries that explaining the risk will put people off joining.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Explain the risk clearly anyway: participants must give informed consent.",
+      "Explain it once the study is over.",
+      "Mention it only to people who ask.",
+      "Leave it out, since the risk is small."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenStax's Introductory Statistics says participants must give informed consent, which means the risks of participation must be clearly explained to the subjects of the study.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "People can only agree to risks they know about.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0063b",
+     "qid": "design-045",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "On a shared project, it's best to save up a week of changes and share them all at once.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, share changes only when the project is finished.",
+      "Yes, fewer updates mean less confusion.",
+      "No. Keep changes small and share them often, so each one is easy for collaborators to follow.",
+      "Yes, as long as you describe them all at the end."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Among Wilson and colleagues' good enough practices for tracking changes are \"keep changes small\" and \"share changes frequently\".",
+     "sources": [
+      {
+       "id": "wilson-2017-good-enough",
+       "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+      }
+     ],
+     "moral": "Small changes, shared often.",
+     "review": "draft"
+    },
+    {
+     "id": "rf-d-0063c",
+     "qid": "fair-035",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "A researcher who is confident a study on people is harmless can start it without anyone else reviewing the plan.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, but only drug trials need review.",
+      "Yes, the researcher knows the study best.",
+      "No. Institutions set up review boards (IRBs) to oversee research on people, and planned studies must be approved by them in advance.",
+      "Yes, review is needed only after something goes wrong."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "OpenStax's Introductory Statistics explains that research institutions set up oversight committees called Institutional Review Boards (IRBs), and that all planned studies must be approved in advance by the IRB.",
+     "sources": [
+      {
+       "id": "openstax-stats-1-4",
+       "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+       "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+      }
+     ],
+     "moral": "Confidence isn't approval.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -14475,6 +15516,1097 @@ window.RESEARCHFABLES_PREVIEW = {
    "moral": "Report the harms beside the benefit.",
    "review": "reviewed",
    "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-023",
+   "serial": 204,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-023",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "Under \"Boundaries\", a student's personal AI policy says: \"I won't overuse AI.\"",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It's too vague to stop anyone in the moment; a boundary should name specific situations where AI won't be used at all.",
+    "Nothing: it is a clear rule.",
+    "It should ban AI completely instead.",
+    "Nothing, because a policy doesn't need boundaries."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The Corpus AI Usage Policy Development Kit asks for boundaries as specific situations you can recognize in the moment. It lists boundaries so vague they would never actually stop you, such as \"I won't overuse it\", as a common pitfall.",
+   "sources": [
+    {
+     "id": "corpus-ai-usage-policy",
+     "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+    }
+   ],
+   "moral": "A boundary you can't recognize won't hold.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-024",
+   "serial": 205,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-024",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste into an AI tool.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, but only for work documents.",
+    "Right, what goes into a tool stays private anyway.",
+    "Right, only the finished work matters.",
+    "No. A complete policy also says what you will and won't share with a tool, and why."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "One of the five questions in the Corpus AI Usage Policy Development Kit is about privacy: what data-protection practices you'll follow, including what you will and won't paste into a tool, and why.",
+   "sources": [
+    {
+     "id": "corpus-ai-usage-policy",
+     "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+    }
+   ],
+   "moral": "Decide what goes in before you type.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-025",
+   "serial": 206,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-025",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "Once you've written a personal AI policy, you can keep following it as it is.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, write a new one from scratch for every assignment.",
+    "Yes, as long as it was specific to begin with.",
+    "Yes, changing it would be inconsistent.",
+    "No. Revisit it as the tools, your work and your own judgment change."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Corpus AI Usage Policy Development Kit lists writing the policy once and never revisiting it, as tools, coursework or your own judgment change, as a common pitfall.",
+   "sources": [
+    {
+     "id": "corpus-ai-usage-policy",
+     "citation": "Heroux, M. A. \"AI Usage Policy Development Kit.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/"
+    }
+   ],
+   "moral": "A policy ages as fast as the tools.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-026",
+   "serial": 207,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-026",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "You use an AI tool for a first pass at reviewing a classmate's article, then correct what it got wrong. You plan to hand in only your finished review.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Hand in the finished review and don't mention the AI.",
+    "Merge everything into one document so it reads smoothly.",
+    "Hand in only the AI's review, since it came first.",
+    "Hand in the AI's original output, your assessment of it and your finished review as separate parts, so there's a record of what you contributed."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Corpus AI-Assisted Reviewing workflow asks reviewers to submit three separate parts: the original AI content, their assessment of it, and their modified review. Collapsing them loses the record of what the reviewer actually contributed.",
+   "sources": [
+    {
+     "id": "corpus-ai-assisted-reviewing",
+     "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
+    }
+   ],
+   "moral": "Keep the record of your own part.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-039",
+   "serial": 208,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-039",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "A short note saying which program you ran is enough to reproduce a result later.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as you also remember the main settings.",
+    "No. Record every step that produced the result, including each program's name and version and the parameters and inputs it used.",
+    "No, you need to save a screenshot of the output.",
+    "Yes, the program will do the same thing again."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Sandve and colleagues' first rule for reproducible research is to keep track of how every result was produced: the whole sequence of steps, with the name and version of each program and its parameters and inputs. They warn that notes kept by hand can easily get out of sync with how the analysis was really done.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Record the recipe, not just the dish.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-040",
+   "serial": 209,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-040",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "Your analysis saves only one summary number for each experiment. A colleague asks whether the summaries could be hiding something unusual in the individual measurements.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Tell them the summary is all that matters.",
+    "Rerun the analysis and hope the numbers come out the same.",
+    "Set up the analysis to also save the detailed values behind each summary, so they can be inspected.",
+    "Report the summaries with more decimal places."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Sandve and colleagues' eighth rule is to generate hierarchical analysis output, with layers of increasing detail that can be inspected. It is often useful to look at the detailed values underlying the summaries, to check and fully understand the main result.",
+   "sources": [
+    {
+     "id": "sandve-2013-reproducible",
+     "citation": "Sandve, G. K., Nekrutenko, A., Taylor, J., and Hovig, E. \"Ten Simple Rules for Reproducible Computational Research.\" PLoS Computational Biology 9(10): e1003285, 2013.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285"
+    }
+   ],
+   "moral": "Keep the layers under the summary.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-041",
+   "serial": 210,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-041",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Data are best shared in the file format of whatever program was used to collect them.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, that keeps the original exactly as it was.",
+    "Not if that format is closed or proprietary: convert the data to an open format such as CSV, JSON or HDF5, so anyone can read them.",
+    "Yes, anyone who needs the data can buy the same program.",
+    "No, data should only be shared as printed tables."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues' good enough practices in scientific computing recommend converting data from closed, proprietary formats to open, nonproprietary ones, such as CSV, JSON, YAML, XML or HDF5.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Share data in a format anyone can open.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-042",
+   "serial": 211,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-042",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "Your analysis needs a standard statistical routine. You plan to write your own version from scratch, since you know the formula.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Copy a version from a forum post without checking it.",
+    "Write your own; code you wrote yourself is always more trustworthy.",
+    "First look for a well-maintained library that already does it, and test the library before relying on it.",
+    "Skip the routine and estimate the result by eye."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend always searching for well-maintained software libraries that do what you need before writing new code, and testing libraries before relying on them.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Reuse well, and check what you reuse.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-043",
+   "serial": 212,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-043",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Others can't tell whether your analysis code runs unless they have your full dataset.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, they can tell just by reading the code.",
+    "Right, so the code shouldn't be shared until the data can be.",
+    "Not if you provide a small example or test dataset that anyone, including you, can run the code on.",
+    "Right, code can only be checked on the real data."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend providing a simple example or test dataset that users, including yourself, can run, to check that the code works.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Ship a small example with the code.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-044",
+   "serial": 213,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-044",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "You want other researchers to be able to find and cite the dataset behind your paper, and plan to post it on your personal web page.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Don't post it; email it to anyone who asks.",
+    "Put only the summary statistics in the paper.",
+    "Submit it to a reputable repository that gives it a DOI, so others can access and cite it.",
+    "A personal web page is the best place for it."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilson and colleagues recommend submitting data to a reputable DOI-issuing repository so that others can access and cite it.",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Give your data a lasting address.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-045",
+   "serial": 214,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-045",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "On a shared project, it's best to save up a week of changes and share them all at once.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, share changes only when the project is finished.",
+    "Yes, fewer updates mean less confusion.",
+    "No. Keep changes small and share them often, so each one is easy for collaborators to follow.",
+    "Yes, as long as you describe them all at the end."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Among Wilson and colleagues' good enough practices for tracking changes are \"keep changes small\" and \"share changes frequently\".",
+   "sources": [
+    {
+     "id": "wilson-2017-good-enough",
+     "citation": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T. K. \"Good enough practices in scientific computing.\" PLoS Computational Biology 13(6): e1005510, 2017.",
+     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510"
+    }
+   ],
+   "moral": "Small changes, shared often.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-029",
+   "serial": 215,
+   "concept": "fair-studies",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fair-029",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "spot-the-flaw",
+   "label": "Fair Studies",
+   "lead": "The study",
+   "prompt": "A researcher edits an image of an experiment's results to remove a band that didn't fit the expected pattern, then publishes the edited image.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It's only wrong if the band turns out to matter.",
+    "It's only wrong if someone else made the original image.",
+    "Nothing: editing an image is just presentation.",
+    "This is falsification: changing or omitting results so that the published record doesn't show what really happened."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Office of Research Integrity defines falsification as manipulating research materials, equipment or processes, or changing or omitting data or results such that the research is not accurately represented in the research record.",
+   "sources": [
+    {
+     "id": "ori-misconduct",
+     "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+     "url": "https://ori.hhs.gov/definition-research-misconduct",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Tidy the picture, not the truth.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-030",
+   "serial": 216,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-030",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If you disagree with how a colleague interpreted their data, that's research misconduct you should report.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, because misconduct only covers plagiarism.",
+    "Yes, if you are senior to them.",
+    "Yes, any wrong interpretation is misconduct.",
+    "No. Research misconduct means fabrication, falsification or plagiarism; it doesn't include honest error or differences of opinion."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Office of Research Integrity defines research misconduct as fabrication, falsification or plagiarism, and says it does not include honest error or differences of opinion.",
+   "sources": [
+    {
+     "id": "ori-misconduct",
+     "citation": "U.S. Department of Health and Human Services, Office of Research Integrity. \"Definition of Research Misconduct.\"",
+     "url": "https://ori.hhs.gov/definition-research-misconduct",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "Disagreement is science, not misconduct.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-031",
+   "serial": 217,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-031",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Preregistering a study means you can't explore the data for anything you didn't plan.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, and unplanned results can be reported as if they were planned.",
+    "No. You can still explore; preregistration makes clear which analyses were planned in advance and which came after seeing the data.",
+    "Right, so exploratory studies can't be preregistered.",
+    "Right, any unplanned analysis is forbidden."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Nosek and colleagues write that preregistration does not favor prediction over postdiction: its purpose is to make clear which is which. Researchers can still explore the data for discoveries that suggest new hypotheses, as long as those are reported as exploratory.",
+   "sources": [
+    {
+     "id": "nosek-2018-preregistration",
+     "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+    }
+   ],
+   "moral": "Explore freely; label honestly.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-032",
+   "serial": 218,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-032",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "You want to test a prediction using a large public dataset that was collected years ago. You haven't looked at the data yet.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Look at the data first, then write the plan to match.",
+    "Preregistration only matters for clinical trials.",
+    "Preregister your analysis plan before you look, and report what you did and didn't know about the dataset in advance.",
+    "Don't bother: existing data can never be preregistered."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Nosek and colleagues note that \"pure\" preregistration is still possible with existing data if no one has observed the data. Where the analysts aren't fully blind to the data, they recommend registering the analysis plan and reporting transparently what was and wasn't known about the dataset in advance.",
+   "sources": [
+    {
+     "id": "nosek-2018-preregistration",
+     "citation": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., and Mellor, D. T. \"The preregistration revolution.\" PNAS 115(11):2600-2606, 2018.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/"
+    }
+   ],
+   "moral": "Plan before you peek, and say what you knew.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-033",
+   "serial": 219,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-033",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Observer bias only happens when researchers deliberately record results the way they want them.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, it only happens with automated measurements.",
+    "Right, it's another word for fraud.",
+    "Right, honest researchers can't have observer bias.",
+    "No. Observers may not be aware of what's influencing how they record information, which is why outcome assessors are blinded and trained."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Catalogue of Bias notes that observers may be somewhat conscious of their own biases, or may be unaware of what influences their decisions when recording study information. A key prevention is blinding outcome assessors to which participants were exposed; training observers in how to record findings also helps.",
+   "sources": [
+    {
+     "id": "cob-observer-bias",
+     "citation": "Catalogue of Bias Collaboration. \"Observer bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+     "url": "https://catalogofbias.org/biases/observer-bias/"
+    }
+   ],
+   "moral": "Bias doesn't need intent; blinding helps anyway.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-034",
+   "serial": 220,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-034",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "A study of a new exercise program carries a small risk of injury. The researcher worries that explaining the risk will put people off joining.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Explain the risk clearly anyway: participants must give informed consent.",
+    "Explain it once the study is over.",
+    "Mention it only to people who ask.",
+    "Leave it out, since the risk is small."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenStax's Introductory Statistics says participants must give informed consent, which means the risks of participation must be clearly explained to the subjects of the study.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "People can only agree to risks they know about.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-035",
+   "serial": 221,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-035",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "A researcher who is confident a study on people is harmless can start it without anyone else reviewing the plan.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, but only drug trials need review.",
+    "Yes, the researcher knows the study best.",
+    "No. Institutions set up review boards (IRBs) to oversee research on people, and planned studies must be approved by them in advance.",
+    "Yes, review is needed only after something goes wrong."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "OpenStax's Introductory Statistics explains that research institutions set up oversight committees called Institutional Review Boards (IRBs), and that all planned studies must be approved in advance by the IRB.",
+   "sources": [
+    {
+     "id": "openstax-stats-1-4",
+     "citation": "Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, \"Experimental Design and Ethics.\" OpenStax, 2023.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    }
+   ],
+   "moral": "Confidence isn't approval.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-017",
+   "serial": 222,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-017",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "\"Good job\" is a useful thing to write in the strengths part of a review.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, a review shouldn't mention strengths at all.",
+    "Yes, and the more often the better.",
+    "Not on its own. Strengths should be specific, so the author knows what's working: for example, that the evaluation used several genuinely different cases.",
+    "Yes, encouragement is all a strengths section needs."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Corpus guide Effective Reviews lists vague praise or criticism, such as \"good job\" and \"needs work\", as a common pitfall, and its checklist asks for strengths that are specific, not generic praise.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "Praise is feedback too; make it specific.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-018",
+   "serial": 223,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-018",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A reviewer's comments on a draft are all about the paper's structure and story line. None say whether its technical content is sound.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It should have ended with a score.",
+    "It never checks whether the technical content is correct; a review should cover the substance as well as the story.",
+    "Nothing: structure is what reviewers are for.",
+    "It should have been about grammar instead."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Effective Reviews names two opposite pitfalls: reviewing only at the sentence level while ignoring the story, and commenting only on structure while ignoring whether the technical content is actually sound.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "A good story can still be wrong.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-019",
+   "serial": 224,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-019",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "Reviewing a draft, you notice that its conclusion just repeats the points made earlier, one by one.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Say nothing; repetition reinforces the message.",
+    "Suggest deleting the conclusion.",
+    "Write \"weak conclusion\" and move on.",
+    "Suggest that the conclusion synthesize those points and tie them back to the original problem."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The Effective Reviews rubric includes story integrity: does the piece have a real beginning, middle and end, and does the conclusion synthesize the points rather than just repeat them? Its worked example praises a conclusion that ties the result back to the original problem.",
+   "sources": [
+    {
+     "id": "corpus-effective-reviews",
+     "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+    }
+   ],
+   "moral": "A conclusion should add up, not list again.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-020",
+   "serial": 225,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-020",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You agreed to review a manuscript within three weeks, but a busy month means you probably can't.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Send it in late without saying anything.",
+    "Pass the manuscript to a friend to review instead.",
+    "Write a quick review on time without reading carefully.",
+    "Tell the editor promptly, so they can extend the deadline or find another reviewer."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "ICMJE expects reviewers to respond promptly to requests to review and to submit reviews within the time agreed, and their comments to be constructive, honest and polite.",
+   "sources": [
+    {
+     "id": "icmje-peer-review",
+     "citation": "International Committee of Medical Journal Editors. \"Responsibilities in the Submission and Peer-Review Process.\" Recommendations, section II.C.",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html",
+     "checked": "2026-12-01"
+    }
+   ],
+   "moral": "A late review holds up the author too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-018",
+   "serial": 226,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-018",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "Because a journal's impact factor is high, a typical paper in it is cited about that often.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Citations within a journal are highly skewed: a few papers are cited a great deal and most far less, so a journal's average says little about any one paper.",
+    "Yes, the impact factor is each paper's citation count.",
+    "No, a typical paper is cited more often than that.",
+    "Yes, the editors make sure of that."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The San Francisco Declaration on Research Assessment (DORA) points out that citation distributions within journals are highly skewed. It recommends not using journal-based metrics such as the impact factor as a stand-in for the quality of individual articles.",
+   "sources": [
+    {
+     "id": "dora-2012",
+     "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+     "url": "https://sfdora.org/read/"
+    }
+   ],
+   "moral": "Judge the paper, not the journal's average.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-019",
+   "serial": 227,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-019",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "A journal's impact factor is a neutral number that its editors can't influence.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, but only authors can influence it.",
+    "Right, it is calculated automatically.",
+    "Right, unless the journal is predatory.",
+    "No. Impact factors can be manipulated, or gamed, by editorial policy, one of several reasons not to treat them as a measure of quality."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "DORA notes that journal impact factors can be manipulated, or \"gamed\", by editorial policy, among several well-documented weaknesses as a tool for research assessment.",
+   "sources": [
+    {
+     "id": "dora-2012",
+     "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+     "url": "https://sfdora.org/read/"
+    }
+   ],
+   "moral": "A number that can be gamed can't settle quality.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-020",
+   "serial": 228,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-020",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A committee is judging a researcher's work. It plans to count only their journal papers, and ignore the widely used datasets and software they have published.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Count software only if it is sold commercially.",
+    "Count only papers; datasets and software aren't research.",
+    "Consider the value and impact of all their research outputs, including datasets and software, not only papers.",
+    "Count each dataset as a fraction of a paper."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "DORA recommends that funders and institutions consider the value and impact of all research outputs, including datasets and software, in addition to research publications.",
+   "sources": [
+    {
+     "id": "dora-2012",
+     "citation": "San Francisco Declaration on Research Assessment (DORA). 2012.",
+     "url": "https://sfdora.org/read/"
+    }
+   ],
+   "moral": "Data and software are research too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-021",
+   "serial": 229,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-021",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A report predicts that a new programming language will replace an older one within five years, because benchmarks show it runs faster.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Accept it: faster technology always wins.",
+    "Ask what the prediction leaves out: whether a technology is adopted also depends on people and organizations, not just on speed.",
+    "Accept it, if the benchmarks were run carefully.",
+    "Reject it: predictions about technology are always wrong."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Corpus guide Predictions That Work notes that good technology decisions aren't purely technical: human behavior and social systems are major factors. Treating a prediction as purely technical while ignoring them is one of its common pitfalls.",
+   "sources": [
+    {
+     "id": "corpus-predictions",
+     "citation": "Heroux, M. A. \"Predictions That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/predictions-that-work/"
+    }
+   ],
+   "moral": "Technology spreads through people.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-043",
+   "serial": 230,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-043",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A p-value of 0.04 means there is a 4% chance that the result was produced by chance alone.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, that is exactly what a p-value measures.",
+    "No, it means a 4% chance that a measurement was wrong.",
+    "No. A p-value is calculated by assuming that chance alone is at work, so it can't also be the probability that chance produced the result.",
+    "Yes, and so a 96% chance that the effect is real."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list this as a common misinterpretation and call it backwards: a p-value is computed assuming that chance alone is operating, along with every other assumption of the statistical model. It describes how well the data fit that model, not the probability that chance produced them.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "A p-value assumes chance; it can't measure it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-044",
+   "serial": 231,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-044",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "Two studies test the same hypothesis and both report p = 0.003. A review concludes that the two studies found the same result.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: identical p-values mean identical findings.",
+    "The review should have averaged the two p-values.",
+    "The review should have required p < 0.001 before comparing them.",
+    "The same p-value can come from very different estimated effects; the review should compare the estimates themselves."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list \"studies with the same P value agree\" as a misinterpretation. In their example, two studies with mean differences of 3 and 12 both give P = 0.003, because one estimate is more precise than the other. Whether studies agree is judged by comparing their estimates directly.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "Compare the effects, not the p-values.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-045",
+   "serial": 232,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-045",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "A study reports an effect with a 95% confidence interval from 2 to 10. You are planning to repeat the study and wonder what estimate to expect.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Be 95% sure the new estimate will fall between 2 and 10.",
+    "Expect the repeat to find no effect at all.",
+    "The new estimate could well fall outside 2 to 10: the chance that a future estimate lands inside the current interval is usually much less than 95%.",
+    "Expect the new estimate to be exactly 6, the middle of the interval."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list \"a 95% interval predicts that 95% of future estimates will fall inside it\" as a misinterpretation. The 95% describes how often intervals computed this way cover the true value over many studies. The chance that a future estimate falls inside the current interval is usually much less than 95%.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "An interval is about the true value, not the next study.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-046",
+   "serial": 233,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-046",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "Two studies estimate the same effect. Study A's 95% confidence interval includes zero; Study B's doesn't. A summary calls Study B the more precise of the two.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: excluding zero is what makes a study precise.",
+    "Precision is shown by how wide an interval is, not by whether it includes zero; B's interval could even be the wider one.",
+    "The summary should have called Study A the more precise.",
+    "Precision can't be judged from confidence intervals at all."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Greenland and colleagues list this as a misinterpretation. When the model is correct, precision is measured by the width of the confidence interval. An interval can exclude zero because its estimate is far from zero, even if it is wider, and so less precise, than an interval that includes zero.",
+   "sources": [
+    {
+     "id": "greenland-2016",
+     "citation": "Greenland, S., Senn, S. J., Rothman, K. J., Carlin, J. B., Poole, C., Goodman, S. N., and Altman, D. G. \"Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\" European Journal of Epidemiology 31:337-350, 2016.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/"
+    }
+   ],
+   "moral": "Precision is width.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-047",
+   "serial": 234,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-047",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "If some values in a dataset were missing, the report needn't say how the analysis handled them.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, but only if the missing values were deleted.",
+    "No. Ethical guidelines ask analysts to tell readers how the data were processed, including how missing data were handled, so readers can judge the results.",
+    "Right, missing values are a technical detail.",
+    "Right, as long as only a few were missing."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The American Statistical Association's Ethical Guidelines for Statistical Practice ask practitioners to communicate data processing and transformation procedures, including missing data handling. Readers can't judge a result without knowing how the gaps in the data were dealt with.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "Say what you did with the gaps.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-048",
+   "serial": 235,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-048",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Ethical guidelines for statistics apply only to people whose job title is statistician.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, they apply only to members of statistical societies.",
+    "Right, plus anyone who has a statistics degree.",
+    "No. They apply to anyone who does statistical work, whatever their job title, profession or degree.",
+    "Right, other people aren't trained to follow them."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ASA's Ethical Guidelines define a statistical practitioner as anyone who engages in statistical practice, regardless of job title, profession, level or field of degree. A biologist or an engineer analyzing data carries the same responsibilities.",
+   "sources": [
+    {
+     "id": "asa-ethics-2022",
+     "citation": "American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.",
+     "url": "https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice"
+    }
+   ],
+   "moral": "If you do the statistics, the ethics are yours.",
+   "review": "draft",
+   "puzzleVersion": 1
   }
  ]
 };

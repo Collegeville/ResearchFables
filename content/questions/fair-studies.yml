@@ -593,3 +593,144 @@
   moral: The measurements left out change what the one shown means.
   review: reviewed
   reviewed_by: MAH
+
+- id: fair-029
+  type: fair-studies
+  style: spot-the-flaw
+  prompt: >
+    A researcher edits an image of an experiment's results to remove a band that didn't fit
+    the expected pattern, then publishes the edited image.
+  choices:
+    - text: "This is falsification: changing or omitting results so that the published record doesn't show what really happened."
+      best: true
+    - text: "Nothing: editing an image is just presentation."
+    - text: "It's only wrong if the band turns out to matter."
+    - text: "It's only wrong if someone else made the original image."
+  research_shows: >
+    The Office of Research Integrity defines falsification as manipulating research
+    materials, equipment or processes, or changing or omitting data or results such that the
+    research is not accurately represented in the research record.
+  sources: [ori-misconduct]
+  moral: "Tidy the picture, not the truth."
+  review: draft
+
+- id: fair-030
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    If you disagree with how a colleague interpreted their data, that's research misconduct
+    you should report.
+  choices:
+    - text: "No. Research misconduct means fabrication, falsification or plagiarism; it doesn't include honest error or differences of opinion."
+      best: true
+    - text: "Yes, any wrong interpretation is misconduct."
+    - text: "Yes, if you are senior to them."
+    - text: "No, because misconduct only covers plagiarism."
+  research_shows: >
+    The Office of Research Integrity defines research misconduct as fabrication,
+    falsification or plagiarism, and says it does not include honest error or differences of
+    opinion.
+  sources: [ori-misconduct]
+  moral: "Disagreement is science, not misconduct."
+  review: draft
+
+- id: fair-031
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    Preregistering a study means you can't explore the data for anything you didn't plan.
+  choices:
+    - text: "No. You can still explore; preregistration makes clear which analyses were planned in advance and which came after seeing the data."
+      best: true
+    - text: "Right, any unplanned analysis is forbidden."
+    - text: "Right, so exploratory studies can't be preregistered."
+    - text: "No, and unplanned results can be reported as if they were planned."
+  research_shows: >
+    Nosek and colleagues write that preregistration does not favor prediction over
+    postdiction: its purpose is to make clear which is which. Researchers can still explore
+    the data for discoveries that suggest new hypotheses, as long as those are reported as
+    exploratory.
+  sources: [nosek-2018-preregistration]
+  moral: "Explore freely; label honestly."
+  review: draft
+
+- id: fair-032
+  type: fair-studies
+  style: scene
+  prompt: >
+    You want to test a prediction using a large public dataset that was collected years ago.
+    You haven't looked at the data yet.
+  choices:
+    - text: "Preregister your analysis plan before you look, and report what you did and didn't know about the dataset in advance."
+      best: true
+    - text: "Don't bother: existing data can never be preregistered."
+    - text: "Look at the data first, then write the plan to match."
+    - text: "Preregistration only matters for clinical trials."
+  research_shows: >
+    Nosek and colleagues note that "pure" preregistration is still possible with existing
+    data if no one has observed the data. Where the analysts aren't fully blind to the data,
+    they recommend registering the analysis plan and reporting transparently what was and
+    wasn't known about the dataset in advance.
+  sources: [nosek-2018-preregistration]
+  moral: "Plan before you peek, and say what you knew."
+  review: draft
+
+- id: fair-033
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    Observer bias only happens when researchers deliberately record results the way they
+    want them.
+  choices:
+    - text: "No. Observers may not be aware of what's influencing how they record information, which is why outcome assessors are blinded and trained."
+      best: true
+    - text: "Right, honest researchers can't have observer bias."
+    - text: "Right, it's another word for fraud."
+    - text: "No, it only happens with automated measurements."
+  research_shows: >
+    The Catalogue of Bias notes that observers may be somewhat conscious of their own
+    biases, or may be unaware of what influences their decisions when recording study
+    information. A key prevention is blinding outcome assessors to which participants were
+    exposed; training observers in how to record findings also helps.
+  sources: [cob-observer-bias]
+  moral: "Bias doesn't need intent; blinding helps anyway."
+  review: draft
+
+- id: fair-034
+  type: fair-studies
+  style: scene
+  prompt: >
+    A study of a new exercise program carries a small risk of injury. The researcher worries
+    that explaining the risk will put people off joining.
+  choices:
+    - text: "Explain the risk clearly anyway: participants must give informed consent."
+      best: true
+    - text: "Leave it out, since the risk is small."
+    - text: "Mention it only to people who ask."
+    - text: "Explain it once the study is over."
+  research_shows: >
+    OpenStax's Introductory Statistics says participants must give informed consent, which
+    means the risks of participation must be clearly explained to the subjects of the study.
+  sources: [openstax-stats-1-4]
+  moral: "People can only agree to risks they know about."
+  review: draft
+
+- id: fair-035
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    A researcher who is confident a study on people is harmless can start it without anyone
+    else reviewing the plan.
+  choices:
+    - text: "No. Institutions set up review boards (IRBs) to oversee research on people, and planned studies must be approved by them in advance."
+      best: true
+    - text: "Yes, the researcher knows the study best."
+    - text: "Yes, review is needed only after something goes wrong."
+    - text: "No, but only drug trials need review."
+  research_shows: >
+    OpenStax's Introductory Statistics explains that research institutions set up oversight
+    committees called Institutional Review Boards (IRBs), and that all planned studies must
+    be approved in advance by the IRB.
+  sources: [openstax-stats-1-4]
+  moral: "Confidence isn't approval."
+  review: draft

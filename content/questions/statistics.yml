@@ -877,3 +877,133 @@
   moral: Pick the tool for the figure, not the figure for the tool.
   review: reviewed
   reviewed_by: MAH
+
+- id: stat-043
+  type: statistics
+  style: assumption-check
+  prompt: >
+    A p-value of 0.04 means there is a 4% chance that the result was produced by chance
+    alone.
+  choices:
+    - text: "No. A p-value is calculated by assuming that chance alone is at work, so it can't also be the probability that chance produced the result."
+      best: true
+    - text: "Yes, that is exactly what a p-value measures."
+    - text: "Yes, and so a 96% chance that the effect is real."
+    - text: "No, it means a 4% chance that a measurement was wrong."
+  research_shows: >
+    Greenland and colleagues list this as a common misinterpretation and call it backwards:
+    a p-value is computed assuming that chance alone is operating, along with every other
+    assumption of the statistical model. It describes how well the data fit that model, not
+    the probability that chance produced them.
+  sources: [greenland-2016]
+  moral: "A p-value assumes chance; it can't measure it."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-044
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Two studies test the same hypothesis and both report p = 0.003. A review concludes that
+    the two studies found the same result.
+  choices:
+    - text: "The same p-value can come from very different estimated effects; the review should compare the estimates themselves."
+      best: true
+    - text: "Nothing: identical p-values mean identical findings."
+    - text: "The review should have averaged the two p-values."
+    - text: "The review should have required p < 0.001 before comparing them."
+  research_shows: >
+    Greenland and colleagues list "studies with the same P value agree" as a
+    misinterpretation. In their example, two studies with mean differences of 3 and 12 both
+    give P = 0.003, because one estimate is more precise than the other. Whether studies
+    agree is judged by comparing their estimates directly.
+  sources: [greenland-2016]
+  moral: "Compare the effects, not the p-values."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-045
+  type: statistics
+  style: scene
+  prompt: >
+    A study reports an effect with a 95% confidence interval from 2 to 10. You are planning
+    to repeat the study and wonder what estimate to expect.
+  choices:
+    - text: "The new estimate could well fall outside 2 to 10: the chance that a future estimate lands inside the current interval is usually much less than 95%."
+      best: true
+    - text: "Be 95% sure the new estimate will fall between 2 and 10."
+    - text: "Expect the new estimate to be exactly 6, the middle of the interval."
+    - text: "Expect the repeat to find no effect at all."
+  research_shows: >
+    Greenland and colleagues list "a 95% interval predicts that 95% of future estimates will
+    fall inside it" as a misinterpretation. The 95% describes how often intervals computed
+    this way cover the true value over many studies. The chance that a future estimate falls
+    inside the current interval is usually much less than 95%.
+  sources: [greenland-2016]
+  moral: "An interval is about the true value, not the next study."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-046
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Two studies estimate the same effect. Study A's 95% confidence interval includes zero;
+    Study B's doesn't. A summary calls Study B the more precise of the two.
+  choices:
+    - text: "Precision is shown by how wide an interval is, not by whether it includes zero; B's interval could even be the wider one."
+      best: true
+    - text: "Nothing: excluding zero is what makes a study precise."
+    - text: "The summary should have called Study A the more precise."
+    - text: "Precision can't be judged from confidence intervals at all."
+  research_shows: >
+    Greenland and colleagues list this as a misinterpretation. When the model is correct,
+    precision is measured by the width of the confidence interval. An interval can exclude
+    zero because its estimate is far from zero, even if it is wider, and so less precise,
+    than an interval that includes zero.
+  sources: [greenland-2016]
+  moral: "Precision is width."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-047
+  type: statistics
+  style: assumption-check
+  prompt: >
+    If some values in a dataset were missing, the report needn't say how the analysis
+    handled them.
+  choices:
+    - text: "No. Ethical guidelines ask analysts to tell readers how the data were processed, including how missing data were handled, so readers can judge the results."
+      best: true
+    - text: "Right, missing values are a technical detail."
+    - text: "Right, as long as only a few were missing."
+    - text: "No, but only if the missing values were deleted."
+  research_shows: >
+    The American Statistical Association's Ethical Guidelines for Statistical Practice ask
+    practitioners to communicate data processing and transformation procedures, including
+    missing data handling. Readers can't judge a result without knowing how the gaps in the
+    data were dealt with.
+  sources: [asa-ethics-2022]
+  moral: "Say what you did with the gaps."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-048
+  type: statistics
+  style: assumption-check
+  prompt: >
+    Ethical guidelines for statistics apply only to people whose job title is statistician.
+  choices:
+    - text: "No. They apply to anyone who does statistical work, whatever their job title, profession or degree."
+      best: true
+    - text: "Right, other people aren't trained to follow them."
+    - text: "Right, plus anyone who has a statistics degree."
+    - text: "No, they apply only to members of statistical societies."
+  research_shows: >
+    The ASA's Ethical Guidelines define a statistical practitioner as anyone who engages in
+    statistical practice, regardless of job title, profession, level or field of degree. A
+    biologist or an engineer analyzing data carries the same responsibilities.
+  sources: [asa-ethics-2022]
+  moral: "If you do the statistics, the ethics are yours."
+  review: reviewed
+  reviewed_by: MAH

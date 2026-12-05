@@ -476,3 +476,83 @@
   moral: Reading well is not the same as being right.
   review: reviewed
   reviewed_by: MAH
+
+- id: ai-023
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    Under "Boundaries", a student's personal AI policy says: "I won't overuse AI."
+  choices:
+    - text: "It's too vague to stop anyone in the moment; a boundary should name specific situations where AI won't be used at all."
+      best: true
+    - text: "Nothing: it is a clear rule."
+    - text: "It should ban AI completely instead."
+    - text: "Nothing, because a policy doesn't need boundaries."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit asks for boundaries as specific situations
+    you can recognize in the moment. It lists boundaries so vague they would never actually
+    stop you, such as "I won't overuse it", as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A boundary you can't recognize won't hold."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-024
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste
+    into an AI tool.
+  choices:
+    - text: "No. A complete policy also says what you will and won't share with a tool, and why."
+      best: true
+    - text: "Right, what goes into a tool stays private anyway."
+    - text: "Right, only the finished work matters."
+    - text: "No, but only for work documents."
+  research_shows: >
+    One of the five questions in the Corpus AI Usage Policy Development Kit is about
+    privacy: what data-protection practices you'll follow, including what you will and won't
+    paste into a tool, and why.
+  sources: [corpus-ai-usage-policy]
+  moral: "Decide what goes in before you type."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-025
+  type: ai-in-research
+  style: assumption-check
+  prompt: "Once you've written a personal AI policy, you can keep following it as it is."
+  choices:
+    - text: "No. Revisit it as the tools, your work and your own judgment change."
+      best: true
+    - text: "Yes, changing it would be inconsistent."
+    - text: "Yes, as long as it was specific to begin with."
+    - text: "No, write a new one from scratch for every assignment."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit lists writing the policy once and never
+    revisiting it, as tools, coursework or your own judgment change, as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A policy ages as fast as the tools."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-026
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You use an AI tool for a first pass at reviewing a classmate's article, then correct
+    what it got wrong. You plan to hand in only your finished review.
+  choices:
+    - text: "Hand in the AI's original output, your assessment of it and your finished review as separate parts, so there's a record of what you contributed."
+      best: true
+    - text: "Hand in only the AI's review, since it came first."
+    - text: "Hand in the finished review and don't mention the AI."
+    - text: "Merge everything into one document so it reads smoothly."
+  research_shows: >
+    The Corpus AI-Assisted Reviewing workflow asks reviewers to submit three separate parts:
+    the original AI content, their assessment of it, and their modified review. Collapsing
+    them loses the record of what the reviewer actually contributed.
+  sources: [corpus-ai-assisted-reviewing]
+  moral: "Keep the record of your own part."
+  review: reviewed
+  reviewed_by: MAH

@@ -364,3 +364,83 @@
   moral: Credit the study that found it.
   review: reviewed
   reviewed_by: MAH
+
+- id: src-018
+  type: source-judgment
+  style: assumption-check
+  prompt: >
+    Because a journal's impact factor is high, a typical paper in it is cited about that
+    often.
+  choices:
+    - text: "No. Citations within a journal are highly skewed: a few papers are cited a great deal and most far less, so a journal's average says little about any one paper."
+      best: true
+    - text: "Yes, the impact factor is each paper's citation count."
+    - text: "Yes, the editors make sure of that."
+    - text: "No, a typical paper is cited more often than that."
+  research_shows: >
+    The San Francisco Declaration on Research Assessment (DORA) points out that citation
+    distributions within journals are highly skewed. It recommends not using journal-based
+    metrics such as the impact factor as a stand-in for the quality of individual articles.
+  sources: [dora-2012]
+  moral: "Judge the paper, not the journal's average."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-019
+  type: source-judgment
+  style: assumption-check
+  prompt: "A journal's impact factor is a neutral number that its editors can't influence."
+  choices:
+    - text: "No. Impact factors can be manipulated, or gamed, by editorial policy, one of several reasons not to treat them as a measure of quality."
+      best: true
+    - text: "Right, it is calculated automatically."
+    - text: "Right, unless the journal is predatory."
+    - text: "No, but only authors can influence it."
+  research_shows: >
+    DORA notes that journal impact factors can be manipulated, or "gamed", by editorial
+    policy, among several well-documented weaknesses as a tool for research assessment.
+  sources: [dora-2012]
+  moral: "A number that can be gamed can't settle quality."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-020
+  type: source-judgment
+  style: scene
+  prompt: >
+    A committee is judging a researcher's work. It plans to count only their journal papers,
+    and ignore the widely used datasets and software they have published.
+  choices:
+    - text: "Consider the value and impact of all their research outputs, including datasets and software, not only papers."
+      best: true
+    - text: "Count only papers; datasets and software aren't research."
+    - text: "Count software only if it is sold commercially."
+    - text: "Count each dataset as a fraction of a paper."
+  research_shows: >
+    DORA recommends that funders and institutions consider the value and impact of all
+    research outputs, including datasets and software, in addition to research publications.
+  sources: [dora-2012]
+  moral: "Data and software are research too."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-021
+  type: source-judgment
+  style: scene
+  prompt: >
+    A report predicts that a new programming language will replace an older one within five
+    years, because benchmarks show it runs faster.
+  choices:
+    - text: "Ask what the prediction leaves out: whether a technology is adopted also depends on people and organizations, not just on speed."
+      best: true
+    - text: "Accept it: faster technology always wins."
+    - text: "Reject it: predictions about technology are always wrong."
+    - text: "Accept it, if the benchmarks were run carefully."
+  research_shows: >
+    The Corpus guide Predictions That Work notes that good technology decisions aren't
+    purely technical: human behavior and social systems are major factors. Treating a
+    prediction as purely technical while ignoring them is one of its common pitfalls.
+  sources: [corpus-predictions]
+  moral: "Technology spreads through people."
+  review: reviewed
+  reviewed_by: MAH

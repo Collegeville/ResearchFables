@@ -803,7 +803,8 @@
     get out of sync with how the analysis was really done.
   sources: [sandve-2013-reproducible]
   moral: "Record the recipe, not just the dish."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-040
   type: study-design
@@ -823,7 +824,8 @@
     detailed values underlying the summaries, to check and fully understand the main result.
   sources: [sandve-2013-reproducible]
   moral: "Keep the layers under the summary."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-041
   type: study-design
@@ -842,7 +844,8 @@
     CSV, JSON, YAML, XML or HDF5.
   sources: [wilson-2017-good-enough]
   moral: "Share data in a format anyone can open."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-042
   type: study-design
@@ -862,7 +865,8 @@
     them.
   sources: [wilson-2017-good-enough]
   moral: "Reuse well, and check what you reuse."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-043
   type: study-design
@@ -880,7 +884,8 @@
     including yourself, can run, to check that the code works.
   sources: [wilson-2017-good-enough]
   moral: "Ship a small example with the code."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-044
   type: study-design
@@ -899,7 +904,8 @@
     that others can access and cite it.
   sources: [wilson-2017-good-enough]
   moral: "Give your data a lasting address."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-045
   type: study-design
@@ -917,4 +923,5 @@
     changes small" and "share changes frequently".
   sources: [wilson-2017-good-enough]
   moral: "Small changes, shared often."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -897,7 +897,8 @@
     the probability that chance produced them.
   sources: [greenland-2016]
   moral: "A p-value assumes chance; it can't measure it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-044
   type: statistics
@@ -918,7 +919,8 @@
     agree is judged by comparing their estimates directly.
   sources: [greenland-2016]
   moral: "Compare the effects, not the p-values."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-045
   type: statistics
@@ -939,7 +941,8 @@
     inside the current interval is usually much less than 95%.
   sources: [greenland-2016]
   moral: "An interval is about the true value, not the next study."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-046
   type: statistics
@@ -960,7 +963,8 @@
     than an interval that includes zero.
   sources: [greenland-2016]
   moral: "Precision is width."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-047
   type: statistics
@@ -981,7 +985,8 @@
     data were dealt with.
   sources: [asa-ethics-2022]
   moral: "Say what you did with the gaps."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-048
   type: statistics
@@ -1000,4 +1005,5 @@
     biologist or an engineer analyzing data carries the same responsibilities.
   sources: [asa-ethics-2022]
   moral: "If you do the statistics, the ethics are yours."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

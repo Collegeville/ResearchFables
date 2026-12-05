@@ -383,7 +383,8 @@
     metrics such as the impact factor as a stand-in for the quality of individual articles.
   sources: [dora-2012]
   moral: "Judge the paper, not the journal's average."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-019
   type: source-judgment
@@ -400,7 +401,8 @@
     policy, among several well-documented weaknesses as a tool for research assessment.
   sources: [dora-2012]
   moral: "A number that can be gamed can't settle quality."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-020
   type: source-judgment
@@ -419,7 +421,8 @@
     research outputs, including datasets and software, in addition to research publications.
   sources: [dora-2012]
   moral: "Data and software are research too."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-021
   type: source-judgment
@@ -439,4 +442,5 @@
     prediction as purely technical while ignoring them is one of its common pitfalls.
   sources: [corpus-predictions]
   moral: "Technology spreads through people."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

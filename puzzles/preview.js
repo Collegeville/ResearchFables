@@ -7081,7 +7081,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A p-value assumes chance; it can't measure it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0054b",
@@ -7110,7 +7110,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Record the recipe, not just the dish.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0054c",
@@ -7140,7 +7140,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Tidy the picture, not the truth.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0054d",
@@ -7169,10 +7169,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge the paper, not the journal's average.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0055",
@@ -7209,7 +7209,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A boundary you can't recognize won't hold.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0055b",
@@ -7238,7 +7238,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Praise is feedback too; make it specific.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0055c",
@@ -7267,7 +7267,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Compare the effects, not the p-values.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0055d",
@@ -7296,10 +7296,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Keep the layers under the summary.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0056",
@@ -7337,7 +7337,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disagreement is science, not misconduct.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0056b",
@@ -7366,7 +7366,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A number that can be gamed can't settle quality.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0056c",
@@ -7395,10 +7395,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Decide what goes in before you type.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0057",
@@ -7420,7 +7420,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "ask": "What is the main flaw, or the best next step?",
      "choices": [
       "It should have ended with a score.",
-      "It never checks whether the technical content is correct; a review should cover the substance as well as the story.",
+      "A review should cover the substance as well as the story.",
       "Nothing: structure is what reviewers are for.",
       "It should have been about grammar instead."
      ],
@@ -7435,7 +7435,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A good story can still be wrong.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0057b",
@@ -7464,7 +7464,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An interval is about the true value, not the next study.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0057c",
@@ -7493,10 +7493,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Share data in a format anyone can open.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0058",
@@ -7533,7 +7533,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Explore freely; label honestly.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0058b",
@@ -7562,7 +7562,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Data and software are research too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0058c",
@@ -7591,10 +7591,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A policy ages as fast as the tools.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0059",
@@ -7631,7 +7631,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A conclusion should add up, not list again.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0059b",
@@ -7660,7 +7660,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Precision is width.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0059c",
@@ -7689,10 +7689,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Reuse well, and check what you reuse.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0060",
@@ -7729,7 +7729,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Plan before you peek, and say what you knew.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0060b",
@@ -7758,7 +7758,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Technology spreads through people.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0060c",
@@ -7787,10 +7787,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Keep the record of your own part.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0061",
@@ -7828,7 +7828,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A late review holds up the author too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0061b",
@@ -7857,7 +7857,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say what you did with the gaps.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0061c",
@@ -7886,10 +7886,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ship a small example with the code.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0062",
@@ -7926,7 +7926,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Bias doesn't need intent; blinding helps anyway.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0062b",
@@ -7955,7 +7955,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "If you do the statistics, the ethics are yours.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0062c",
@@ -7984,10 +7984,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Give your data a lasting address.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0063",
@@ -8024,7 +8024,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "People can only agree to risks they know about.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0063b",
@@ -8053,7 +8053,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Small changes, shared often.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0063c",
@@ -8082,10 +8082,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Confidence isn't approval.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -15548,8 +15548,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A boundary you can't recognize won't hold.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-024",
@@ -15582,8 +15582,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Decide what goes in before you type.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-025",
@@ -15616,8 +15616,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A policy ages as fast as the tools.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-026",
@@ -15650,8 +15650,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Keep the record of your own part.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-039",
@@ -15684,8 +15684,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Record the recipe, not just the dish.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-040",
@@ -15718,8 +15718,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Keep the layers under the summary.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-041",
@@ -15752,8 +15752,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Share data in a format anyone can open.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-042",
@@ -15786,8 +15786,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Reuse well, and check what you reuse.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-043",
@@ -15820,8 +15820,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ship a small example with the code.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-044",
@@ -15854,8 +15854,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Give your data a lasting address.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-045",
@@ -15888,8 +15888,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Small changes, shared often.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-029",
@@ -15923,8 +15923,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Tidy the picture, not the truth.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-030",
@@ -15958,8 +15958,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disagreement is science, not misconduct.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-031",
@@ -15992,8 +15992,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Explore freely; label honestly.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-032",
@@ -16026,8 +16026,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Plan before you peek, and say what you knew.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-033",
@@ -16060,8 +16060,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Bias doesn't need intent; blinding helps anyway.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-034",
@@ -16094,8 +16094,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "People can only agree to risks they know about.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-035",
@@ -16128,8 +16128,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Confidence isn't approval.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-017",
@@ -16162,8 +16162,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Praise is feedback too; make it specific.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-018",
@@ -16181,7 +16181,7 @@ window.RESEARCHFABLES_PREVIEW = {
    "ask": "What is the main flaw, or the best next step?",
    "choices": [
     "It should have ended with a score.",
-    "It never checks whether the technical content is correct; a review should cover the substance as well as the story.",
+    "A review should cover the substance as well as the story.",
     "Nothing: structure is what reviewers are for.",
     "It should have been about grammar instead."
    ],
@@ -16196,8 +16196,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A good story can still be wrong.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-019",
@@ -16230,8 +16230,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A conclusion should add up, not list again.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-020",
@@ -16265,8 +16265,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A late review holds up the author too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-018",
@@ -16299,8 +16299,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge the paper, not the journal's average.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-019",
@@ -16333,8 +16333,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A number that can be gamed can't settle quality.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-020",
@@ -16367,8 +16367,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Data and software are research too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-021",
@@ -16401,8 +16401,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Technology spreads through people.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-043",
@@ -16435,8 +16435,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A p-value assumes chance; it can't measure it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-044",
@@ -16469,8 +16469,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Compare the effects, not the p-values.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-045",
@@ -16503,8 +16503,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An interval is about the true value, not the next study.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-046",
@@ -16537,8 +16537,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Precision is width.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-047",
@@ -16571,8 +16571,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say what you did with the gaps.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-048",
@@ -16605,8 +16605,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "If you do the statistics, the ethics are yours.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

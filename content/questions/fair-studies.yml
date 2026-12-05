@@ -612,7 +612,8 @@
     research is not accurately represented in the research record.
   sources: [ori-misconduct]
   moral: "Tidy the picture, not the truth."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-030
   type: fair-studies
@@ -632,7 +633,8 @@
     opinion.
   sources: [ori-misconduct]
   moral: "Disagreement is science, not misconduct."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-031
   type: fair-studies
@@ -652,7 +654,8 @@
     exploratory.
   sources: [nosek-2018-preregistration]
   moral: "Explore freely; label honestly."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-032
   type: fair-studies
@@ -673,7 +676,8 @@
     wasn't known about the dataset in advance.
   sources: [nosek-2018-preregistration]
   moral: "Plan before you peek, and say what you knew."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-033
   type: fair-studies
@@ -694,7 +698,8 @@
     exposed; training observers in how to record findings also helps.
   sources: [cob-observer-bias]
   moral: "Bias doesn't need intent; blinding helps anyway."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-034
   type: fair-studies
@@ -713,7 +718,8 @@
     means the risks of participation must be clearly explained to the subjects of the study.
   sources: [openstax-stats-1-4]
   moral: "People can only agree to risks they know about."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-035
   type: fair-studies
@@ -733,4 +739,5 @@
     be approved in advance by the IRB.
   sources: [openstax-stats-1-4]
   moral: "Confidence isn't approval."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

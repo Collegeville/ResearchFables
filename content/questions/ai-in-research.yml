@@ -494,7 +494,8 @@
     stop you, such as "I won't overuse it", as a common pitfall.
   sources: [corpus-ai-usage-policy]
   moral: "A boundary you can't recognize won't hold."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-024
   type: ai-in-research
@@ -514,7 +515,8 @@
     paste into a tool, and why.
   sources: [corpus-ai-usage-policy]
   moral: "Decide what goes in before you type."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-025
   type: ai-in-research
@@ -531,7 +533,8 @@
     revisiting it, as tools, coursework or your own judgment change, as a common pitfall.
   sources: [corpus-ai-usage-policy]
   moral: "A policy ages as fast as the tools."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-026
   type: ai-in-research
@@ -551,4 +554,5 @@
     them loses the record of what the reviewer actually contributed.
   sources: [corpus-ai-assisted-reviewing]
   moral: "Keep the record of your own part."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

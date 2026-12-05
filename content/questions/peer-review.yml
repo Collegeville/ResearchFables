@@ -355,7 +355,8 @@
     specific, not generic praise.
   sources: [corpus-effective-reviews]
   moral: "Praise is feedback too; make it specific."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-018
   type: peer-review
@@ -364,7 +365,7 @@
     A reviewer's comments on a draft are all about the paper's structure and story line.
     None say whether its technical content is sound.
   choices:
-    - text: "It never checks whether the technical content is correct; a review should cover the substance as well as the story."
+    - text: "A review should cover the substance as well as the story."
       best: true
     - text: "Nothing: structure is what reviewers are for."
     - text: "It should have been about grammar instead."
@@ -375,7 +376,8 @@
     technical content is actually sound.
   sources: [corpus-effective-reviews]
   moral: "A good story can still be wrong."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-019
   type: peer-review
@@ -396,7 +398,8 @@
     the original problem.
   sources: [corpus-effective-reviews]
   moral: "A conclusion should add up, not list again."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-020
   type: peer-review
@@ -415,4 +418,5 @@
     within the time agreed, and their comments to be constructive, honest and polite.
   sources: [icmje-peer-review]
   moral: "A late review holds up the author too."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -784,3 +784,137 @@
   moral: A tidy project is a checkable project.
   review: reviewed
   reviewed_by: MAH
+
+- id: design-039
+  type: study-design
+  style: assumption-check
+  prompt: >
+    A short note saying which program you ran is enough to reproduce a result later.
+  choices:
+    - text: "No. Record every step that produced the result, including each program's name and version and the parameters and inputs it used."
+      best: true
+    - text: "Yes, the program will do the same thing again."
+    - text: "Yes, as long as you also remember the main settings."
+    - text: "No, you need to save a screenshot of the output."
+  research_shows: >
+    Sandve and colleagues' first rule for reproducible research is to keep track of how
+    every result was produced: the whole sequence of steps, with the name and version of
+    each program and its parameters and inputs. They warn that notes kept by hand can easily
+    get out of sync with how the analysis was really done.
+  sources: [sandve-2013-reproducible]
+  moral: "Record the recipe, not just the dish."
+  review: draft
+
+- id: design-040
+  type: study-design
+  style: scene
+  prompt: >
+    Your analysis saves only one summary number for each experiment. A colleague asks
+    whether the summaries could be hiding something unusual in the individual measurements.
+  choices:
+    - text: "Set up the analysis to also save the detailed values behind each summary, so they can be inspected."
+      best: true
+    - text: "Tell them the summary is all that matters."
+    - text: "Rerun the analysis and hope the numbers come out the same."
+    - text: "Report the summaries with more decimal places."
+  research_shows: >
+    Sandve and colleagues' eighth rule is to generate hierarchical analysis output, with
+    layers of increasing detail that can be inspected. It is often useful to look at the
+    detailed values underlying the summaries, to check and fully understand the main result.
+  sources: [sandve-2013-reproducible]
+  moral: "Keep the layers under the summary."
+  review: draft
+
+- id: design-041
+  type: study-design
+  style: assumption-check
+  prompt: >
+    Data are best shared in the file format of whatever program was used to collect them.
+  choices:
+    - text: "Not if that format is closed or proprietary: convert the data to an open format such as CSV, JSON or HDF5, so anyone can read them."
+      best: true
+    - text: "Yes, that keeps the original exactly as it was."
+    - text: "Yes, anyone who needs the data can buy the same program."
+    - text: "No, data should only be shared as printed tables."
+  research_shows: >
+    Wilson and colleagues' good enough practices in scientific computing recommend
+    converting data from closed, proprietary formats to open, nonproprietary ones, such as
+    CSV, JSON, YAML, XML or HDF5.
+  sources: [wilson-2017-good-enough]
+  moral: "Share data in a format anyone can open."
+  review: draft
+
+- id: design-042
+  type: study-design
+  style: scene
+  prompt: >
+    Your analysis needs a standard statistical routine. You plan to write your own version
+    from scratch, since you know the formula.
+  choices:
+    - text: "First look for a well-maintained library that already does it, and test the library before relying on it."
+      best: true
+    - text: "Write your own; code you wrote yourself is always more trustworthy."
+    - text: "Copy a version from a forum post without checking it."
+    - text: "Skip the routine and estimate the result by eye."
+  research_shows: >
+    Wilson and colleagues recommend always searching for well-maintained software libraries
+    that do what you need before writing new code, and testing libraries before relying on
+    them.
+  sources: [wilson-2017-good-enough]
+  moral: "Reuse well, and check what you reuse."
+  review: draft
+
+- id: design-043
+  type: study-design
+  style: assumption-check
+  prompt: >
+    Others can't tell whether your analysis code runs unless they have your full dataset.
+  choices:
+    - text: "Not if you provide a small example or test dataset that anyone, including you, can run the code on."
+      best: true
+    - text: "Right, code can only be checked on the real data."
+    - text: "Right, so the code shouldn't be shared until the data can be."
+    - text: "No, they can tell just by reading the code."
+  research_shows: >
+    Wilson and colleagues recommend providing a simple example or test dataset that users,
+    including yourself, can run, to check that the code works.
+  sources: [wilson-2017-good-enough]
+  moral: "Ship a small example with the code."
+  review: draft
+
+- id: design-044
+  type: study-design
+  style: scene
+  prompt: >
+    You want other researchers to be able to find and cite the dataset behind your paper,
+    and plan to post it on your personal web page.
+  choices:
+    - text: "Submit it to a reputable repository that gives it a DOI, so others can access and cite it."
+      best: true
+    - text: "A personal web page is the best place for it."
+    - text: "Don't post it; email it to anyone who asks."
+    - text: "Put only the summary statistics in the paper."
+  research_shows: >
+    Wilson and colleagues recommend submitting data to a reputable DOI-issuing repository so
+    that others can access and cite it.
+  sources: [wilson-2017-good-enough]
+  moral: "Give your data a lasting address."
+  review: draft
+
+- id: design-045
+  type: study-design
+  style: assumption-check
+  prompt: >
+    On a shared project, it's best to save up a week of changes and share them all at once.
+  choices:
+    - text: "No. Keep changes small and share them often, so each one is easy for collaborators to follow."
+      best: true
+    - text: "Yes, fewer updates mean less confusion."
+    - text: "Yes, as long as you describe them all at the end."
+    - text: "No, share changes only when the project is finished."
+  research_shows: >
+    Among Wilson and colleagues' good enough practices for tracking changes are "keep
+    changes small" and "share changes frequently".
+  sources: [wilson-2017-good-enough]
+  moral: "Small changes, shared often."
+  review: draft

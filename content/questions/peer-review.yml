@@ -337,3 +337,82 @@
   moral: Tell the editor what could tilt your judgment.
   review: reviewed
   reviewed_by: MAH
+
+- id: rev-017
+  type: peer-review
+  style: assumption-check
+  prompt: >
+    "Good job" is a useful thing to write in the strengths part of a review.
+  choices:
+    - text: "Not on its own. Strengths should be specific, so the author knows what's working: for example, that the evaluation used several genuinely different cases."
+      best: true
+    - text: "Yes, encouragement is all a strengths section needs."
+    - text: "Yes, and the more often the better."
+    - text: "No, a review shouldn't mention strengths at all."
+  research_shows: >
+    The Corpus guide Effective Reviews lists vague praise or criticism, such as "good job"
+    and "needs work", as a common pitfall, and its checklist asks for strengths that are
+    specific, not generic praise.
+  sources: [corpus-effective-reviews]
+  moral: "Praise is feedback too; make it specific."
+  review: draft
+
+- id: rev-018
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A reviewer's comments on a draft are all about the paper's structure and story line.
+    None say whether its technical content is sound.
+  choices:
+    - text: "It never checks whether the technical content is correct; a review should cover the substance as well as the story."
+      best: true
+    - text: "Nothing: structure is what reviewers are for."
+    - text: "It should have been about grammar instead."
+    - text: "It should have ended with a score."
+  research_shows: >
+    Effective Reviews names two opposite pitfalls: reviewing only at the sentence level
+    while ignoring the story, and commenting only on structure while ignoring whether the
+    technical content is actually sound.
+  sources: [corpus-effective-reviews]
+  moral: "A good story can still be wrong."
+  review: draft
+
+- id: rev-019
+  type: peer-review
+  style: scene
+  prompt: >
+    Reviewing a draft, you notice that its conclusion just repeats the points made earlier,
+    one by one.
+  choices:
+    - text: "Suggest that the conclusion synthesize those points and tie them back to the original problem."
+      best: true
+    - text: "Say nothing; repetition reinforces the message."
+    - text: "Suggest deleting the conclusion."
+    - text: "Write \"weak conclusion\" and move on."
+  research_shows: >
+    The Effective Reviews rubric includes story integrity: does the piece have a real
+    beginning, middle and end, and does the conclusion synthesize the points rather than
+    just repeat them? Its worked example praises a conclusion that ties the result back to
+    the original problem.
+  sources: [corpus-effective-reviews]
+  moral: "A conclusion should add up, not list again."
+  review: draft
+
+- id: rev-020
+  type: peer-review
+  style: scene
+  prompt: >
+    You agreed to review a manuscript within three weeks, but a busy month means you
+    probably can't.
+  choices:
+    - text: "Tell the editor promptly, so they can extend the deadline or find another reviewer."
+      best: true
+    - text: "Send it in late without saying anything."
+    - text: "Write a quick review on time without reading carefully."
+    - text: "Pass the manuscript to a friend to review instead."
+  research_shows: >
+    ICMJE expects reviewers to respond promptly to requests to review and to submit reviews
+    within the time agreed, and their comments to be constructive, honest and polite.
+  sources: [icmje-peer-review]
+  moral: "A late review holds up the author too."
+  review: draft

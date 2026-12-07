@@ -420,3 +420,44 @@
   moral: "A late review holds up the author too."
   review: reviewed
   reviewed_by: MAH
+
+- id: rev-021
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing an observational study that reports only confounder-adjusted estimates
+    of its main result.
+  choices:
+    - text: "Ask the authors to give the unadjusted estimates too, with their precision, and to say which confounders were adjusted for and why."
+      best: true
+    - text: "Accept it: adjusted estimates are always better."
+    - text: "Ask them to remove the adjusted estimates."
+    - text: "Recommend rejection, since adjustment hides the truth."
+  research_shows: >
+    The STROBE checklist asks for unadjusted estimates and, if applicable,
+    confounder-adjusted estimates and their precision, such as a 95% confidence interval,
+    making clear which confounders were adjusted for and why.
+  sources: [strobe-2007]
+  moral: "Show the raw estimate beside the adjusted one."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-022
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing an observational study whose methods section never mentions bias.
+  choices:
+    - text: "Ask the authors to describe what they did to address potential sources of bias, and suggest where that would strengthen the paper."
+      best: true
+    - text: "Assume there was no bias, since none is mentioned."
+    - text: "Say nothing: bias is for the discussion section."
+    - text: "Recommend rejection without explanation."
+  research_shows: >
+    The STROBE checklist asks authors to describe any efforts to address potential sources
+    of bias in their methods, and to discuss sources of potential bias among the study's
+    limitations.
+  sources: [strobe-2007]
+  moral: "Silence about bias isn't the absence of bias."
+  review: reviewed
+  reviewed_by: MAH

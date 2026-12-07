@@ -444,3 +444,87 @@
   moral: "Technology spreads through people."
   review: reviewed
   reviewed_by: MAH
+
+- id: src-022
+  type: source-judgment
+  style: scene
+  prompt: >
+    A coworker says a popular laptop brand is unreliable, because hers and her brother's
+    both broke within a year.
+  choices:
+    - text: "Treat it as anecdotal evidence: two striking cases may be true, but they may not represent most laptops. Look for data on many machines."
+      best: true
+    - text: "Believe it: two failures in one family is strong evidence."
+    - text: "Believe it, since she has no reason to lie."
+    - text: "Dismiss it, because personal experience is always false."
+  research_shows: >
+    OpenIntro Statistics calls data collected in a haphazard fashion, from one or two cases,
+    anecdotal evidence. Such evidence may be true and verifiable, but it may only represent
+    extraordinary cases, which we tend to remember because they are striking. Instead, look
+    at a sample of many cases that represent the population.
+  sources: [openintro-stats]
+  moral: "Two stories aren't a sample."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-023
+  type: source-judgment
+  style: assumption-check
+  prompt: "Evidence that is true and can be checked can't be misleading."
+  choices:
+    - text: "It can be, if it comes from a few unusual cases: true examples may still not represent the population."
+      best: true
+    - text: "Right, true facts can't mislead."
+    - text: "Right, as long as more than one person reports it."
+    - text: "No, because true evidence is usually made up."
+  research_shows: >
+    OpenIntro Statistics warns that anecdotal evidence may be true and verifiable but may
+    only represent extraordinary cases. Unusual cases are the ones we tend to remember, so a
+    conclusion needs a sample of many cases that represent the population.
+  sources: [openintro-stats]
+  moral: "True isn't the same as typical."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-024
+  type: source-judgment
+  style: assumption-check
+  prompt: >
+    If half of a product's online reviews are negative, about half of its buyers must be
+    unhappy with it.
+  choices:
+    - text: "Not necessarily. Reviews come only from people who go out of their way to write one, and they may not represent all buyers."
+      best: true
+    - text: "Yes, reviews are a random sample of buyers."
+    - text: "Yes, as long as there are many reviews."
+    - text: "No, the true share of unhappy buyers is always higher."
+  research_shows: >
+    OpenIntro Statistics uses product ratings as an example: they are based only on people
+    who go out of their way to provide a rating. Its authors suspect people are more likely
+    to complain about a product that fell short than praise one that did what they expected,
+    so ratings may lean negative.
+  sources: [openintro-stats]
+  moral: "Who chose to answer shapes the answer."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: src-025
+  type: source-judgment
+  style: scene
+  prompt: >
+    You are reading an observational study that found a sweetener is safe. You can't find
+    anywhere in the paper who paid for the study.
+  choices:
+    - text: "Treat that as a gap in the report: reporting guidelines ask studies to name their funding and the funders' role."
+      best: true
+    - text: "It doesn't matter; funding never affects a study."
+    - text: "Assume the study had no funding."
+    - text: "Ignore it, since funding is the journal's business."
+  research_shows: >
+    The STROBE statement's checklist for reporting observational studies asks authors to
+    give the source of funding and the role of the funders for the present study, and for
+    any original study it builds on.
+  sources: [strobe-2007]
+  moral: "Know who paid, and what they did."
+  review: reviewed
+  reviewed_by: MAH

@@ -741,3 +741,70 @@
   moral: "Confidence isn't approval."
   review: reviewed
   reviewed_by: MAH
+
+- id: fair-036
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    Once people are randomly assigned to groups, there's no need to keep other conditions
+    the same across the groups.
+  choices:
+    - text: "No. Researchers also do their best to control other differences between the groups, such as how a treatment is taken."
+      best: true
+    - text: "Right, randomization takes care of everything."
+    - text: "Right, keeping conditions the same would bias the study."
+    - text: "No, but only in experiments on animals."
+  research_shows: >
+    OpenIntro Statistics lists controlling as a principle of experimental design, alongside
+    randomization: researchers assign treatments and do their best to control any other
+    differences in the groups. Its example asks every patient to take a pill with the same
+    glass of water, so water intake doesn't vary between groups.
+  sources: [openintro-stats]
+  moral: "Randomize what you can't control; control what you can."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-037
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    Giving a control group a fake treatment is pointless, since a fake treatment can't
+    change anything.
+  choices:
+    - text: "No. A placebo keeps patients from knowing their group, and placebos often produce a slight but real improvement of their own."
+      best: true
+    - text: "Right, it only wastes time and money."
+    - text: "Right, the control group should simply be told it gets nothing."
+    - text: "No, because a placebo works as well as the real treatment."
+  research_shows: >
+    OpenIntro Statistics explains that patients who know they are untreated may react
+    differently, an emotional effect that can bias a study. Giving the control group a fake
+    treatment, a placebo, keeps the study blind. A placebo often results in a slight but
+    real improvement, called the placebo effect.
+  sources: [openintro-stats]
+  moral: "Even a fake treatment has real effects."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-038
+  type: fair-studies
+  style: scene
+  prompt: >
+    A trial of a knee operation is considering giving its control group a sham surgery,
+    which carries some risk but no real treatment.
+  choices:
+    - text: "Weigh it honestly: a sham adds risk for volunteers, but without one, a costly treatment that does nothing might spread. Neither choice fully protects everyone."
+      best: true
+    - text: "Always use the sham: the science comes first."
+    - text: "Never use a sham: any added risk is unacceptable."
+    - text: "Use it, but don't tell the volunteers it might be a sham."
+  research_shows: >
+    OpenIntro Statistics discusses sham surgeries as placebos. A sham creates additional
+    risk, while withholding a treatment only maintains a person's risk. But without shams, a
+    costly treatment with no real effect might be promoted, diverting resources from
+    treatments known to help. It calls this a difficult situation where both volunteers and
+    future patients can't be perfectly protected.
+  sources: [openintro-stats]
+  moral: "Some ethics questions have costs on both sides."
+  review: reviewed
+  reviewed_by: MAH

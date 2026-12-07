@@ -448,3 +448,92 @@
   checked: 2026-12-01
   verified: yes
   notes: Do not use journal-based metrics such as the Journal Impact Factor as a surrogate for the quality of individual articles.
+
+# Approved 2026-12-07.
+- id: wame-ai-2023
+  kind: guideline
+  citation: >
+    Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. "Chatbots, Generative AI,
+    and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial
+    Intelligence in Relation to Scholarly Publications." World Association of Medical Editors,
+    revised May 31, 2023.
+  url: https://wame.org/page3.php?id=106
+  checked: 2026-12-07
+  verified: yes
+  notes: Chatbots can't be authors; disclose use (prompts, date, tool and version for analysis); authors answer for accuracy and plagiarism; editors and reviewers must not breach confidentiality.
+- id: nih-ai-peer-review-2023
+  kind: policy
+  citation: >
+    National Institutes of Health. "The Use of Generative Artificial Intelligence Technologies is
+    Prohibited for the NIH Peer Review Process." Notice NOT-OD-23-149, June 23, 2023.
+  url: https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html
+  checked: 2026-12-07
+  verified: yes
+  notes: NIH reviewers may not use generative AI to analyze or write critiques; uploading application content breaks confidentiality.
+- id: ec-ai-living-guidelines
+  kind: guideline
+  citation: >
+    European Commission, Directorate-General for Research and Innovation, ERA Forum. Living
+    Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.
+  url: https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en
+  checked: 2026-12-07
+  verified: yes
+  notes: Checked against a saved copy of the PDF. Researchers stay responsible; AI is not an author; disclose substantial use; protect unpublished and personal data; don't delegate judgment in review.
+- id: kapoor-narayanan-2023
+  kind: study
+  citation: >
+    Kapoor, S., and Narayanan, A. "Leakage and the reproducibility crisis in
+    machine-learning-based science." Patterns 4(9): 100804, 2023.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/
+  checked: 2026-12-07
+  verified: yes
+  notes: Eight types of data leakage; corrected civil war prediction models did no better than logistic regression.
+- id: makin-2019-mistakes
+  kind: study
+  citation: >
+    Makin, T. R., and Orban de Xivry, J.-J. "Ten common statistical mistakes to watch out for
+    when writing or reviewing a manuscript." eLife 8: e48175, 2019.
+  url: https://elifesciences.org/articles/48175
+  checked: 2026-12-07
+  verified: yes
+  notes: Checked against a saved copy of the PDF; the site blocks automated fetches.
+- id: bourne-korngreen-2006-reviewers
+  kind: guideline
+  citation: >
+    Bourne, P. E., and Korngreen, A. "Ten Simple Rules for Reviewers." PLoS Computational Biology
+    2(9): e110, 2006.
+  url: https://doi.org/10.1371/journal.pcbi.0020110
+  checked: 2026-12-07
+  verified: yes
+- id: penders-2018-referencing
+  kind: guideline
+  citation: >
+    Penders, B. "Ten simple rules for responsible referencing." PLoS Computational Biology 14(4):
+    e1006036, 2018.
+  url: https://doi.org/10.1371/journal.pcbi.1006036
+  checked: 2026-12-07
+  verified: yes
+- id: ioannidis-2005
+  kind: study
+  citation: >
+    Ioannidis, J. P. A. "Why Most Published Research Findings Are False." PLoS Medicine 2(8): e124,
+    2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.
+  url: https://doi.org/10.1371/journal.pmed.0020124
+  checked: 2026-12-07
+  verified: yes
+- id: kass-2016-statistics
+  kind: guideline
+  citation: >
+    Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. "Ten Simple Rules
+    for Effective Statistical Practice." PLoS Computational Biology 12(6): e1004961, 2016.
+  url: https://doi.org/10.1371/journal.pcbi.1004961
+  checked: 2026-12-07
+  verified: yes
+- id: weissgerber-2015-graphs
+  kind: study
+  citation: >
+    Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. "Beyond Bar and Line
+    Graphs: Time for a New Data Presentation Paradigm." PLoS Biology 13(4): e1002128, 2015.
+  url: https://doi.org/10.1371/journal.pbio.1002128
+  checked: 2026-12-07
+  verified: yes

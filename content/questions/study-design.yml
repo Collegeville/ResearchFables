@@ -1160,3 +1160,24 @@
   moral: "Report the checks, not just the answer."
   review: reviewed
   reviewed_by: MAH
+
+- id: design-057
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    A model is built to predict next year's events. Its test set includes data from years
+    before the data it was trained on.
+  choices:
+    - text: "That's temporal leakage: the model is trained on information from the future of its test cases, so its predictive performance is overstated."
+      best: true
+    - text: "Nothing: data from any year are equally useful."
+    - text: "Only that the test set should be smaller."
+    - text: "Only that the model should use more years."
+  research_shows: >
+    Kapoor and Narayanan describe temporal leakage: when a model predicts future outcomes,
+    the test set should contain no data from before the training set. Otherwise the model is
+    built with data "from the future" that it should not have had during training.
+  sources: [kapoor-narayanan-2023]
+  moral: "Predict forward, test forward."
+  review: reviewed
+  reviewed_by: MAH

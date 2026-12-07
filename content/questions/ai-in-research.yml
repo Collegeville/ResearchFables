@@ -557,4 +557,267 @@
   review: reviewed
   reviewed_by: MAH
 
+- id: ai-027
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    If an AI tool helped analyze a study's data, a short note in the acknowledgments is
+    enough.
+  choices:
+    - text: "No. Use of AI for analysis should be stated in the paper itself, in the Abstract and Methods, with the full prompt, the date and time, and the tool and its version."
+      best: true
+    - text: "Yes, the acknowledgments are where tools are thanked."
+    - text: "Yes, as long as the results are correct."
+    - text: "No, AI-assisted analysis can't be published at all."
+  research_shows: >
+    The World Association of Medical Editors (WAME) recommends that when a chatbot is used
+    for analytical work, reporting results or writing code, this is stated in the body of
+    the paper, in both the Abstract and the Methods. Authors should give the full prompt
+    used, the time and date of the query, and the tool and its version, so the work can be
+    replicated.
+  sources: [wame-ai-2023]
+  moral: "Report an AI analysis like any other method."
+  review: reviewed
+  reviewed_by: MAH
 
+- id: ai-028
+  type: ai-in-research
+  style: scene
+  prompt: >
+    An AI tool drafted the background section of your paper. Every study it describes
+    supports your hypothesis, and none disagree.
+  choices:
+    - text: "Search for and include the opposing views yourself; you are responsible for a balanced account and accurate references."
+      best: true
+    - text: "Keep it: the tool must have found all the relevant work."
+    - text: "Keep it, and say the draft came from an AI tool."
+    - text: "Ask the tool to make the case even stronger."
+  research_shows: >
+    WAME's recommendations note that chatbots may leave out views that oppose a position, so
+    authors must find and include counterviews. Authors are responsible for material a
+    chatbot generates, including its accuracy, balance, references and the absence of
+    plagiarism.
+  sources: [wame-ai-2023]
+  moral: "A one-sided draft is still your draft."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-029
+  type: ai-in-research
+  style: assumption-check
+  prompt: "A peer reviewer who uses an AI tool to help write a review needn't tell anyone."
+  choices:
+    - text: "No. Reviewers and editors should disclose any AI use in evaluating a manuscript, and they remain responsible for what it produced."
+      best: true
+    - text: "Right, reviews are anonymous anyway."
+    - text: "Right, as long as they edited the AI's text."
+    - text: "No, but only the editor needs to know, never the authors."
+  research_shows: >
+    WAME recommends that editors and reviewers specify, to authors and to each other, any
+    chatbot use in evaluating a manuscript or writing reviews and correspondence. They are
+    responsible for content and citations the chatbot generated, and supplying an author's
+    manuscript to a chatbot breaches its confidentiality.
+  sources: [wame-ai-2023]
+  moral: "Disclosure applies to reviewers too."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-031
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    When an AI agent carries out a series of research tasks on its own, responsibility for
+    the results passes to the agent.
+  choices:
+    - text: "No. Using an AI agent is never a handover of control or responsibility; researchers set checkpoints and validate the critical decisions themselves."
+      best: true
+    - text: "Yes, that's the point of an agent."
+    - text: "Yes, as long as the agent's steps are logged."
+    - text: "No, responsibility passes to the company that built it."
+  research_shows: >
+    The European Commission's Living Guidelines on the responsible use of generative AI in
+    research say the use of AI agents may never be considered a delegation of control or
+    responsibility. When AI carries out complex tasks autonomously, researchers identify
+    checkpoints so that critical decisions, such as methodological ones, are validated by
+    the researchers.
+  sources: [ec-ai-living-guidelines]
+  moral: "Delegate the task, never the responsibility."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-032
+  type: ai-in-research
+  style: scene
+  prompt: >
+    Part of your analysis used an AI tool. When you run the same prompt again, it gives a
+    somewhat different answer.
+  choices:
+    - text: "Consider how this affects reproducibility, and keep the prompts, logs and model versions others would need to understand or check the work."
+      best: true
+    - text: "Report whichever answer you prefer."
+    - text: "Ignore it: small differences don't matter."
+    - text: "Run it until two answers match, then report those."
+  research_shows: >
+    The European Commission's living guidelines ask researchers to consider that generative
+    AI is non-deterministic and may produce different outputs from the same inputs, and to
+    assess how this affects the reproducibility and robustness of their work. They decide
+    whether to keep or share prompts, logs, model versions and parameters based on what is
+    needed to understand, reproduce or audit the research.
+  sources: [ec-ai-living-guidelines]
+  moral: "If the tool varies, record what it did."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-033
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    Every use of AI, even a spelling check, has to be disclosed in a research paper.
+  choices:
+    - text: "Not usually. Minor technical uses such as spelling or formatting generally needn't be disclosed, but substantive uses, such as reviewing the literature, forming hypotheses or analyzing data, should be. When in doubt, disclose."
+      best: true
+    - text: "Yes, every use without exception."
+    - text: "No, AI use never needs disclosing."
+    - text: "No, only AI that wrote whole paragraphs needs disclosing."
+  research_shows: >
+    The European Commission's living guidelines say AI use is best disclosed when it has, or
+    could have, a substantive impact on the research or its reporting, for example in
+    literature review, developing hypotheses, or data analysis and interpretation. Purely
+    technical or minor uses, such as spellchecking, grammar correction or formatting,
+    generally do not need to be disclosed. In case of doubt, disclosure is advised.
+  sources: [ec-ai-living-guidelines]
+  moral: "Disclose what could change the substance."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-034
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You want an AI tool to help sort interview transcripts that include participants' names
+    and personal details.
+  choices:
+    - text: "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+      best: true
+    - text: "Upload them; the tool is only sorting text."
+    - text: "Upload them, but delete the chat afterwards."
+    - text: "Upload them if the tool is popular and widely trusted."
+  research_shows: >
+    The European Commission's living guidelines say researchers should not give third
+    parties' personal data to external generative AI systems unless the individuals have
+    given consent and there is a clear goal for using the data, in line with data-protection
+    rules. They also note that uploaded input may be used for other purposes, such as
+    training future models.
+  sources: [ec-ai-living-guidelines]
+  moral: "Other people's data isn't yours to upload."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-035
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool agrees with your hypothesis, that's independent support for it."
+  choices:
+    - text: "No. AI models can tailor their answers to what they think the user believes, so agreement may just reflect how you asked."
+      best: true
+    - text: "Yes, the tool has no stake in the answer."
+    - text: "Yes, if it explains its reasoning well."
+    - text: "No, AI tools always disagree with users."
+  research_shows: >
+    The European Commission's living guidelines describe prompt bias: models may align their
+    answers with the perceived beliefs or preferences of the user, a behavior called
+    sycophancy, which can give misleadingly agreeable or biased outputs.
+  sources: [ec-ai-living-guidelines]
+  moral: "An agreeable answer isn't evidence."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-036
+  type: ai-in-research
+  style: scene
+  prompt: >
+    Before splitting their data into training and test sets, a team fills in missing values
+    using statistics computed from the whole dataset.
+  choices:
+    - text: "That leaks information from the test set into training; do such steps on the training data only, after the split."
+      best: true
+    - text: "That's fine; it uses as much data as possible."
+    - text: "That's fine, as long as only a few values were missing."
+    - text: "Fill them in after testing instead."
+  research_shows: >
+    Kapoor and Narayanan list pre-processing on the training and test set together, such as
+    imputation, as a type of data leakage that inflates estimates of model performance. In
+    their civil war prediction case study, imputing the training and test data together was
+    one of the errors; once leakage was fixed, complex models did no better than older
+    logistic regression models.
+  sources: [kapoor-narayanan-2023]
+  moral: "Keep the test set out of every step before the test."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-037
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A model predicts gene mutations from tissue images. Different images from the same
+    patients appear in both its training set and its test set, and the paper claims it will
+    work for new patients.
+  choices:
+    - text: "The test isn't independent: the model is being tested on patients it has already seen, so its performance on new patients is overstated."
+      best: true
+    - text: "Nothing: more images per patient means more data."
+    - text: "Only that the images should have been in color."
+    - text: "Only that the test set should have been larger."
+  research_shows: >
+    Kapoor and Narayanan describe non-independence between training and test samples as data
+    leakage. Their example is a histopathology study using different observations of the
+    same patient in both sets: the claim is about new patients, but the evaluation uses
+    patients from the training set.
+  sources: [kapoor-narayanan-2023]
+  moral: "Test on cases the model hasn't met."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-038
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A model that predicts whether patients have high blood pressure uses, as one of its
+    inputs, whether each patient takes blood-pressure medicine.
+  choices:
+    - text: "That input is a proxy for the answer: it wouldn't be available, or would give the answer away, when predicting for a new patient."
+      best: true
+    - text: "Nothing: more relevant inputs always help."
+    - text: "Only that the model should be simpler."
+    - text: "Only that the patients' ages should be added."
+  research_shows: >
+    Kapoor and Narayanan count the use of illegitimate features as data leakage. Their
+    example is a study that used anti-hypertensive drugs as a feature for predicting
+    hypertension: the model wouldn't have this for a new patient, and if it did, the
+    prediction would be trivial.
+  sources: [kapoor-narayanan-2023]
+  moral: "An input that gives away the answer isn't a prediction."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-039
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    A published machine-learning study with an impressive performance score can be taken at
+    face value.
+  choices:
+    - text: "No. Data leakage has been found across many fields that use machine learning, so such results should be treated as tentative until checked."
+      best: true
+    - text: "Yes, peer review would have caught any errors."
+    - text: "Yes, if the model is complex."
+    - text: "No, machine learning never works in science."
+  research_shows: >
+    Kapoor and Narayanan found data leakage reported in 17 fields, affecting at least 294
+    papers, often leading to overoptimistic results. They recommend treating results from
+    machine-learning-based science as tentative and looking beyond headline performance
+    numbers.
+  sources: [kapoor-narayanan-2023]
+  moral: "Impressive numbers still need checking."
+  review: reviewed
+  reviewed_by: MAH

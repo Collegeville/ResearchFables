@@ -461,3 +461,155 @@
   moral: "Silence about bias isn't the absence of bias."
   review: reviewed
   reviewed_by: MAH
+
+- id: rev-023
+  type: peer-review
+  style: scene
+  prompt: >
+    A journal invites you to review a paper within two weeks. You already know you won't
+    have time until next month.
+  choices:
+    - text: "Decline, or tell the editor when you could do it; don't accept a review you can't finish on time."
+      best: true
+    - text: "Accept, and send it whenever you can."
+    - text: "Accept, and skim it quickly to meet the deadline."
+    - text: "Ignore the invitation."
+  research_shows: >
+    Bourne and Korngreen's first rule for reviewers is not to accept a review assignment
+    unless you can do it in the requested time: learn to say no. Late reviews are not fair
+    to the authors or to the journal staff.
+  sources: [bourne-korngreen-2006-reviewers]
+  moral: "Saying no on time beats saying yes late."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-024
+  type: peer-review
+  style: assumption-check
+  prompt: >
+    A reviewer should avoid making a clear recommendation, and leave the decision entirely
+    to the editor.
+  choices:
+    - text: "No. Reviewers should be decisive and give a clear recommendation; sitting on the fence prolongs the process."
+      best: true
+    - text: "Right, recommending is the editor's job."
+    - text: "Right, unless the paper is excellent."
+    - text: "No, reviewers should make the final decision."
+  research_shows: >
+    Bourne and Korngreen advise reviewers to write clearly, succinctly and in a neutral
+    tone, but to be decisive: provide a rating, because fence-sitting prolongs the process
+    unnecessarily.
+  sources: [bourne-korngreen-2006-reviewers]
+  moral: "A clear recommendation helps everyone move on."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-025
+  type: peer-review
+  style: scene
+  prompt: >
+    While reviewing, you want to give the editor your overall view of the paper's importance
+    in a few sentences.
+  choices:
+    - text: "Use the journal's confidential comments to the editor, which the authors don't see."
+      best: true
+    - text: "Put it in a separate email to the authors."
+    - text: "Leave it out; editors only want comments for authors."
+    - text: "Post it publicly once the review is done."
+  research_shows: >
+    Bourne and Korngreen's tenth rule is to make use of the comments to editors, a chance to
+    give your opinion or personal perspective on the paper in a few clear sentences. These
+    comments are not seen by the authors.
+  sources: [bourne-korngreen-2006-reviewers]
+  moral: "Some comments are for the editor alone."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-026
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A paper you are reviewing tests a training program by measuring the same participants
+    before and after training. It has no control group, and concludes that the training
+    caused the improvement.
+  choices:
+    - text: "Without a control group, the improvement could come from practice, familiarity with the test or time passing; ask for a control, or for the conclusion to be presented as tentative."
+      best: true
+    - text: "Nothing: the before and after scores speak for themselves."
+    - text: "Only that the training should have lasted longer."
+    - text: "Only that more measurements should have been taken."
+  research_shows: >
+    Makin and Orban de Xivry list the lack of an adequate control condition among ten common
+    statistical mistakes. Outcomes can change between measurements because participants or
+    experimenters get used to the setting, or with the passage of time. Reviewers should
+    request controls whenever a variable is compared over time.
+  sources: [makin-2019-mistakes]
+  moral: "Before and after isn't a comparison without a control."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-027
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A paper finds a significant effect of an intervention in one group and a non-significant
+    effect in another, and concludes that the intervention works better in the first group.
+  choices:
+    - text: "It never compares the two effects directly; a difference between groups needs its own statistical test."
+      best: true
+    - text: "Nothing: significant beats non-significant."
+    - text: "Only that it should have used a stricter threshold."
+    - text: "Only that both groups should have been significant."
+  research_shows: >
+    Makin and Orban de Xivry describe this as a very common but incorrect inference. One
+    significant and one non-significant result don't show the effects differ; the two groups
+    may not differ at all. Only a direct statistical comparison of the two effects can show
+    that.
+  sources: [makin-2019-mistakes]
+  moral: "To claim a difference, test the difference."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-028
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing a paper that reports a strong correlation between two measures but
+    shows no scatterplot.
+  choices:
+    - text: "Ask for a scatterplot, since a single outlier or pooled subgroups can produce a correlation that isn't really there."
+      best: true
+    - text: "Accept it: the correlation coefficient says it all."
+    - text: "Ask only for more decimal places."
+    - text: "Recommend rejection: correlations are never meaningful."
+  research_shows: >
+    Makin and Orban de Xivry note that spurious correlations most often come from outliers,
+    or from pooling groups that differ on both measures. Reviewers should pay particular
+    attention to correlations reported without a scatterplot, and check the justification
+    for any discarded data points.
+  sources: [makin-2019-mistakes]
+  moral: "Ask to see the points behind the number."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-029
+  type: peer-review
+  style: assumption-check
+  prompt: >
+    A reviewer may let an AI tool judge a paper's scientific merit, as long as they read the
+    result before submitting it.
+  choices:
+    - text: "No. Judging scientific quality and merit shouldn't be delegated to an AI tool; the reviewer stays fully accountable for every assessment."
+      best: true
+    - text: "Yes, reading it is enough oversight."
+    - text: "Yes, if the journal doesn't forbid it."
+    - text: "No, reviewers may not use computers at all."
+  research_shows: >
+    The European Commission's living guidelines ask evaluators, peer reviewers and editors
+    to ensure that the judgment of scientific quality and merit is not delegated to an AI
+    tool, and to remain fully accountable for all assessments and decisions. They should
+    also follow any journal or funder rules restricting AI use.
+  sources: [ec-ai-living-guidelines]
+  moral: "The judgment is the reviewer's job."
+  review: reviewed
+  reviewed_by: MAH

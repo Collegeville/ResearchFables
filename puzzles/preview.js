@@ -8830,6 +8830,975 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0071",
+   "serial": 71,
+   "date": "2027-02-08",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0071a",
+     "qid": "stat-052",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A model that correctly classifies 95% of patients must be a good model.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, accuracy can never be above 90%.",
+      "Yes, 95% is an excellent score.",
+      "Not necessarily. If only 5% of patients have the condition, a model that always says \"healthy\" is also right 95% of the time.",
+      "Yes, as long as the test set was large."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan note that using accuracy to evaluate a model on a heavily imbalanced dataset gives overoptimistic results, because the model can score highly by always predicting the majority class. The metric has to fit the scientific question.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "Accuracy depends on what the easy answer is.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0071b",
+     "qid": "design-057",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "A model is built to predict next year's events. Its test set includes data from years before the data it was trained on.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "That's temporal leakage: the model is trained on information from the future of its test cases, so its predictive performance is overstated.",
+      "Nothing: data from any year are equally useful.",
+      "Only that the model should use more years.",
+      "Only that the test set should be smaller."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan describe temporal leakage: when a model predicts future outcomes, the test set should contain no data from before the training set. Otherwise the model is built with data \"from the future\" that it should not have had during training.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "Predict forward, test forward.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0071c",
+     "qid": "src-026",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "It's fine to cite a paper you know only from its abstract, if it has been cited many times.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, a well-cited paper must be reliable.",
+      "Yes, abstracts contain everything important.",
+      "No, highly cited papers shouldn't be cited at all.",
+      "No. Read a paper in full before citing it; that's the only way to know it supports your claim, and citation counts don't reliably show quality."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Penders's \"Ten simple rules for responsible referencing\" includes reading the publications you cite: the only way to tell whether a source's content supports your claim is to read it in full. Citation rates do not reliably indicate the quality of research.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "Read it before you lean on it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0071d",
+     "qid": "ai-027",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If an AI tool helped analyze a study's data, a short note in the acknowledgments is enough.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as the results are correct.",
+      "Yes, the acknowledgments are where tools are thanked.",
+      "No, AI-assisted analysis can't be published at all.",
+      "No. Use of AI for analysis should be stated in the paper itself, in the Abstract and Methods, with the full prompt, the date and time, and the tool and its version."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The World Association of Medical Editors (WAME) recommends that when a chatbot is used for analytical work, reporting results or writing code, this is stated in the body of the paper, in both the Abstract and the Methods. Authors should give the full prompt used, the time and date of the query, and the tool and its version, so the work can be replicated.",
+     "sources": [
+      {
+       "id": "wame-ai-2023",
+       "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+       "url": "https://wame.org/page3.php?id=106"
+      }
+     ],
+     "moral": "Report an AI analysis like any other method.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0072",
+   "serial": 72,
+   "date": "2027-02-09",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0072a",
+     "qid": "rev-023",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "A journal invites you to review a paper within two weeks. You already know you won't have time until next month.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept, and send it whenever you can.",
+      "Ignore the invitation.",
+      "Accept, and skim it quickly to meet the deadline.",
+      "Decline, or tell the editor when you could do it; don't accept a review you can't finish on time."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Bourne and Korngreen's first rule for reviewers is not to accept a review assignment unless you can do it in the requested time: learn to say no. Late reviews are not fair to the authors or to the journal staff.",
+     "sources": [
+      {
+       "id": "bourne-korngreen-2006-reviewers",
+       "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+       "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+      }
+     ],
+     "moral": "Saying no on time beats saying yes late.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0072b",
+     "qid": "stat-053",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A study measures 10 participants before and after an intervention, then analyzes all 20 measurements as if they were 20 independent people.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Each participant's two measurements aren't independent; treating them as 20 inflates the sample and makes a significant result too easy to get.",
+      "Nothing: 20 measurements are 20 data points.",
+      "Only that 10 participants is too many.",
+      "Only that it should have measured them three times."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry call this inflating the units of analysis. The experimental unit is the smallest observation that can be independently assigned, here the participant, not each measurement. Counting dependent measurements separately raises the degrees of freedom and makes results look significant when the evidence is insufficient.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Count the independent units, not the measurements.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0072c",
+     "qid": "src-027",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "spot-the-flaw",
+     "label": "Source Judgment",
+     "lead": "The study",
+     "prompt": "A paper reports a new finding. It cites an earlier study only for a minor detail of its method, although that earlier study reported the same main finding.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Only that the earlier study is too old to cite.",
+      "The citation hides the earlier study's key contribution, making the new paper look more original than it is.",
+      "Only that the citation should be in a footnote.",
+      "Nothing: the earlier study is cited."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Penders calls this a \"Trojan citation\": citing a paper with similar findings only for a minor point, which conceals its main contribution. Citing a source in line with its content means more than merely including it.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "Credit what a source actually found.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0073",
+   "serial": 73,
+   "date": "2027-02-10",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0073a",
+     "qid": "ai-028",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "An AI tool drafted the background section of your paper. Every study it describes supports your hypothesis, and none disagree.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Keep it, and say the draft came from an AI tool.",
+      "Keep it: the tool must have found all the relevant work.",
+      "Search for and include the opposing views yourself; you are responsible for a balanced account and accurate references.",
+      "Ask the tool to make the case even stronger."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "WAME's recommendations note that chatbots may leave out views that oppose a position, so authors must find and include counterviews. Authors are responsible for material a chatbot generates, including its accuracy, balance, references and the absence of plagiarism.",
+     "sources": [
+      {
+       "id": "wame-ai-2023",
+       "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+       "url": "https://wame.org/page3.php?id=106"
+      }
+     ],
+     "moral": "A one-sided draft is still your draft.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0073b",
+     "qid": "rev-024",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "A reviewer should avoid making a clear recommendation, and leave the decision entirely to the editor.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, reviewers should make the final decision.",
+      "Right, recommending is the editor's job.",
+      "No. Reviewers should be decisive and give a clear recommendation; sitting on the fence prolongs the process.",
+      "Right, unless the paper is excellent."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Bourne and Korngreen advise reviewers to write clearly, succinctly and in a neutral tone, but to be decisive: provide a rating, because fence-sitting prolongs the process unnecessarily.",
+     "sources": [
+      {
+       "id": "bourne-korngreen-2006-reviewers",
+       "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+       "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+      }
+     ],
+     "moral": "A clear recommendation helps everyone move on.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0073c",
+     "qid": "stat-054",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "Researchers pick out the brain regions that responded most strongly in their data, then use the same data to show that those regions respond strongly.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: the strongest regions are the interesting ones.",
+      "This is circular analysis: the selection uses the noise in the data, so testing on the same data inflates the result. Select with one dataset and test with another.",
+      "Only that they should have picked more regions.",
+      "Only that the result needs a smaller p-value."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry describe circular analysis, or double dipping, as using the same data first to select what to test and then to test it. It recruits noise to inflate the statistical result. The fix is to define criteria in advance, or to use a different dataset, or part of the dataset, for selecting and for testing.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Don't grade your own selection with the same data.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0074",
+   "serial": 74,
+   "date": "2027-02-11",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0074a",
+     "qid": "src-028",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "A citation is just a neutral pointer to a source; the words around it don't matter.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. The words around a citation, such as \"suggests\" or \"established\", tell readers how strong the cited work is, so they should be chosen honestly.",
+      "Right, only the reference list matters.",
+      "No, citations should never have words around them.",
+      "Right, readers can check the source themselves."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Penders argues for citing transparently, not neutrally: citations should convey judgments of value or relevance, and word choices such as \"suggest\" versus \"establish\" can inflate or deflate a source's contribution. He also notes that a citation is not a neutral line between two publications; its meaning depends on how it is framed.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "How you cite says how much it counts.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0074b",
+     "qid": "ai-029",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "A peer reviewer who uses an AI tool to help write a review needn't tell anyone.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Right, as long as they edited the AI's text.",
+      "No, but only the editor needs to know, never the authors.",
+      "No. Reviewers and editors should disclose any AI use in evaluating a manuscript, and they remain responsible for what it produced.",
+      "Right, reviews are anonymous anyway."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "WAME recommends that editors and reviewers specify, to authors and to each other, any chatbot use in evaluating a manuscript or writing reviews and correspondence. They are responsible for content and citations the chatbot generated, and supplying an author's manuscript to a chatbot breaches its confidentiality.",
+     "sources": [
+      {
+       "id": "wame-ai-2023",
+       "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+       "url": "https://wame.org/page3.php?id=106"
+      }
+     ],
+     "moral": "Disclosure applies to reviewers too.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0074c",
+     "qid": "rev-025",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "While reviewing, you want to give the editor your overall view of the paper's importance in a few sentences.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Leave it out; editors only want comments for authors.",
+      "Put it in a separate email to the authors.",
+      "Post it publicly once the review is done.",
+      "Use the journal's confidential comments to the editor, which the authors don't see."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Bourne and Korngreen's tenth rule is to make use of the comments to editors, a chance to give your opinion or personal perspective on the paper in a few clear sentences. These comments are not seen by the authors.",
+     "sources": [
+      {
+       "id": "bourne-korngreen-2006-reviewers",
+       "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+       "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+      }
+     ],
+     "moral": "Some comments are for the editor alone.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0075",
+   "serial": 75,
+   "date": "2027-02-12",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0075a",
+     "qid": "stat-055",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "In exploratory work, it's fine to test many variables and report whichever come out significant, without correcting for the number of tests.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, exploratory analysis is never allowed.",
+      "Right, as long as the significant results are interesting.",
+      "Right, corrections are only for confirmatory studies.",
+      "No. Exploration is fine if it's acknowledged, but every measured variable should be disclosed and multiple comparisons corrected for, since many tests make false positives likely."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry explain that the more tests are run, the more likely a false positive becomes. In a well-known example, uncorrected brain-imaging analysis found \"active\" regions in a dead salmon; standard corrections removed them. They say exploratory testing can be appropriate but should be acknowledged, with all measured variables disclosed and multiple comparisons properly corrected.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Many tests, many false alarms.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0075b",
+     "qid": "src-029",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A paper says its topic \"has been studied extensively\", and cites three references. Another paper calls the same topic understudied, citing the same three as rare exceptions.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Assume one of the papers must be dishonest.",
+      "Read citations as rhetorical choices: the same references can be framed to support different stories, so check what the sources actually show.",
+      "Trust the paper with more confident wording.",
+      "Ignore the citations and trust the abstracts."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Penders advises readers to evaluate citations in their rhetorical context, since rhetorical strategies serve to persuade. His example is close to this one: three references can show a field is well studied, or that it is understudied apart from three exceptions.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "Citations are arguments, not just addresses.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0075c",
+     "qid": "ai-031",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "When an AI agent carries out a series of research tasks on its own, responsibility for the results passes to the agent.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as the agent's steps are logged.",
+      "Yes, that's the point of an agent.",
+      "No, responsibility passes to the company that built it.",
+      "No. Using an AI agent is never a handover of control or responsibility; researchers set checkpoints and validate the critical decisions themselves."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's Living Guidelines on the responsible use of generative AI in research say the use of AI agents may never be considered a delegation of control or responsibility. When AI carries out complex tasks autonomously, researchers identify checkpoints so that critical decisions, such as methodological ones, are validated by the researchers.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "Delegate the task, never the responsibility.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0075d",
+     "qid": "rev-026",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A paper you are reviewing tests a training program by measuring the same participants before and after training. It has no control group, and concludes that the training caused the improvement.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: the before and after scores speak for themselves.",
+      "Only that more measurements should have been taken.",
+      "Without a control group, the improvement could come from practice, familiarity with the test or time passing; ask for a control, or for the conclusion to be presented as tentative.",
+      "Only that the training should have lasted longer."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry list the lack of an adequate control condition among ten common statistical mistakes. Outcomes can change between measurements because participants or experimenters get used to the setting, or with the passage of time. Reviewers should request controls whenever a variable is compared over time.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Before and after isn't a comparison without a control.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0076",
+   "serial": 76,
+   "date": "2027-02-13",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0076a",
+     "qid": "stat-056",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "A study of 12 people finds a very large correlation. The authors argue it must be real, because an effect that big couldn't happen by chance.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept it if the p-value is under 0.05.",
+      "Be skeptical: with small samples, chance results tend to be large, so a big effect from a few people needs replication or a planned power analysis.",
+      "Accept it: big effects are always real.",
+      "Reject it: small studies are always wrong."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry explain that small samples can only detect large effects and tend to overestimate effect sizes. False-positive correlations from small samples are large, which feeds the fallacy that an effect so big must be true. They suggest asking for an a priori power analysis or a replication, and flagging extraordinary claims based on few participants.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Small samples exaggerate.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0076b",
+     "qid": "src-030",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Citing your own earlier papers as often as possible is good practice.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, you should never cite your own work.",
+      "Yes, it builds your citation count.",
+      "No. Cite your own work when it is relevant, but excessive self-citation can suggest a body of work sliced into too many small papers.",
+      "Yes, nobody knows your work better than you."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Penders says to cite yourself when required, to show how your work has advanced step by step, but notes that excessive self-citation can suggest \"salami slicing\". Among his sub-rules for choosing references is to give self-citations lower priority.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "Cite yourself when it helps the reader.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0076c",
+     "qid": "ai-032",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "Part of your analysis used an AI tool. When you run the same prompt again, it gives a somewhat different answer.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Consider how this affects reproducibility, and keep the prompts, logs and model versions others would need to understand or check the work.",
+      "Ignore it: small differences don't matter.",
+      "Run it until two answers match, then report those.",
+      "Report whichever answer you prefer."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines ask researchers to consider that generative AI is non-deterministic and may produce different outputs from the same inputs, and to assess how this affects the reproducibility and robustness of their work. They decide whether to keep or share prompts, logs, model versions and parameters based on what is needed to understand, reproduce or audit the research.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "If the tool varies, record what it did.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0076d",
+     "qid": "rev-027",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A paper finds a significant effect of an intervention in one group and a non-significant effect in another, and concludes that the intervention works better in the first group.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: significant beats non-significant.",
+      "It never compares the two effects directly; a difference between groups needs its own statistical test.",
+      "Only that it should have used a stricter threshold.",
+      "Only that both groups should have been significant."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry describe this as a very common but incorrect inference. One significant and one non-significant result don't show the effects differ; the two groups may not differ at all. Only a direct statistical comparison of the two effects can show that.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "To claim a difference, test the difference.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0077",
+   "serial": 77,
+   "date": "2027-02-14",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0077a",
+     "qid": "ai-033",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "Every use of AI, even a spelling check, has to be disclosed in a research paper.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, every use without exception.",
+      "No, AI use never needs disclosing.",
+      "No, only AI that wrote whole paragraphs needs disclosing.",
+      "Not usually. Minor technical uses such as spelling or formatting generally needn't be disclosed, but substantive uses, such as reviewing the literature, forming hypotheses or analyzing data, should be. When in doubt, disclose."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines say AI use is best disclosed when it has, or could have, a substantive impact on the research or its reporting, for example in literature review, developing hypotheses, or data analysis and interpretation. Purely technical or minor uses, such as spellchecking, grammar correction or formatting, generally do not need to be disclosed. In case of doubt, disclosure is advised.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "Disclose what could change the substance.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0077b",
+     "qid": "rev-028",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing a paper that reports a strong correlation between two measures but shows no scatterplot.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask for a scatterplot, since a single outlier or pooled subgroups can produce a correlation that isn't really there.",
+      "Accept it: the correlation coefficient says it all.",
+      "Recommend rejection: correlations are never meaningful.",
+      "Ask only for more decimal places."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry note that spurious correlations most often come from outliers, or from pooling groups that differ on both measures. Reviewers should pay particular attention to correlations reported without a scatterplot, and check the justification for any discarded data points.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Ask to see the points behind the number.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0077c",
+     "qid": "ai-034",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "You want an AI tool to help sort interview transcripts that include participants' names and personal details.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Upload them if the tool is popular and widely trusted.",
+      "Upload them; the tool is only sorting text.",
+      "Upload them, but delete the chat afterwards.",
+      "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines say researchers should not give third parties' personal data to external generative AI systems unless the individuals have given consent and there is a clear goal for using the data, in line with data-protection rules. They also note that uploaded input may be used for other purposes, such as training future models.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "Other people's data isn't yours to upload.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0078",
+   "serial": 78,
+   "date": "2027-02-15",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0078a",
+     "qid": "rev-029",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "A reviewer may let an AI tool judge a paper's scientific merit, as long as they read the result before submitting it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, reviewers may not use computers at all.",
+      "Yes, if the journal doesn't forbid it.",
+      "No. Judging scientific quality and merit shouldn't be delegated to an AI tool; the reviewer stays fully accountable for every assessment.",
+      "Yes, reading it is enough oversight."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines ask evaluators, peer reviewers and editors to ensure that the judgment of scientific quality and merit is not delegated to an AI tool, and to remain fully accountable for all assessments and decisions. They should also follow any journal or funder rules restricting AI use.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "The judgment is the reviewer's job.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0078b",
+     "qid": "ai-035",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "If an AI tool agrees with your hypothesis, that's independent support for it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, the tool has no stake in the answer.",
+      "Yes, if it explains its reasoning well.",
+      "No. AI models can tailor their answers to what they think the user believes, so agreement may just reflect how you asked.",
+      "No, AI tools always disagree with users."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines describe prompt bias: models may align their answers with the perceived beliefs or preferences of the user, a behavior called sycophancy, which can give misleadingly agreeable or biased outputs.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "An agreeable answer isn't evidence.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0078c",
+     "qid": "ai-036",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "Before splitting their data into training and test sets, a team fills in missing values using statistics computed from the whole dataset.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "That leaks information from the test set into training; do such steps on the training data only, after the split.",
+      "That's fine; it uses as much data as possible.",
+      "That's fine, as long as only a few values were missing.",
+      "Fill them in after testing instead."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan list pre-processing on the training and test set together, such as imputation, as a type of data leakage that inflates estimates of model performance. In their civil war prediction case study, imputing the training and test data together was one of the errors; once leakage was fixed, complex models did no better than older logistic regression models.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "Keep the test set out of every step before the test.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0079",
+   "serial": 79,
+   "date": "2027-02-16",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0079a",
+     "qid": "ai-037",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A model predicts gene mutations from tissue images. Different images from the same patients appear in both its training set and its test set, and the paper claims it will work for new patients.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The test isn't independent: the model is being tested on patients it has already seen, so its performance on new patients is overstated.",
+      "Only that the test set should have been larger.",
+      "Only that the images should have been in color.",
+      "Nothing: more images per patient means more data."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan describe non-independence between training and test samples as data leakage. Their example is a histopathology study using different observations of the same patient in both sets: the claim is about new patients, but the evaluation uses patients from the training set.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "Test on cases the model hasn't met.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0079b",
+     "qid": "ai-038",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A model that predicts whether patients have high blood pressure uses, as one of its inputs, whether each patient takes blood-pressure medicine.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Only that the patients' ages should be added.",
+      "Nothing: more relevant inputs always help.",
+      "That input is a proxy for the answer: it wouldn't be available, or would give the answer away, when predicting for a new patient.",
+      "Only that the model should be simpler."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan count the use of illegitimate features as data leakage. Their example is a study that used anti-hypertensive drugs as a feature for predicting hypertension: the model wouldn't have this for a new patient, and if it did, the prediction would be trivial.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "An input that gives away the answer isn't a prediction.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0079c",
+     "qid": "ai-039",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "assumption-check",
+     "label": "AI in Research",
+     "lead": "Common belief",
+     "prompt": "A published machine-learning study with an impressive performance score can be taken at face value.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, peer review would have caught any errors.",
+      "No. Data leakage has been found across many fields that use machine learning, so such results should be treated as tentative until checked.",
+      "Yes, if the model is complex.",
+      "No, machine learning never works in science."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kapoor and Narayanan found data leakage reported in 17 fields, affecting at least 294 papers, often leading to overoptimistic results. They recommend treating results from machine-learning-based science as tentative and looking beyond headline performance numbers.",
+     "sources": [
+      {
+       "id": "kapoor-narayanan-2023",
+       "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+      }
+     ],
+     "moral": "Impressive numbers still need checking.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -18131,6 +19100,1026 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One study is part of a conversation.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-027",
+   "serial": 259,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-027",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "If an AI tool helped analyze a study's data, a short note in the acknowledgments is enough.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as the results are correct.",
+    "Yes, the acknowledgments are where tools are thanked.",
+    "No, AI-assisted analysis can't be published at all.",
+    "No. Use of AI for analysis should be stated in the paper itself, in the Abstract and Methods, with the full prompt, the date and time, and the tool and its version."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The World Association of Medical Editors (WAME) recommends that when a chatbot is used for analytical work, reporting results or writing code, this is stated in the body of the paper, in both the Abstract and the Methods. Authors should give the full prompt used, the time and date of the query, and the tool and its version, so the work can be replicated.",
+   "sources": [
+    {
+     "id": "wame-ai-2023",
+     "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+     "url": "https://wame.org/page3.php?id=106"
+    }
+   ],
+   "moral": "Report an AI analysis like any other method.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-028",
+   "serial": 260,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-028",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "An AI tool drafted the background section of your paper. Every study it describes supports your hypothesis, and none disagree.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Keep it, and say the draft came from an AI tool.",
+    "Keep it: the tool must have found all the relevant work.",
+    "Search for and include the opposing views yourself; you are responsible for a balanced account and accurate references.",
+    "Ask the tool to make the case even stronger."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "WAME's recommendations note that chatbots may leave out views that oppose a position, so authors must find and include counterviews. Authors are responsible for material a chatbot generates, including its accuracy, balance, references and the absence of plagiarism.",
+   "sources": [
+    {
+     "id": "wame-ai-2023",
+     "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+     "url": "https://wame.org/page3.php?id=106"
+    }
+   ],
+   "moral": "A one-sided draft is still your draft.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-029",
+   "serial": 261,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-029",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "A peer reviewer who uses an AI tool to help write a review needn't tell anyone.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Right, as long as they edited the AI's text.",
+    "No, but only the editor needs to know, never the authors.",
+    "No. Reviewers and editors should disclose any AI use in evaluating a manuscript, and they remain responsible for what it produced.",
+    "Right, reviews are anonymous anyway."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "WAME recommends that editors and reviewers specify, to authors and to each other, any chatbot use in evaluating a manuscript or writing reviews and correspondence. They are responsible for content and citations the chatbot generated, and supplying an author's manuscript to a chatbot breaches its confidentiality.",
+   "sources": [
+    {
+     "id": "wame-ai-2023",
+     "citation": "Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. \"Chatbots, Generative AI, and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.\" World Association of Medical Editors, revised May 31, 2023.",
+     "url": "https://wame.org/page3.php?id=106"
+    }
+   ],
+   "moral": "Disclosure applies to reviewers too.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-031",
+   "serial": 262,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-031",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "When an AI agent carries out a series of research tasks on its own, responsibility for the results passes to the agent.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as the agent's steps are logged.",
+    "Yes, that's the point of an agent.",
+    "No, responsibility passes to the company that built it.",
+    "No. Using an AI agent is never a handover of control or responsibility; researchers set checkpoints and validate the critical decisions themselves."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's Living Guidelines on the responsible use of generative AI in research say the use of AI agents may never be considered a delegation of control or responsibility. When AI carries out complex tasks autonomously, researchers identify checkpoints so that critical decisions, such as methodological ones, are validated by the researchers.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "Delegate the task, never the responsibility.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-032",
+   "serial": 263,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-032",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "Part of your analysis used an AI tool. When you run the same prompt again, it gives a somewhat different answer.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Consider how this affects reproducibility, and keep the prompts, logs and model versions others would need to understand or check the work.",
+    "Ignore it: small differences don't matter.",
+    "Run it until two answers match, then report those.",
+    "Report whichever answer you prefer."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's living guidelines ask researchers to consider that generative AI is non-deterministic and may produce different outputs from the same inputs, and to assess how this affects the reproducibility and robustness of their work. They decide whether to keep or share prompts, logs, model versions and parameters based on what is needed to understand, reproduce or audit the research.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "If the tool varies, record what it did.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-033",
+   "serial": 264,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-033",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "Every use of AI, even a spelling check, has to be disclosed in a research paper.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, every use without exception.",
+    "No, AI use never needs disclosing.",
+    "No, only AI that wrote whole paragraphs needs disclosing.",
+    "Not usually. Minor technical uses such as spelling or formatting generally needn't be disclosed, but substantive uses, such as reviewing the literature, forming hypotheses or analyzing data, should be. When in doubt, disclose."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's living guidelines say AI use is best disclosed when it has, or could have, a substantive impact on the research or its reporting, for example in literature review, developing hypotheses, or data analysis and interpretation. Purely technical or minor uses, such as spellchecking, grammar correction or formatting, generally do not need to be disclosed. In case of doubt, disclosure is advised.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "Disclose what could change the substance.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-034",
+   "serial": 265,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-034",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "You want an AI tool to help sort interview transcripts that include participants' names and personal details.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Upload them if the tool is popular and widely trusted.",
+    "Upload them; the tool is only sorting text.",
+    "Upload them, but delete the chat afterwards.",
+    "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's living guidelines say researchers should not give third parties' personal data to external generative AI systems unless the individuals have given consent and there is a clear goal for using the data, in line with data-protection rules. They also note that uploaded input may be used for other purposes, such as training future models.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "Other people's data isn't yours to upload.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-035",
+   "serial": 266,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-035",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "If an AI tool agrees with your hypothesis, that's independent support for it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, the tool has no stake in the answer.",
+    "Yes, if it explains its reasoning well.",
+    "No. AI models can tailor their answers to what they think the user believes, so agreement may just reflect how you asked.",
+    "No, AI tools always disagree with users."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's living guidelines describe prompt bias: models may align their answers with the perceived beliefs or preferences of the user, a behavior called sycophancy, which can give misleadingly agreeable or biased outputs.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "An agreeable answer isn't evidence.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-036",
+   "serial": 267,
+   "concept": "ai-in-research",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "ai-036",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "scene",
+   "label": "AI in Research",
+   "lead": "The situation",
+   "prompt": "Before splitting their data into training and test sets, a team fills in missing values using statistics computed from the whole dataset.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "That leaks information from the test set into training; do such steps on the training data only, after the split.",
+    "That's fine; it uses as much data as possible.",
+    "That's fine, as long as only a few values were missing.",
+    "Fill them in after testing instead."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan list pre-processing on the training and test set together, such as imputation, as a type of data leakage that inflates estimates of model performance. In their civil war prediction case study, imputing the training and test data together was one of the errors; once leakage was fixed, complex models did no better than older logistic regression models.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "Keep the test set out of every step before the test.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-037",
+   "serial": 268,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-037",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "A model predicts gene mutations from tissue images. Different images from the same patients appear in both its training set and its test set, and the paper claims it will work for new patients.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The test isn't independent: the model is being tested on patients it has already seen, so its performance on new patients is overstated.",
+    "Only that the test set should have been larger.",
+    "Only that the images should have been in color.",
+    "Nothing: more images per patient means more data."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan describe non-independence between training and test samples as data leakage. Their example is a histopathology study using different observations of the same patient in both sets: the claim is about new patients, but the evaluation uses patients from the training set.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "Test on cases the model hasn't met.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-038",
+   "serial": 269,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-038",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "A model that predicts whether patients have high blood pressure uses, as one of its inputs, whether each patient takes blood-pressure medicine.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Only that the patients' ages should be added.",
+    "Nothing: more relevant inputs always help.",
+    "That input is a proxy for the answer: it wouldn't be available, or would give the answer away, when predicting for a new patient.",
+    "Only that the model should be simpler."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan count the use of illegitimate features as data leakage. Their example is a study that used anti-hypertensive drugs as a feature for predicting hypertension: the model wouldn't have this for a new patient, and if it did, the prediction would be trivial.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "An input that gives away the answer isn't a prediction.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-ai-039",
+   "serial": 270,
+   "concept": "ai-in-research",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "ai-039",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "assumption-check",
+   "label": "AI in Research",
+   "lead": "Common belief",
+   "prompt": "A published machine-learning study with an impressive performance score can be taken at face value.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, peer review would have caught any errors.",
+    "No. Data leakage has been found across many fields that use machine learning, so such results should be treated as tentative until checked.",
+    "Yes, if the model is complex.",
+    "No, machine learning never works in science."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan found data leakage reported in 17 fields, affecting at least 294 papers, often leading to overoptimistic results. They recommend treating results from machine-learning-based science as tentative and looking beyond headline performance numbers.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "Impressive numbers still need checking.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-design-057",
+   "serial": 271,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-057",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "A model is built to predict next year's events. Its test set includes data from years before the data it was trained on.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "That's temporal leakage: the model is trained on information from the future of its test cases, so its predictive performance is overstated.",
+    "Nothing: data from any year are equally useful.",
+    "Only that the model should use more years.",
+    "Only that the test set should be smaller."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan describe temporal leakage: when a model predicts future outcomes, the test set should contain no data from before the training set. Otherwise the model is built with data \"from the future\" that it should not have had during training.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "Predict forward, test forward.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-023",
+   "serial": 272,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-023",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "A journal invites you to review a paper within two weeks. You already know you won't have time until next month.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Accept, and send it whenever you can.",
+    "Ignore the invitation.",
+    "Accept, and skim it quickly to meet the deadline.",
+    "Decline, or tell the editor when you could do it; don't accept a review you can't finish on time."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Bourne and Korngreen's first rule for reviewers is not to accept a review assignment unless you can do it in the requested time: learn to say no. Late reviews are not fair to the authors or to the journal staff.",
+   "sources": [
+    {
+     "id": "bourne-korngreen-2006-reviewers",
+     "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+     "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+    }
+   ],
+   "moral": "Saying no on time beats saying yes late.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-024",
+   "serial": 273,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-024",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "A reviewer should avoid making a clear recommendation, and leave the decision entirely to the editor.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, reviewers should make the final decision.",
+    "Right, recommending is the editor's job.",
+    "No. Reviewers should be decisive and give a clear recommendation; sitting on the fence prolongs the process.",
+    "Right, unless the paper is excellent."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Bourne and Korngreen advise reviewers to write clearly, succinctly and in a neutral tone, but to be decisive: provide a rating, because fence-sitting prolongs the process unnecessarily.",
+   "sources": [
+    {
+     "id": "bourne-korngreen-2006-reviewers",
+     "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+     "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+    }
+   ],
+   "moral": "A clear recommendation helps everyone move on.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-025",
+   "serial": 274,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-025",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "While reviewing, you want to give the editor your overall view of the paper's importance in a few sentences.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Leave it out; editors only want comments for authors.",
+    "Put it in a separate email to the authors.",
+    "Post it publicly once the review is done.",
+    "Use the journal's confidential comments to the editor, which the authors don't see."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Bourne and Korngreen's tenth rule is to make use of the comments to editors, a chance to give your opinion or personal perspective on the paper in a few clear sentences. These comments are not seen by the authors.",
+   "sources": [
+    {
+     "id": "bourne-korngreen-2006-reviewers",
+     "citation": "Bourne, P. E., and Korngreen, A. \"Ten Simple Rules for Reviewers.\" PLoS Computational Biology 2(9): e110, 2006.",
+     "url": "https://doi.org/10.1371/journal.pcbi.0020110"
+    }
+   ],
+   "moral": "Some comments are for the editor alone.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-026",
+   "serial": 275,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-026",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A paper you are reviewing tests a training program by measuring the same participants before and after training. It has no control group, and concludes that the training caused the improvement.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: the before and after scores speak for themselves.",
+    "Only that more measurements should have been taken.",
+    "Without a control group, the improvement could come from practice, familiarity with the test or time passing; ask for a control, or for the conclusion to be presented as tentative.",
+    "Only that the training should have lasted longer."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry list the lack of an adequate control condition among ten common statistical mistakes. Outcomes can change between measurements because participants or experimenters get used to the setting, or with the passage of time. Reviewers should request controls whenever a variable is compared over time.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Before and after isn't a comparison without a control.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-027",
+   "serial": 276,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-027",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A paper finds a significant effect of an intervention in one group and a non-significant effect in another, and concludes that the intervention works better in the first group.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: significant beats non-significant.",
+    "It never compares the two effects directly; a difference between groups needs its own statistical test.",
+    "Only that it should have used a stricter threshold.",
+    "Only that both groups should have been significant."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry describe this as a very common but incorrect inference. One significant and one non-significant result don't show the effects differ; the two groups may not differ at all. Only a direct statistical comparison of the two effects can show that.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "To claim a difference, test the difference.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-028",
+   "serial": 277,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-028",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You are reviewing a paper that reports a strong correlation between two measures but shows no scatterplot.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask for a scatterplot, since a single outlier or pooled subgroups can produce a correlation that isn't really there.",
+    "Accept it: the correlation coefficient says it all.",
+    "Recommend rejection: correlations are never meaningful.",
+    "Ask only for more decimal places."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry note that spurious correlations most often come from outliers, or from pooling groups that differ on both measures. Reviewers should pay particular attention to correlations reported without a scatterplot, and check the justification for any discarded data points.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Ask to see the points behind the number.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-rev-029",
+   "serial": 278,
+   "concept": "peer-review",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rev-029",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "assumption-check",
+   "label": "Peer Review",
+   "lead": "Common belief",
+   "prompt": "A reviewer may let an AI tool judge a paper's scientific merit, as long as they read the result before submitting it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, reviewers may not use computers at all.",
+    "Yes, if the journal doesn't forbid it.",
+    "No. Judging scientific quality and merit shouldn't be delegated to an AI tool; the reviewer stays fully accountable for every assessment.",
+    "Yes, reading it is enough oversight."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The European Commission's living guidelines ask evaluators, peer reviewers and editors to ensure that the judgment of scientific quality and merit is not delegated to an AI tool, and to remain fully accountable for all assessments and decisions. They should also follow any journal or funder rules restricting AI use.",
+   "sources": [
+    {
+     "id": "ec-ai-living-guidelines",
+     "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+     "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+    }
+   ],
+   "moral": "The judgment is the reviewer's job.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-src-026",
+   "serial": 279,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-026",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "It's fine to cite a paper you know only from its abstract, if it has been cited many times.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, a well-cited paper must be reliable.",
+    "Yes, abstracts contain everything important.",
+    "No, highly cited papers shouldn't be cited at all.",
+    "No. Read a paper in full before citing it; that's the only way to know it supports your claim, and citation counts don't reliably show quality."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Penders's \"Ten simple rules for responsible referencing\" includes reading the publications you cite: the only way to tell whether a source's content supports your claim is to read it in full. Citation rates do not reliably indicate the quality of research.",
+   "sources": [
+    {
+     "id": "penders-2018-referencing",
+     "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+    }
+   ],
+   "moral": "Read it before you lean on it.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-src-027",
+   "serial": 280,
+   "concept": "source-judgment",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "src-027",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "spot-the-flaw",
+   "label": "Source Judgment",
+   "lead": "The study",
+   "prompt": "A paper reports a new finding. It cites an earlier study only for a minor detail of its method, although that earlier study reported the same main finding.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Only that the earlier study is too old to cite.",
+    "The citation hides the earlier study's key contribution, making the new paper look more original than it is.",
+    "Only that the citation should be in a footnote.",
+    "Nothing: the earlier study is cited."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Penders calls this a \"Trojan citation\": citing a paper with similar findings only for a minor point, which conceals its main contribution. Citing a source in line with its content means more than merely including it.",
+   "sources": [
+    {
+     "id": "penders-2018-referencing",
+     "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+    }
+   ],
+   "moral": "Credit what a source actually found.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-src-028",
+   "serial": 281,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-028",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "A citation is just a neutral pointer to a source; the words around it don't matter.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. The words around a citation, such as \"suggests\" or \"established\", tell readers how strong the cited work is, so they should be chosen honestly.",
+    "Right, only the reference list matters.",
+    "No, citations should never have words around them.",
+    "Right, readers can check the source themselves."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Penders argues for citing transparently, not neutrally: citations should convey judgments of value or relevance, and word choices such as \"suggest\" versus \"establish\" can inflate or deflate a source's contribution. He also notes that a citation is not a neutral line between two publications; its meaning depends on how it is framed.",
+   "sources": [
+    {
+     "id": "penders-2018-referencing",
+     "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+    }
+   ],
+   "moral": "How you cite says how much it counts.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-src-029",
+   "serial": 282,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-029",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A paper says its topic \"has been studied extensively\", and cites three references. Another paper calls the same topic understudied, citing the same three as rare exceptions.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Assume one of the papers must be dishonest.",
+    "Read citations as rhetorical choices: the same references can be framed to support different stories, so check what the sources actually show.",
+    "Trust the paper with more confident wording.",
+    "Ignore the citations and trust the abstracts."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Penders advises readers to evaluate citations in their rhetorical context, since rhetorical strategies serve to persuade. His example is close to this one: three references can show a field is well studied, or that it is understudied apart from three exceptions.",
+   "sources": [
+    {
+     "id": "penders-2018-referencing",
+     "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+    }
+   ],
+   "moral": "Citations are arguments, not just addresses.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-src-030",
+   "serial": 283,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-030",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "Citing your own earlier papers as often as possible is good practice.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, you should never cite your own work.",
+    "Yes, it builds your citation count.",
+    "No. Cite your own work when it is relevant, but excessive self-citation can suggest a body of work sliced into too many small papers.",
+    "Yes, nobody knows your work better than you."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Penders says to cite yourself when required, to show how your work has advanced step by step, but notes that excessive self-citation can suggest \"salami slicing\". Among his sub-rules for choosing references is to give self-citations lower priority.",
+   "sources": [
+    {
+     "id": "penders-2018-referencing",
+     "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+    }
+   ],
+   "moral": "Cite yourself when it helps the reader.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-stat-052",
+   "serial": 284,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-052",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A model that correctly classifies 95% of patients must be a good model.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, accuracy can never be above 90%.",
+    "Yes, 95% is an excellent score.",
+    "Not necessarily. If only 5% of patients have the condition, a model that always says \"healthy\" is also right 95% of the time.",
+    "Yes, as long as the test set was large."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Kapoor and Narayanan note that using accuracy to evaluate a model on a heavily imbalanced dataset gives overoptimistic results, because the model can score highly by always predicting the majority class. The metric has to fit the scientific question.",
+   "sources": [
+    {
+     "id": "kapoor-narayanan-2023",
+     "citation": "Kapoor, S., and Narayanan, A. \"Leakage and the reproducibility crisis in machine-learning-based science.\" Patterns 4(9): 100804, 2023.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/"
+    }
+   ],
+   "moral": "Accuracy depends on what the easy answer is.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-stat-053",
+   "serial": 285,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-053",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A study measures 10 participants before and after an intervention, then analyzes all 20 measurements as if they were 20 independent people.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Each participant's two measurements aren't independent; treating them as 20 inflates the sample and makes a significant result too easy to get.",
+    "Nothing: 20 measurements are 20 data points.",
+    "Only that 10 participants is too many.",
+    "Only that it should have measured them three times."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry call this inflating the units of analysis. The experimental unit is the smallest observation that can be independently assigned, here the participant, not each measurement. Counting dependent measurements separately raises the degrees of freedom and makes results look significant when the evidence is insufficient.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Count the independent units, not the measurements.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-stat-054",
+   "serial": 286,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-054",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "Researchers pick out the brain regions that responded most strongly in their data, then use the same data to show that those regions respond strongly.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: the strongest regions are the interesting ones.",
+    "This is circular analysis: the selection uses the noise in the data, so testing on the same data inflates the result. Select with one dataset and test with another.",
+    "Only that they should have picked more regions.",
+    "Only that the result needs a smaller p-value."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry describe circular analysis, or double dipping, as using the same data first to select what to test and then to test it. It recruits noise to inflate the statistical result. The fix is to define criteria in advance, or to use a different dataset, or part of the dataset, for selecting and for testing.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Don't grade your own selection with the same data.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-stat-055",
+   "serial": 287,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-055",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "In exploratory work, it's fine to test many variables and report whichever come out significant, without correcting for the number of tests.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, exploratory analysis is never allowed.",
+    "Right, as long as the significant results are interesting.",
+    "Right, corrections are only for confirmatory studies.",
+    "No. Exploration is fine if it's acknowledged, but every measured variable should be disclosed and multiple comparisons corrected for, since many tests make false positives likely."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry explain that the more tests are run, the more likely a false positive becomes. In a well-known example, uncorrected brain-imaging analysis found \"active\" regions in a dead salmon; standard corrections removed them. They say exploratory testing can be appropriate but should be acknowledged, with all measured variables disclosed and multiple comparisons properly corrected.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Many tests, many false alarms.",
+   "review": "reviewed",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-u-stat-056",
+   "serial": 288,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-056",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "A study of 12 people finds a very large correlation. The authors argue it must be real, because an effect that big couldn't happen by chance.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Accept it if the p-value is under 0.05.",
+    "Be skeptical: with small samples, chance results tend to be large, so a big effect from a few people needs replication or a planned power analysis.",
+    "Accept it: big effects are always real.",
+    "Reject it: small studies are always wrong."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Makin and Orban de Xivry explain that small samples can only detect large effects and tend to overestimate effect sizes. False-positive correlations from small samples are large, which feeds the fallacy that an effect so big must be true. They suggest asking for an a priori power analysis or a replication, and flagging extraordinary claims based on few participants.",
+   "sources": [
+    {
+     "id": "makin-2019-mistakes",
+     "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+     "url": "https://elifesciences.org/articles/48175"
+    }
+   ],
+   "moral": "Small samples exaggerate.",
    "review": "reviewed",
    "puzzleVersion": 2
   }

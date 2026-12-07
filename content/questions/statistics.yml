@@ -1070,3 +1070,107 @@
   moral: "One study is part of a conversation."
   review: reviewed
   reviewed_by: MAH
+
+- id: stat-052
+  type: statistics
+  style: assumption-check
+  prompt: "A model that correctly classifies 95% of patients must be a good model."
+  choices:
+    - text: "Not necessarily. If only 5% of patients have the condition, a model that always says \"healthy\" is also right 95% of the time."
+      best: true
+    - text: "Yes, 95% is an excellent score."
+    - text: "Yes, as long as the test set was large."
+    - text: "No, accuracy can never be above 90%."
+  research_shows: >
+    Kapoor and Narayanan note that using accuracy to evaluate a model on a heavily
+    imbalanced dataset gives overoptimistic results, because the model can score highly by
+    always predicting the majority class. The metric has to fit the scientific question.
+  sources: [kapoor-narayanan-2023]
+  moral: "Accuracy depends on what the easy answer is."
+  review: draft
+
+- id: stat-053
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A study measures 10 participants before and after an intervention, then analyzes all 20
+    measurements as if they were 20 independent people.
+  choices:
+    - text: "Each participant's two measurements aren't independent; treating them as 20 inflates the sample and makes a significant result too easy to get."
+      best: true
+    - text: "Nothing: 20 measurements are 20 data points."
+    - text: "Only that it should have measured them three times."
+    - text: "Only that 10 participants is too many."
+  research_shows: >
+    Makin and Orban de Xivry call this inflating the units of analysis. The experimental
+    unit is the smallest observation that can be independently assigned, here the
+    participant, not each measurement. Counting dependent measurements separately raises the
+    degrees of freedom and makes results look significant when the evidence is insufficient.
+  sources: [makin-2019-mistakes]
+  moral: "Count the independent units, not the measurements."
+  review: draft
+
+- id: stat-054
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Researchers pick out the brain regions that responded most strongly in their data, then
+    use the same data to show that those regions respond strongly.
+  choices:
+    - text: "This is circular analysis: the selection uses the noise in the data, so testing on the same data inflates the result. Select with one dataset and test with another."
+      best: true
+    - text: "Nothing: the strongest regions are the interesting ones."
+    - text: "Only that they should have picked more regions."
+    - text: "Only that the result needs a smaller p-value."
+  research_shows: >
+    Makin and Orban de Xivry describe circular analysis, or double dipping, as using the
+    same data first to select what to test and then to test it. It recruits noise to inflate
+    the statistical result. The fix is to define criteria in advance, or to use a different
+    dataset, or part of the dataset, for selecting and for testing.
+  sources: [makin-2019-mistakes]
+  moral: "Don't grade your own selection with the same data."
+  review: draft
+
+- id: stat-055
+  type: statistics
+  style: assumption-check
+  prompt: >
+    In exploratory work, it's fine to test many variables and report whichever come out
+    significant, without correcting for the number of tests.
+  choices:
+    - text: "No. Exploration is fine if it's acknowledged, but every measured variable should be disclosed and multiple comparisons corrected for, since many tests make false positives likely."
+      best: true
+    - text: "Right, corrections are only for confirmatory studies."
+    - text: "Right, as long as the significant results are interesting."
+    - text: "No, exploratory analysis is never allowed."
+  research_shows: >
+    Makin and Orban de Xivry explain that the more tests are run, the more likely a false
+    positive becomes. In a well-known example, uncorrected brain-imaging analysis found
+    "active" regions in a dead salmon; standard corrections removed them. They say
+    exploratory testing can be appropriate but should be acknowledged, with all measured
+    variables disclosed and multiple comparisons properly corrected.
+  sources: [makin-2019-mistakes]
+  moral: "Many tests, many false alarms."
+  review: draft
+
+- id: stat-056
+  type: statistics
+  style: scene
+  prompt: >
+    A study of 12 people finds a very large correlation. The authors argue it must be real,
+    because an effect that big couldn't happen by chance.
+  choices:
+    - text: "Be skeptical: with small samples, chance results tend to be large, so a big effect from a few people needs replication or a planned power analysis."
+      best: true
+    - text: "Accept it: big effects are always real."
+    - text: "Accept it if the p-value is under 0.05."
+    - text: "Reject it: small studies are always wrong."
+  research_shows: >
+    Makin and Orban de Xivry explain that small samples can only detect large effects and
+    tend to overestimate effect sizes. False-positive correlations from small samples are
+    large, which feeds the fallacy that an effect so big must be true. They suggest asking
+    for an a priori power analysis or a replication, and flagging extraordinary claims based
+    on few participants.
+  sources: [makin-2019-mistakes]
+  moral: "Small samples exaggerate."
+  review: draft

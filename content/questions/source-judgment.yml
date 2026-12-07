@@ -528,3 +528,104 @@
   moral: "Know who paid, and what they did."
   review: reviewed
   reviewed_by: MAH
+
+- id: src-026
+  type: source-judgment
+  style: assumption-check
+  prompt: >
+    It's fine to cite a paper you know only from its abstract, if it has been cited many
+    times.
+  choices:
+    - text: "No. Read a paper in full before citing it; that's the only way to know it supports your claim, and citation counts don't reliably show quality."
+      best: true
+    - text: "Yes, a well-cited paper must be reliable."
+    - text: "Yes, abstracts contain everything important."
+    - text: "No, highly cited papers shouldn't be cited at all."
+  research_shows: >
+    Penders's "Ten simple rules for responsible referencing" includes reading the
+    publications you cite: the only way to tell whether a source's content supports your
+    claim is to read it in full. Citation rates do not reliably indicate the quality of
+    research.
+  sources: [penders-2018-referencing]
+  moral: "Read it before you lean on it."
+  review: draft
+
+- id: src-027
+  type: source-judgment
+  style: spot-the-flaw
+  prompt: >
+    A paper reports a new finding. It cites an earlier study only for a minor detail of its
+    method, although that earlier study reported the same main finding.
+  choices:
+    - text: "The citation hides the earlier study's key contribution, making the new paper look more original than it is."
+      best: true
+    - text: "Nothing: the earlier study is cited."
+    - text: "Only that the citation should be in a footnote."
+    - text: "Only that the earlier study is too old to cite."
+  research_shows: >
+    Penders calls this a "Trojan citation": citing a paper with similar findings only for a
+    minor point, which conceals its main contribution. Citing a source in line with its
+    content means more than merely including it.
+  sources: [penders-2018-referencing]
+  moral: "Credit what a source actually found."
+  review: draft
+
+- id: src-028
+  type: source-judgment
+  style: assumption-check
+  prompt: >
+    A citation is just a neutral pointer to a source; the words around it don't matter.
+  choices:
+    - text: "No. The words around a citation, such as \"suggests\" or \"established\", tell readers how strong the cited work is, so they should be chosen honestly."
+      best: true
+    - text: "Right, readers can check the source themselves."
+    - text: "Right, only the reference list matters."
+    - text: "No, citations should never have words around them."
+  research_shows: >
+    Penders argues for citing transparently, not neutrally: citations should convey
+    judgments of value or relevance, and word choices such as "suggest" versus "establish"
+    can inflate or deflate a source's contribution. He also notes that a citation is not a
+    neutral line between two publications; its meaning depends on how it is framed.
+  sources: [penders-2018-referencing]
+  moral: "How you cite says how much it counts."
+  review: draft
+
+- id: src-029
+  type: source-judgment
+  style: scene
+  prompt: >
+    A paper says its topic "has been studied extensively", and cites three references.
+    Another paper calls the same topic understudied, citing the same three as rare
+    exceptions.
+  choices:
+    - text: "Read citations as rhetorical choices: the same references can be framed to support different stories, so check what the sources actually show."
+      best: true
+    - text: "Trust the paper with more confident wording."
+    - text: "Assume one of the papers must be dishonest."
+    - text: "Ignore the citations and trust the abstracts."
+  research_shows: >
+    Penders advises readers to evaluate citations in their rhetorical context, since
+    rhetorical strategies serve to persuade. His example is close to this one: three
+    references can show a field is well studied, or that it is understudied apart from three
+    exceptions.
+  sources: [penders-2018-referencing]
+  moral: "Citations are arguments, not just addresses."
+  review: draft
+
+- id: src-030
+  type: source-judgment
+  style: assumption-check
+  prompt: "Citing your own earlier papers as often as possible is good practice."
+  choices:
+    - text: "No. Cite your own work when it is relevant, but excessive self-citation can suggest a body of work sliced into too many small papers."
+      best: true
+    - text: "Yes, it builds your citation count."
+    - text: "Yes, nobody knows your work better than you."
+    - text: "No, you should never cite your own work."
+  research_shows: >
+    Penders says to cite yourself when required, to show how your work has advanced step by
+    step, but notes that excessive self-citation can suggest "salami slicing". Among his
+    sub-rules for choosing references is to give self-citations lower priority.
+  sources: [penders-2018-referencing]
+  moral: "Cite yourself when it helps the reader."
+  review: draft

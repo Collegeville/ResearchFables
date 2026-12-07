@@ -808,3 +808,92 @@
   moral: "Some ethics questions have costs on both sides."
   review: reviewed
   reviewed_by: MAH
+
+- id: fair-039
+  type: fair-studies
+  style: assumption-check
+  prompt: "Only financial conflicts of interest can bias research."
+  choices:
+    - text: "No. Belief in a theory, commitment to one's own earlier findings, and career pressures such as promotion can also bias results and interpretations."
+      best: true
+    - text: "Yes, other interests don't affect results."
+    - text: "Yes, as long as the funding is disclosed."
+    - text: "No, but non-financial bias is too rare to matter."
+  research_shows: >
+    Ioannidis's fifth corollary is that the greater the financial and other interests and
+    prejudices in a field, the less likely its findings are to be true. He notes that
+    prejudice need not have financial roots: scientists may be biased by belief in a theory
+    or commitment to their own findings, and studies done mainly to earn promotion or tenure
+    can also lead to distorted results and interpretations.
+  sources: [ioannidis-2005]
+  moral: "Not every conflict of interest involves money."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-040
+  type: fair-studies
+  style: scene
+  prompt: >
+    A field has no agreed way to measure its main outcome, so each study devises its own
+    scale and analysis.
+  choices:
+    - text: "Be more cautious about its findings: flexibility in outcomes and analyses makes it easier to turn a negative result into a positive one. Agreed outcomes and standard methods make findings more reliable."
+      best: true
+    - text: "Trust it more: each team chose the best measure for its study."
+    - text: "It makes no difference to how reliable the findings are."
+    - text: "Ignore the field: findings without an agreed outcome are always false."
+  research_shows: >
+    Ioannidis's fourth corollary: the greater the flexibility in designs, definitions,
+    outcomes and analyses in a field, the less likely its findings are to be true, because
+    flexibility can turn "negative" results into "positive" ones. True findings may be more
+    common when outcomes are unequivocal and universally agreed, such as death, than when
+    many different outcome scales are devised.
+  sources: [ioannidis-2005]
+  moral: "Flexibility gives bias room to work."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-041
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    In a hot field with many competing teams, a single team's exciting finding is especially
+    likely to be true.
+  choices:
+    - text: "No, the opposite. With many teams racing on the same questions, each team's isolated finding is less likely to be true, and striking claims are often followed by refutations."
+      best: true
+    - text: "Yes, competition makes teams more careful."
+    - text: "Yes, because many experts are working on it."
+    - text: "No, findings in hot fields are always false."
+  research_shows: >
+    Ioannidis's sixth corollary: the hotter a scientific field, with more teams involved,
+    the less likely its findings are to be true. Isolated findings are less likely to be
+    true when many teams test the same questions, and racing to beat competitors pushes
+    teams to publish their most impressive positive results. This may explain why great
+    excitement in a field is often followed rapidly by disappointment.
+  sources: [ioannidis-2005]
+  moral: "A crowded race favors flashy claims."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: fair-042
+  type: fair-studies
+  style: assumption-check
+  prompt: >
+    If many studies in a field all find effects of a similar size, the effects must be real.
+  choices:
+    - text: "Not necessarily. If the studies share the same biases, consistent effects may just measure those biases rather than anything real."
+      best: true
+    - text: "Yes, consistency across studies proves an effect."
+    - text: "Yes, if each study is statistically significant."
+    - text: "No, consistent results are always a sign of fraud."
+  research_shows: >
+    Ioannidis describes "null fields", where there is nothing true to find. Without bias,
+    observed effects would vary by chance around no effect, so effects that are claimed
+    consistently in such a field are simply measuring the net bias in that literature. His
+    hypothetical example is a literature that links 60 nutrients to a tumor with similar
+    modest relative risks, when none of them actually matters.
+  sources: [ioannidis-2005]
+  moral: "Agreement can come from shared bias."
+  review: reviewed
+  reviewed_by: MAH

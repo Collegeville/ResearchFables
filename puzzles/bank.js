@@ -9810,6 +9810,848 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0081",
+   "serial": 81,
+   "date": "2027-02-18",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0081a",
+     "qid": "stat-057",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A bar graph of each group's mean, with error bars, shows readers what they need to know about continuous data.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Many different sets of data can produce the same bar graph, and the full data may point to different conclusions than the summary does.",
+      "No, continuous data should only be shown in tables.",
+      "Yes, the mean and error bar summarize the data completely.",
+      "Yes, as long as the error bars show the standard deviation."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues explain that bar graphs are designed for categorical variables, yet are widely used for continuous data. Many different distributions can lead to the same bar graph, and the full data may suggest different conclusions: in their examples, an apparent difference is driven by one outlier, or hides two distinct clusters. Summaries also lead readers to assume the data are normally distributed with no outliers.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Show the data, not just the mean.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0081b",
+     "qid": "design-058",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "A dataset you've been given has the value 999 in several cells of its age column.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Replace each 999 with the average age.",
+      "Leave it; the extreme values will average out.",
+      "Find out what 999 means. It may be a code for a missing value, and the software must treat it as missing, not as an age.",
+      "Delete those rows without checking."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues advise that missing values must be recognizable as such by the software: 999 may mean the number 999, or it could be a code for \"we have no clue\". Units should be understood and recorded consistently, data should be scanned for anomalies, and analysts should try to understand how the data arrived at their desk.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Know what every value means before you analyze it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0081c",
+     "qid": "fair-039",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Only financial conflicts of interest can bias research.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as the funding is disclosed.",
+      "No. Belief in a theory, commitment to one's own earlier findings, and career pressures such as promotion can also bias results and interpretations.",
+      "Yes, other interests don't affect results.",
+      "No, but non-financial bias is too rare to matter."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis's fifth corollary is that the greater the financial and other interests and prejudices in a field, the less likely its findings are to be true. He notes that prejudice need not have financial roots: scientists may be biased by belief in a theory or commitment to their own findings, and studies done mainly to earn promotion or tenure can also lead to distorted results and interpretations.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Not every conflict of interest involves money.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0081d",
+     "qid": "src-031",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "A finding based on a dataset covering millions of people can't be badly biased; its size takes care of that.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Size reduces random noise, not bias from how the data were collected; a huge dataset can be precisely wrong.",
+      "No, large datasets are always less reliable than small ones.",
+      "Yes, if the data were collected automatically.",
+      "Yes, bias averages out in large datasets."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues write that big data makes concerns about bias more important, not less. Their example is an internet-search-based flu tracker that debuted with great excitement in 2008 but overestimated the prevalence of influenza by nearly 50%, largely because of bias in the way the data were collected. They also note that uncertainty estimates from big data tend to be overly optimistic.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "More data shrinks noise, not bias.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0082",
+   "serial": 82,
+   "date": "2027-02-19",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0082a",
+     "qid": "ai-040",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A paper tries many machine-learning methods on a dataset and reports only the one that performed best, as its main result.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing; reporting the best method is the point.",
+      "Only that the best method's name should be in the title.",
+      "Only that it should have tried even more methods.",
+      "Reporting only the best of many tries overstates how well the approach works. The paper should report everything it tried."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis's fourth corollary notes that fields using commonly agreed analytical methods may yield more true findings than fields where analytical methods are still being experimented with, such as artificial intelligence methods, and only the \"best\" results are reported. Flexibility in analysis gives bias more room to turn a negative result into a positive one.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "The best of many tries isn't a typical result.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0082b",
+     "qid": "rev-030",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing a paper whose groups have three to six animals each. All of its figures are bar graphs of means and standard errors.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept them; bar graphs are standard in the field.",
+      "Ask for the standard deviation instead, and nothing more.",
+      "Ask the authors to drop the figures and use tables.",
+      "Ask the authors to show the individual data points, for example in dot plots, so readers can see the distributions, outliers and sample sizes."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues recommend that journals change their editorial policies and peer review practices to discourage bar graphs of continuous data and encourage univariate scatterplots, box plots and histograms. For small samples, showing every data point lets readers detect violations of statistical assumptions and judge whether other analyses would have given different results.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Ask to see the data behind the bars.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0082c",
+     "qid": "stat-058",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "With only four measurements in each group, a box plot is the best way to show how the data are distributed.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, box plots show the median and the spread at a glance.",
+      "No. With so few values, show every point, for example in a dot plot; box plots and histograms are hard to interpret with this little data.",
+      "No, a histogram is better for small groups.",
+      "No, a bar graph of the mean is clearer for small groups."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues found that in physiology papers the median of the smallest group size in a figure was four. They write that summary statistics are only meaningful when there are enough data to summarize, and recommend univariate scatterplots (dot plots of every value) for such small samples, since box plots and histograms would be difficult to interpret.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Too few points to summarize? Show them all.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0082d",
+     "qid": "design-059",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "The best time to bring a statistician into a study is after the data are collected.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, there is nothing to analyze before then.",
+      "No, a statistician is only needed if the results are surprising.",
+      "No. Statistical advice is most useful at the design stage; careful planning of data collection can make the analysis simpler and more rigorous.",
+      "Yes, involving them earlier only adds cost."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues' third rule is \"Plan ahead, really ahead\". Asking questions at the design stage can save headaches at the analysis stage, and collaborations with statisticians work best when started early. They quote R. A. Fisher: consulting a statistician after an experiment is finished is often merely asking for a post-mortem, to say what the experiment died of.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Plan the analysis before the data.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0083",
+   "serial": 83,
+   "date": "2027-02-20",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0083a",
+     "qid": "fair-040",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "A field has no agreed way to measure its main outcome, so each study devises its own scale and analysis.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "It makes no difference to how reliable the findings are.",
+      "Be more cautious about its findings: flexibility in outcomes and analyses makes it easier to turn a negative result into a positive one. Agreed outcomes and standard methods make findings more reliable.",
+      "Ignore the field: findings without an agreed outcome are always false.",
+      "Trust it more: each team chose the best measure for its study."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis's fourth corollary: the greater the flexibility in designs, definitions, outcomes and analyses in a field, the less likely its findings are to be true, because flexibility can turn \"negative\" results into \"positive\" ones. True findings may be more common when outcomes are unequivocal and universally agreed, such as death, than when many different outcome scales are devised.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Flexibility gives bias room to work.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0083b",
+     "qid": "src-032",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "You want to cite a striking finding from a single study. Several later studies of the same question found no effect.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Describe the whole body of evidence, not just the striking study; one team's significant result is misleading on its own.",
+      "Cite only the striking study; it's the most interesting.",
+      "Cite only the later studies, and leave out the first.",
+      "Cite the striking study, since it was published first."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis writes that most research questions are addressed by many teams, and it is misleading to emphasize the statistically significant findings of any single team: what matters is the totality of the evidence. A significant result in one report gives only a partial picture without knowing how much testing has been done elsewhere in the field.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Cite the evidence, not the headline.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0083c",
+     "qid": "rev-031",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A paper's statistics section says only which software package and version were used for the analysis.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing; naming the software and version is enough.",
+      "Only that it should name a more popular package.",
+      "Only that the version number is unnecessary.",
+      "Naming the software doesn't explain the analysis: the paper should say which methods were used and why they suit the scientific question."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues write that statistical software provides tools to assist analyses, not define them. Citing a specific algorithm or package in the Methods can help, but should not substitute for explaining why a statistical method was chosen to answer the question. Readers will want to judge whether the technique fits the question, so spell it out.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Software is a tool, not a reason.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0084",
+   "serial": 84,
+   "date": "2027-02-21",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0084a",
+     "qid": "stat-059",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Error bars showing the standard error and error bars showing the standard deviation give the same picture of how spread out the data are.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, they are two names for the same quantity.",
+      "No, the standard error is always the larger of the two.",
+      "Yes, as long as the groups are the same size.",
+      "No. The standard deviation describes the spread of the data; the standard error describes how precisely the mean is estimated, and is smaller, so it makes groups look more different."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues explain that the standard deviation measures variation in the sample, while the standard error measures the accuracy of the mean and equals the standard deviation divided by the square root of the sample size. Showing the standard error instead of the standard deviation magnifies the apparent visual differences between groups, especially when group sizes differ. Most bar graphs in the papers they reviewed showed the standard error.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Know which spread your error bars show.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0084b",
+     "qid": "design-060",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "A more complex statistical model is always better than a simple one, because it captures more detail.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, a simple model is always enough.",
+      "No. All else being equal, start simple and add only the complexity the data really need, such as for dependence between observations, missing data or confounding.",
+      "Yes, reviewers expect complex models.",
+      "Yes, more detail always means more accuracy."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues' sixth rule is \"Keep it simple\": all else being equal, simplicity trumps complexity, so start with simple approaches and add complexity only as needed. They also note that real data have structure, such as dependence, missing data, confounding and sampling biases, that can require more complex models, and that good design often lets simple methods give strong results.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Add complexity only when the data demand it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0084c",
+     "qid": "fair-041",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "In a hot field with many competing teams, a single team's exciting finding is especially likely to be true.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, the opposite. With many teams racing on the same questions, each team's isolated finding is less likely to be true, and striking claims are often followed by refutations.",
+      "Yes, because many experts are working on it.",
+      "Yes, competition makes teams more careful.",
+      "No, findings in hot fields are always false."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis's sixth corollary: the hotter a scientific field, with more teams involved, the less likely its findings are to be true. Isolated findings are less likely to be true when many teams test the same questions, and racing to beat competitors pushes teams to publish their most impressive positive results. This may explain why great excitement in a field is often followed rapidly by disappointment.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "A crowded race favors flashy claims.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0085",
+   "serial": 85,
+   "date": "2027-02-22",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0085a",
+     "qid": "rev-032",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A paper compares two groups with a nonparametric test, a rank-based test chosen because the data are skewed, but its text and figures report means.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The summaries don't match the analysis: with nonparametric tests, report medians, and for paired data, the median of the differences.",
+      "Only that it should have used more decimal places.",
+      "Only that the test should be replaced with a t-test.",
+      "Nothing; means are always the right summary."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues found that more than half of the authors who used nonparametric tests showed means. They advise showing medians whenever nonparametric tests are used, since medians are often preferred when the mean is misleading because of outliers or skew. For paired data, they advise reporting the median difference, which is not the same as the difference between the medians.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Summarize the data the way you test it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0085b",
+     "qid": "stat-060",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "Each participant is measured under two conditions. The paper shows the results as two bars, one per condition, each with its mean and an error bar.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Only that the bars should be in different colors.",
+      "Only that the error bars should show the standard deviation.",
+      "Nothing; two bars are the standard way to show two conditions.",
+      "The bars hide the pairing: readers can't see whether each person changed in the same direction. Show each participant's two values linked, or the differences."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Weissgerber and colleagues note that bar graphs of paired data wrongly suggest the groups are independent, and give no information about whether changes are consistent across individuals. In their examples, data with nearly identical means and error bars show every person improving, no consistent change, or separate responders and non-responders. Scatterplots that link each person's values, or plot the differences, reveal these patterns.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "Paired data deserve a paired picture.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0085c",
+     "qid": "design-061",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "An imaging study of children with hyperactivity drops the scans that couldn't be used because the child moved, and analyzes the rest.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Only that the study should have used more scanners.",
+      "The missing scans may come mostly from the most hyperactive children, so the remaining data could give a misleading picture. Ask why data are missing.",
+      "Nothing; unusable scans should always be dropped.",
+      "Only that the scans should have been shorter."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues urge analysts to ask why data are missing, and whether they were lost through a mechanism related to the research question. Their example is a developmental imaging study of attention deficit hyperactivity disorder, in which data may have been lost from the children with the most severe hyperactivity because they could not sit still in the scanner.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Ask who is missing, and why.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0086",
+   "serial": 86,
+   "date": "2027-02-23",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0086a",
+     "qid": "fair-042",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "If many studies in a field all find effects of a similar size, the effects must be real.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, if each study is statistically significant.",
+      "No, consistent results are always a sign of fraud.",
+      "Yes, consistency across studies proves an effect.",
+      "Not necessarily. If the studies share the same biases, consistent effects may just measure those biases rather than anything real."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis describes \"null fields\", where there is nothing true to find. Without bias, observed effects would vary by chance around no effect, so effects that are claimed consistently in such a field are simply measuring the net bias in that literature. His hypothetical example is a literature that links 60 nutrients to a tumor with similar modest relative risks, when none of them actually matters.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Agreement can come from shared bias.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0086b",
+     "qid": "rev-033",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "A paper fits a straight line to its data and reports that the model fits well, but shows no plot of the data or of the residuals.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask for more decimal places in the fit statistic.",
+      "Ask for plots of the data and the residuals, to check whether a straight line and the model's other assumptions are reasonable.",
+      "Ask the authors to fit a more complex model instead.",
+      "Accept it; a good fit statistic settles it."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues advise checking assumptions: whether a linear model is appropriate is an empirical question, and assumptions such as independence, missing data and systematic bias can also be violated. Plots of the data and of residuals from the fit help evaluate assumptions and model fit, and several models can \"pass the fit test\" on the same data.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "A good fit number isn't proof of the right model.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0086c",
+     "qid": "stat-061",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "spot-the-flaw",
+     "label": "Statistics",
+     "lead": "The study",
+     "prompt": "A team records 1,000 measurements from each of three animals and calculates a standard error as if they had 3,000 independent observations.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Only that they should report the standard deviation instead.",
+      "Measurements from the same animal are not independent, so this standard error greatly understates the real uncertainty; the study has only three animals.",
+      "Only that 1,000 measurements per animal is more than needed.",
+      "Nothing; more measurements always mean a smaller standard error."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues warn that a common mistake is calculating standard errors without taking into account dependencies among the data, which usually means a substantial underestimate of the real uncertainty. They add that big data is not always as big as it looks: a large number of measurements on a small number of samples requires very careful estimation of the standard error, because those measurements are likely to be dependent.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Many measurements of few things are still few things.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0087",
+   "serial": 87,
+   "date": "2027-02-24",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0087a",
+     "qid": "design-062",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Discovery studies that test thousands of possible relationships produce findings as trustworthy as a confirmatory trial testing one.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. When many relationships are tested and few are real, any single claimed finding is much less likely to be true; confirmatory designs give more reliable findings.",
+      "No, discovery studies never find anything real.",
+      "Yes, because testing more relationships gives more evidence.",
+      "Yes, a significant result is equally trustworthy in either."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis's third corollary: the greater the number, and the less the selection, of relationships tested in a field, the less likely its findings are to be true. Findings are more likely true in confirmatory designs, such as large phase III randomized trials, than in hypothesis-generating experiments; high-throughput discovery research should have very low odds that each claimed relationship is true.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "The more you test, the less each hit means.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0087b",
+     "qid": "stat-062",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "If the correlation between two variables is close to zero, they are unrelated.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, a correlation near zero means no relationship of any kind.",
+      "Not necessarily. The usual (Pearson) correlation measures only straight-line association; variables can be strongly related in a curved way and still have a correlation near zero.",
+      "No, a correlation near zero means one causes the other.",
+      "Yes, if the sample is large."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues point out that the ordinary correlation coefficient, also called the Pearson correlation, is a measure of linear association. Linearity often works as a first approximation, but whether a linear model is appropriate for a given set of data is an empirical question that should be investigated, for example by plotting the data.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Zero correlation rules out only a straight line.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0087c",
+     "qid": "design-063",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Reproducing a study's results and replicating them are the same thing.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, replicating means rerunning the original code.",
+      "Yes, the two words are interchangeable.",
+      "No, reproducing means collecting new data.",
+      "No. Reproducing means getting the same results from the same data and analysis; replicating means repeating the study and analysis with new data, ideally by an independent team."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues distinguish the two. Replication means repeating the analysis on new data, ideally by an independent investigator, and is the only fully reliable check on results found by exploring data. Reproducibility is a lower, easier standard: given the same data and a complete description of the analysis, it should be possible to reproduce the tables, figures and statistical inferences.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "Same data, same answer; new data, same finding.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0088",
+   "serial": 88,
+   "date": "2027-02-25",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0088a",
+     "qid": "stat-063",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "Correcting for multiple comparisons fully solves the problem of findings that turned up while exploring the data.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Corrections help in some cases, but the only truly reliable check is to record exactly how the result was found and repeat the same analysis on new data.",
+      "No, findings from exploring data can never be trusted.",
+      "Yes, that's what the corrections are for.",
+      "Yes, if the corrected p-value is still below 0.05."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Kass and colleagues write that when p-values follow extensive looks at the data, they no longer have their usual interpretation. Methods such as the False Discovery Rate can help adjust for some obvious kinds of data snooping, but the only truly reliable solution is to record the procedures that produced the key results, and the features of the data they were applied to, and then replicate the same analysis using new data, ideally by an independent investigator.",
+     "sources": [
+      {
+       "id": "kass-2016-statistics",
+       "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+      }
+     ],
+     "moral": "What exploring finds, new data must confirm.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0088b",
+     "qid": "stat-064",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A finding with p < 0.05 is more likely to be true than false.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Not necessarily. It also depends on how likely the relationship was to be true before the study, the study's power, and bias; where most tested ideas are long shots, most significant findings can be false.",
+      "Yes, if the study was peer reviewed.",
+      "Yes, that's what p < 0.05 means.",
+      "No, findings with p < 0.05 are usually false in every field."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis shows that the chance a claimed finding is true depends on the pre-study odds that the relationship is real, the study's power and the significance level, and that bias and many teams testing the same question lower it further. In his worked example of a genetic study testing 100,000 variants, a significant result raises the probability of a true association only to about 12 in 10,000.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Significance can't overcome long odds.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0088c",
+     "qid": "stat-065",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "A small exploratory study reports an effect much larger, and far more significant, than anything seen before in its field.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Be more skeptical, not less: in many fields, effects that are too large and too significant are more likely signs of bias. Look for what might have gone wrong, and wait for replication.",
+      "Accept it, since a small p-value rules out bias.",
+      "Accept it: a huge effect can't be a fluke.",
+      "Ignore it: small studies are never useful."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Ioannidis writes that investigators have traditionally greeted large and highly significant effects with excitement, but that in most fields of modern research effects that are too large and too significant may be more likely to be signs of large bias. They should lead to careful critical thinking about what might have gone wrong with the data, analyses and results.",
+     "sources": [
+      {
+       "id": "ioannidis-2005",
+       "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+       "url": "https://doi.org/10.1371/journal.pmed.0020124"
+      }
+     ],
+     "moral": "Too good to be true deserves a second look.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -20131,6 +20973,890 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "moral": "Small samples exaggerate.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-ai-040",
+   "serial": 289,
+   "concept": "ai-in-research",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "ai-040",
+   "kind": "choice",
+   "type": "ai-in-research",
+   "style": "spot-the-flaw",
+   "label": "AI in Research",
+   "lead": "The study",
+   "prompt": "A paper tries many machine-learning methods on a dataset and reports only the one that performed best, as its main result.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing; reporting the best method is the point.",
+    "Only that the best method's name should be in the title.",
+    "Only that it should have tried even more methods.",
+    "Reporting only the best of many tries overstates how well the approach works. The paper should report everything it tried."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis's fourth corollary notes that fields using commonly agreed analytical methods may yield more true findings than fields where analytical methods are still being experimented with, such as artificial intelligence methods, and only the \"best\" results are reported. Flexibility in analysis gives bias more room to turn a negative result into a positive one.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "The best of many tries isn't a typical result.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-058",
+   "serial": 290,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-058",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "A dataset you've been given has the value 999 in several cells of its age column.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Replace each 999 with the average age.",
+    "Leave it; the extreme values will average out.",
+    "Find out what 999 means. It may be a code for a missing value, and the software must treat it as missing, not as an age.",
+    "Delete those rows without checking."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues advise that missing values must be recognizable as such by the software: 999 may mean the number 999, or it could be a code for \"we have no clue\". Units should be understood and recorded consistently, data should be scanned for anomalies, and analysts should try to understand how the data arrived at their desk.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Know what every value means before you analyze it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-059",
+   "serial": 291,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-059",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "The best time to bring a statistician into a study is after the data are collected.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, there is nothing to analyze before then.",
+    "No, a statistician is only needed if the results are surprising.",
+    "No. Statistical advice is most useful at the design stage; careful planning of data collection can make the analysis simpler and more rigorous.",
+    "Yes, involving them earlier only adds cost."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues' third rule is \"Plan ahead, really ahead\". Asking questions at the design stage can save headaches at the analysis stage, and collaborations with statisticians work best when started early. They quote R. A. Fisher: consulting a statistician after an experiment is finished is often merely asking for a post-mortem, to say what the experiment died of.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Plan the analysis before the data.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-060",
+   "serial": 292,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-060",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "A more complex statistical model is always better than a simple one, because it captures more detail.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, a simple model is always enough.",
+    "No. All else being equal, start simple and add only the complexity the data really need, such as for dependence between observations, missing data or confounding.",
+    "Yes, reviewers expect complex models.",
+    "Yes, more detail always means more accuracy."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues' sixth rule is \"Keep it simple\": all else being equal, simplicity trumps complexity, so start with simple approaches and add complexity only as needed. They also note that real data have structure, such as dependence, missing data, confounding and sampling biases, that can require more complex models, and that good design often lets simple methods give strong results.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Add complexity only when the data demand it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-061",
+   "serial": 293,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-061",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "An imaging study of children with hyperactivity drops the scans that couldn't be used because the child moved, and analyzes the rest.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Only that the study should have used more scanners.",
+    "The missing scans may come mostly from the most hyperactive children, so the remaining data could give a misleading picture. Ask why data are missing.",
+    "Nothing; unusable scans should always be dropped.",
+    "Only that the scans should have been shorter."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues urge analysts to ask why data are missing, and whether they were lost through a mechanism related to the research question. Their example is a developmental imaging study of attention deficit hyperactivity disorder, in which data may have been lost from the children with the most severe hyperactivity because they could not sit still in the scanner.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Ask who is missing, and why.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-062",
+   "serial": 294,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-062",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Discovery studies that test thousands of possible relationships produce findings as trustworthy as a confirmatory trial testing one.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. When many relationships are tested and few are real, any single claimed finding is much less likely to be true; confirmatory designs give more reliable findings.",
+    "No, discovery studies never find anything real.",
+    "Yes, because testing more relationships gives more evidence.",
+    "Yes, a significant result is equally trustworthy in either."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis's third corollary: the greater the number, and the less the selection, of relationships tested in a field, the less likely its findings are to be true. Findings are more likely true in confirmatory designs, such as large phase III randomized trials, than in hypothesis-generating experiments; high-throughput discovery research should have very low odds that each claimed relationship is true.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "The more you test, the less each hit means.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-063",
+   "serial": 295,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-063",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Reproducing a study's results and replicating them are the same thing.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, replicating means rerunning the original code.",
+    "Yes, the two words are interchangeable.",
+    "No, reproducing means collecting new data.",
+    "No. Reproducing means getting the same results from the same data and analysis; replicating means repeating the study and analysis with new data, ideally by an independent team."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues distinguish the two. Replication means repeating the analysis on new data, ideally by an independent investigator, and is the only fully reliable check on results found by exploring data. Reproducibility is a lower, easier standard: given the same data and a complete description of the analysis, it should be possible to reproduce the tables, figures and statistical inferences.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Same data, same answer; new data, same finding.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-039",
+   "serial": 296,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-039",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Only financial conflicts of interest can bias research.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as the funding is disclosed.",
+    "No. Belief in a theory, commitment to one's own earlier findings, and career pressures such as promotion can also bias results and interpretations.",
+    "Yes, other interests don't affect results.",
+    "No, but non-financial bias is too rare to matter."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis's fifth corollary is that the greater the financial and other interests and prejudices in a field, the less likely its findings are to be true. He notes that prejudice need not have financial roots: scientists may be biased by belief in a theory or commitment to their own findings, and studies done mainly to earn promotion or tenure can also lead to distorted results and interpretations.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Not every conflict of interest involves money.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-040",
+   "serial": 297,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-040",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "A field has no agreed way to measure its main outcome, so each study devises its own scale and analysis.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "It makes no difference to how reliable the findings are.",
+    "Be more cautious about its findings: flexibility in outcomes and analyses makes it easier to turn a negative result into a positive one. Agreed outcomes and standard methods make findings more reliable.",
+    "Ignore the field: findings without an agreed outcome are always false.",
+    "Trust it more: each team chose the best measure for its study."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis's fourth corollary: the greater the flexibility in designs, definitions, outcomes and analyses in a field, the less likely its findings are to be true, because flexibility can turn \"negative\" results into \"positive\" ones. True findings may be more common when outcomes are unequivocal and universally agreed, such as death, than when many different outcome scales are devised.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Flexibility gives bias room to work.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-041",
+   "serial": 298,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-041",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "In a hot field with many competing teams, a single team's exciting finding is especially likely to be true.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, the opposite. With many teams racing on the same questions, each team's isolated finding is less likely to be true, and striking claims are often followed by refutations.",
+    "Yes, because many experts are working on it.",
+    "Yes, competition makes teams more careful.",
+    "No, findings in hot fields are always false."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis's sixth corollary: the hotter a scientific field, with more teams involved, the less likely its findings are to be true. Isolated findings are less likely to be true when many teams test the same questions, and racing to beat competitors pushes teams to publish their most impressive positive results. This may explain why great excitement in a field is often followed rapidly by disappointment.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "A crowded race favors flashy claims.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-042",
+   "serial": 299,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-042",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "If many studies in a field all find effects of a similar size, the effects must be real.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, if each study is statistically significant.",
+    "No, consistent results are always a sign of fraud.",
+    "Yes, consistency across studies proves an effect.",
+    "Not necessarily. If the studies share the same biases, consistent effects may just measure those biases rather than anything real."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis describes \"null fields\", where there is nothing true to find. Without bias, observed effects would vary by chance around no effect, so effects that are claimed consistently in such a field are simply measuring the net bias in that literature. His hypothetical example is a literature that links 60 nutrients to a tumor with similar modest relative risks, when none of them actually matters.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Agreement can come from shared bias.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-030",
+   "serial": 300,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-030",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You are reviewing a paper whose groups have three to six animals each. All of its figures are bar graphs of means and standard errors.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Accept them; bar graphs are standard in the field.",
+    "Ask for the standard deviation instead, and nothing more.",
+    "Ask the authors to drop the figures and use tables.",
+    "Ask the authors to show the individual data points, for example in dot plots, so readers can see the distributions, outliers and sample sizes."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues recommend that journals change their editorial policies and peer review practices to discourage bar graphs of continuous data and encourage univariate scatterplots, box plots and histograms. For small samples, showing every data point lets readers detect violations of statistical assumptions and judge whether other analyses would have given different results.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Ask to see the data behind the bars.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-031",
+   "serial": 301,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-031",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A paper's statistics section says only which software package and version were used for the analysis.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing; naming the software and version is enough.",
+    "Only that it should name a more popular package.",
+    "Only that the version number is unnecessary.",
+    "Naming the software doesn't explain the analysis: the paper should say which methods were used and why they suit the scientific question."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues write that statistical software provides tools to assist analyses, not define them. Citing a specific algorithm or package in the Methods can help, but should not substitute for explaining why a statistical method was chosen to answer the question. Readers will want to judge whether the technique fits the question, so spell it out.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Software is a tool, not a reason.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-032",
+   "serial": 302,
+   "concept": "peer-review",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rev-032",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "spot-the-flaw",
+   "label": "Peer Review",
+   "lead": "The study",
+   "prompt": "A paper compares two groups with a nonparametric test, a rank-based test chosen because the data are skewed, but its text and figures report means.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The summaries don't match the analysis: with nonparametric tests, report medians, and for paired data, the median of the differences.",
+    "Only that it should have used more decimal places.",
+    "Only that the test should be replaced with a t-test.",
+    "Nothing; means are always the right summary."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues found that more than half of the authors who used nonparametric tests showed means. They advise showing medians whenever nonparametric tests are used, since medians are often preferred when the mean is misleading because of outliers or skew. For paired data, they advise reporting the median difference, which is not the same as the difference between the medians.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Summarize the data the way you test it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-033",
+   "serial": 303,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-033",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "A paper fits a straight line to its data and reports that the model fits well, but shows no plot of the data or of the residuals.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask for more decimal places in the fit statistic.",
+    "Ask for plots of the data and the residuals, to check whether a straight line and the model's other assumptions are reasonable.",
+    "Ask the authors to fit a more complex model instead.",
+    "Accept it; a good fit statistic settles it."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues advise checking assumptions: whether a linear model is appropriate is an empirical question, and assumptions such as independence, missing data and systematic bias can also be violated. Plots of the data and of residuals from the fit help evaluate assumptions and model fit, and several models can \"pass the fit test\" on the same data.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "A good fit number isn't proof of the right model.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-031",
+   "serial": 304,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-031",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "A finding based on a dataset covering millions of people can't be badly biased; its size takes care of that.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Size reduces random noise, not bias from how the data were collected; a huge dataset can be precisely wrong.",
+    "No, large datasets are always less reliable than small ones.",
+    "Yes, if the data were collected automatically.",
+    "Yes, bias averages out in large datasets."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues write that big data makes concerns about bias more important, not less. Their example is an internet-search-based flu tracker that debuted with great excitement in 2008 but overestimated the prevalence of influenza by nearly 50%, largely because of bias in the way the data were collected. They also note that uncertainty estimates from big data tend to be overly optimistic.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "More data shrinks noise, not bias.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-032",
+   "serial": 305,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-032",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "You want to cite a striking finding from a single study. Several later studies of the same question found no effect.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Describe the whole body of evidence, not just the striking study; one team's significant result is misleading on its own.",
+    "Cite only the striking study; it's the most interesting.",
+    "Cite only the later studies, and leave out the first.",
+    "Cite the striking study, since it was published first."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis writes that most research questions are addressed by many teams, and it is misleading to emphasize the statistically significant findings of any single team: what matters is the totality of the evidence. A significant result in one report gives only a partial picture without knowing how much testing has been done elsewhere in the field.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Cite the evidence, not the headline.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-057",
+   "serial": 306,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-057",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A bar graph of each group's mean, with error bars, shows readers what they need to know about continuous data.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Many different sets of data can produce the same bar graph, and the full data may point to different conclusions than the summary does.",
+    "No, continuous data should only be shown in tables.",
+    "Yes, the mean and error bar summarize the data completely.",
+    "Yes, as long as the error bars show the standard deviation."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues explain that bar graphs are designed for categorical variables, yet are widely used for continuous data. Many different distributions can lead to the same bar graph, and the full data may suggest different conclusions: in their examples, an apparent difference is driven by one outlier, or hides two distinct clusters. Summaries also lead readers to assume the data are normally distributed with no outliers.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Show the data, not just the mean.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-058",
+   "serial": 307,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-058",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "With only four measurements in each group, a box plot is the best way to show how the data are distributed.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, box plots show the median and the spread at a glance.",
+    "No. With so few values, show every point, for example in a dot plot; box plots and histograms are hard to interpret with this little data.",
+    "No, a histogram is better for small groups.",
+    "No, a bar graph of the mean is clearer for small groups."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues found that in physiology papers the median of the smallest group size in a figure was four. They write that summary statistics are only meaningful when there are enough data to summarize, and recommend univariate scatterplots (dot plots of every value) for such small samples, since box plots and histograms would be difficult to interpret.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Too few points to summarize? Show them all.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-059",
+   "serial": 308,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-059",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Error bars showing the standard error and error bars showing the standard deviation give the same picture of how spread out the data are.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, they are two names for the same quantity.",
+    "No, the standard error is always the larger of the two.",
+    "Yes, as long as the groups are the same size.",
+    "No. The standard deviation describes the spread of the data; the standard error describes how precisely the mean is estimated, and is smaller, so it makes groups look more different."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues explain that the standard deviation measures variation in the sample, while the standard error measures the accuracy of the mean and equals the standard deviation divided by the square root of the sample size. Showing the standard error instead of the standard deviation magnifies the apparent visual differences between groups, especially when group sizes differ. Most bar graphs in the papers they reviewed showed the standard error.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Know which spread your error bars show.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-060",
+   "serial": 309,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-060",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "Each participant is measured under two conditions. The paper shows the results as two bars, one per condition, each with its mean and an error bar.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Only that the bars should be in different colors.",
+    "Only that the error bars should show the standard deviation.",
+    "Nothing; two bars are the standard way to show two conditions.",
+    "The bars hide the pairing: readers can't see whether each person changed in the same direction. Show each participant's two values linked, or the differences."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Weissgerber and colleagues note that bar graphs of paired data wrongly suggest the groups are independent, and give no information about whether changes are consistent across individuals. In their examples, data with nearly identical means and error bars show every person improving, no consistent change, or separate responders and non-responders. Scatterplots that link each person's values, or plot the differences, reveal these patterns.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "Paired data deserve a paired picture.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-061",
+   "serial": 310,
+   "concept": "statistics",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "stat-061",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "spot-the-flaw",
+   "label": "Statistics",
+   "lead": "The study",
+   "prompt": "A team records 1,000 measurements from each of three animals and calculates a standard error as if they had 3,000 independent observations.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Only that they should report the standard deviation instead.",
+    "Measurements from the same animal are not independent, so this standard error greatly understates the real uncertainty; the study has only three animals.",
+    "Only that 1,000 measurements per animal is more than needed.",
+    "Nothing; more measurements always mean a smaller standard error."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues warn that a common mistake is calculating standard errors without taking into account dependencies among the data, which usually means a substantial underestimate of the real uncertainty. They add that big data is not always as big as it looks: a large number of measurements on a small number of samples requires very careful estimation of the standard error, because those measurements are likely to be dependent.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Many measurements of few things are still few things.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-062",
+   "serial": 311,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-062",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "If the correlation between two variables is close to zero, they are unrelated.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, a correlation near zero means no relationship of any kind.",
+    "Not necessarily. The usual (Pearson) correlation measures only straight-line association; variables can be strongly related in a curved way and still have a correlation near zero.",
+    "No, a correlation near zero means one causes the other.",
+    "Yes, if the sample is large."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues point out that the ordinary correlation coefficient, also called the Pearson correlation, is a measure of linear association. Linearity often works as a first approximation, but whether a linear model is appropriate for a given set of data is an empirical question that should be investigated, for example by plotting the data.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "Zero correlation rules out only a straight line.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-063",
+   "serial": 312,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-063",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "Correcting for multiple comparisons fully solves the problem of findings that turned up while exploring the data.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Corrections help in some cases, but the only truly reliable check is to record exactly how the result was found and repeat the same analysis on new data.",
+    "No, findings from exploring data can never be trusted.",
+    "Yes, that's what the corrections are for.",
+    "Yes, if the corrected p-value is still below 0.05."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Kass and colleagues write that when p-values follow extensive looks at the data, they no longer have their usual interpretation. Methods such as the False Discovery Rate can help adjust for some obvious kinds of data snooping, but the only truly reliable solution is to record the procedures that produced the key results, and the features of the data they were applied to, and then replicate the same analysis using new data, ideally by an independent investigator.",
+   "sources": [
+    {
+     "id": "kass-2016-statistics",
+     "citation": "Kass, R. E., Caffo, B. S., Davidian, M., Meng, X.-L., Yu, B., and Reid, N. \"Ten Simple Rules for Effective Statistical Practice.\" PLoS Computational Biology 12(6): e1004961, 2016.",
+     "url": "https://doi.org/10.1371/journal.pcbi.1004961"
+    }
+   ],
+   "moral": "What exploring finds, new data must confirm.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-064",
+   "serial": 313,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-064",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A finding with p < 0.05 is more likely to be true than false.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Not necessarily. It also depends on how likely the relationship was to be true before the study, the study's power, and bias; where most tested ideas are long shots, most significant findings can be false.",
+    "Yes, if the study was peer reviewed.",
+    "Yes, that's what p < 0.05 means.",
+    "No, findings with p < 0.05 are usually false in every field."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis shows that the chance a claimed finding is true depends on the pre-study odds that the relationship is real, the study's power and the significance level, and that bias and many teams testing the same question lower it further. In his worked example of a genetic study testing 100,000 variants, a significant result raises the probability of a true association only to about 12 in 10,000.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Significance can't overcome long odds.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-065",
+   "serial": 314,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-065",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "A small exploratory study reports an effect much larger, and far more significant, than anything seen before in its field.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Be more skeptical, not less: in many fields, effects that are too large and too significant are more likely signs of bias. Look for what might have gone wrong, and wait for replication.",
+    "Accept it, since a small p-value rules out bias.",
+    "Accept it: a huge effect can't be a fluke.",
+    "Ignore it: small studies are never useful."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Ioannidis writes that investigators have traditionally greeted large and highly significant effects with excitement, but that in most fields of modern research effects that are too large and too significant may be more likely to be signs of large bias. They should lead to careful critical thinking about what might have gone wrong with the data, analyses and results.",
+   "sources": [
+    {
+     "id": "ioannidis-2005",
+     "citation": "Ioannidis, J. P. A. \"Why Most Published Research Findings Are False.\" PLoS Medicine 2(8): e124, 2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.",
+     "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    }
+   ],
+   "moral": "Too good to be true deserves a second look.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

@@ -613,3 +613,95 @@
   moral: "The judgment is the reviewer's job."
   review: reviewed
   reviewed_by: MAH
+
+- id: rev-030
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing a paper whose groups have three to six animals each. All of its
+    figures are bar graphs of means and standard errors.
+  choices:
+    - text: "Ask the authors to show the individual data points, for example in dot plots, so readers can see the distributions, outliers and sample sizes."
+      best: true
+    - text: "Accept them; bar graphs are standard in the field."
+    - text: "Ask for the standard deviation instead, and nothing more."
+    - text: "Ask the authors to drop the figures and use tables."
+  research_shows: >
+    Weissgerber and colleagues recommend that journals change their editorial policies and
+    peer review practices to discourage bar graphs of continuous data and encourage
+    univariate scatterplots, box plots and histograms. For small samples, showing every data
+    point lets readers detect violations of statistical assumptions and judge whether other
+    analyses would have given different results.
+  sources: [weissgerber-2015-graphs]
+  moral: "Ask to see the data behind the bars."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-031
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A paper's statistics section says only which software package and version were used for
+    the analysis.
+  choices:
+    - text: "Naming the software doesn't explain the analysis: the paper should say which methods were used and why they suit the scientific question."
+      best: true
+    - text: "Nothing; naming the software and version is enough."
+    - text: "Only that it should name a more popular package."
+    - text: "Only that the version number is unnecessary."
+  research_shows: >
+    Kass and colleagues write that statistical software provides tools to assist analyses,
+    not define them. Citing a specific algorithm or package in the Methods can help, but
+    should not substitute for explaining why a statistical method was chosen to answer the
+    question. Readers will want to judge whether the technique fits the question, so spell
+    it out.
+  sources: [kass-2016-statistics]
+  moral: "Software is a tool, not a reason."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-032
+  type: peer-review
+  style: spot-the-flaw
+  prompt: >
+    A paper compares two groups with a nonparametric test, a rank-based test chosen because
+    the data are skewed, but its text and figures report means.
+  choices:
+    - text: "The summaries don't match the analysis: with nonparametric tests, report medians, and for paired data, the median of the differences."
+      best: true
+    - text: "Nothing; means are always the right summary."
+    - text: "Only that it should have used more decimal places."
+    - text: "Only that the test should be replaced with a t-test."
+  research_shows: >
+    Weissgerber and colleagues found that more than half of the authors who used
+    nonparametric tests showed means. They advise showing medians whenever nonparametric
+    tests are used, since medians are often preferred when the mean is misleading because of
+    outliers or skew. For paired data, they advise reporting the median difference, which is
+    not the same as the difference between the medians.
+  sources: [weissgerber-2015-graphs]
+  moral: "Summarize the data the way you test it."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rev-033
+  type: peer-review
+  style: scene
+  prompt: >
+    A paper fits a straight line to its data and reports that the model fits well, but shows
+    no plot of the data or of the residuals.
+  choices:
+    - text: "Ask for plots of the data and the residuals, to check whether a straight line and the model's other assumptions are reasonable."
+      best: true
+    - text: "Accept it; a good fit statistic settles it."
+    - text: "Ask the authors to fit a more complex model instead."
+    - text: "Ask for more decimal places in the fit statistic."
+  research_shows: >
+    Kass and colleagues advise checking assumptions: whether a linear model is appropriate
+    is an empirical question, and assumptions such as independence, missing data and
+    systematic bias can also be violated. Plots of the data and of residuals from the fit
+    help evaluate assumptions and model fit, and several models can "pass the fit test" on
+    the same data.
+  sources: [kass-2016-statistics]
+  moral: "A good fit number isn't proof of the right model."
+  review: reviewed
+  reviewed_by: MAH

@@ -821,3 +821,26 @@
   moral: "Impressive numbers still need checking."
   review: reviewed
   reviewed_by: MAH
+
+- id: ai-040
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    A paper tries many machine-learning methods on a dataset and reports only the one that
+    performed best, as its main result.
+  choices:
+    - text: "Reporting only the best of many tries overstates how well the approach works. The paper should report everything it tried."
+      best: true
+    - text: "Nothing; reporting the best method is the point."
+    - text: "Only that it should have tried even more methods."
+    - text: "Only that the best method's name should be in the title."
+  research_shows: >
+    Ioannidis's fourth corollary notes that fields using commonly agreed analytical methods
+    may yield more true findings than fields where analytical methods are still being
+    experimented with, such as artificial intelligence methods, and only the "best" results
+    are reported. Flexibility in analysis gives bias more room to turn a negative result
+    into a positive one.
+  sources: [ioannidis-2005]
+  moral: "The best of many tries isn't a typical result."
+  review: reviewed
+  reviewed_by: MAH

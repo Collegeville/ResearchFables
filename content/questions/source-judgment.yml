@@ -634,3 +634,46 @@
   moral: "Cite yourself when it helps the reader."
   review: reviewed
   reviewed_by: MAH
+
+- id: src-031
+  type: source-judgment
+  style: assumption-check
+  prompt: >
+    A finding based on a dataset covering millions of people can't be badly biased; its size
+    takes care of that.
+  choices:
+    - text: "No. Size reduces random noise, not bias from how the data were collected; a huge dataset can be precisely wrong."
+      best: true
+    - text: "Yes, bias averages out in large datasets."
+    - text: "Yes, if the data were collected automatically."
+    - text: "No, large datasets are always less reliable than small ones."
+  research_shows: >
+    Kass and colleagues write that big data makes concerns about bias more important, not
+    less. Their example is an internet-search-based flu tracker that debuted with great
+    excitement in 2008 but overestimated the prevalence of influenza by nearly 50%, largely
+    because of bias in the way the data were collected. They also note that uncertainty
+    estimates from big data tend to be overly optimistic.
+  sources: [kass-2016-statistics]
+  moral: "More data shrinks noise, not bias."
+  review: draft
+
+- id: src-032
+  type: source-judgment
+  style: scene
+  prompt: >
+    You want to cite a striking finding from a single study. Several later studies of the
+    same question found no effect.
+  choices:
+    - text: "Describe the whole body of evidence, not just the striking study; one team's significant result is misleading on its own."
+      best: true
+    - text: "Cite only the striking study; it's the most interesting."
+    - text: "Cite only the later studies, and leave out the first."
+    - text: "Cite the striking study, since it was published first."
+  research_shows: >
+    Ioannidis writes that most research questions are addressed by many teams, and it is
+    misleading to emphasize the statistically significant findings of any single team: what
+    matters is the totality of the evidence. A significant result in one report gives only a
+    partial picture without knowing how much testing has been done elsewhere in the field.
+  sources: [ioannidis-2005]
+  moral: "Cite the evidence, not the headline."
+  review: draft

@@ -1181,3 +1181,130 @@
   moral: "Predict forward, test forward."
   review: reviewed
   reviewed_by: MAH
+
+- id: design-058
+  type: study-design
+  style: scene
+  prompt: >
+    A dataset you've been given has the value 999 in several cells of its age column.
+  choices:
+    - text: "Find out what 999 means. It may be a code for a missing value, and the software must treat it as missing, not as an age."
+      best: true
+    - text: "Leave it; the extreme values will average out."
+    - text: "Delete those rows without checking."
+    - text: "Replace each 999 with the average age."
+  research_shows: >
+    Kass and colleagues advise that missing values must be recognizable as such by the
+    software: 999 may mean the number 999, or it could be a code for "we have no clue".
+    Units should be understood and recorded consistently, data should be scanned for
+    anomalies, and analysts should try to understand how the data arrived at their desk.
+  sources: [kass-2016-statistics]
+  moral: "Know what every value means before you analyze it."
+  review: draft
+
+- id: design-059
+  type: study-design
+  style: assumption-check
+  prompt: >
+    The best time to bring a statistician into a study is after the data are collected.
+  choices:
+    - text: "No. Statistical advice is most useful at the design stage; careful planning of data collection can make the analysis simpler and more rigorous."
+      best: true
+    - text: "Yes, there is nothing to analyze before then."
+    - text: "Yes, involving them earlier only adds cost."
+    - text: "No, a statistician is only needed if the results are surprising."
+  research_shows: >
+    Kass and colleagues' third rule is "Plan ahead, really ahead". Asking questions at the
+    design stage can save headaches at the analysis stage, and collaborations with
+    statisticians work best when started early. They quote R. A. Fisher: consulting a
+    statistician after an experiment is finished is often merely asking for a post-mortem,
+    to say what the experiment died of.
+  sources: [kass-2016-statistics]
+  moral: "Plan the analysis before the data."
+  review: draft
+
+- id: design-060
+  type: study-design
+  style: assumption-check
+  prompt: >
+    A more complex statistical model is always better than a simple one, because it captures
+    more detail.
+  choices:
+    - text: "No. All else being equal, start simple and add only the complexity the data really need, such as for dependence between observations, missing data or confounding."
+      best: true
+    - text: "Yes, more detail always means more accuracy."
+    - text: "Yes, reviewers expect complex models."
+    - text: "No, a simple model is always enough."
+  research_shows: >
+    Kass and colleagues' sixth rule is "Keep it simple": all else being equal, simplicity
+    trumps complexity, so start with simple approaches and add complexity only as needed.
+    They also note that real data have structure, such as dependence, missing data,
+    confounding and sampling biases, that can require more complex models, and that good
+    design often lets simple methods give strong results.
+  sources: [kass-2016-statistics]
+  moral: "Add complexity only when the data demand it."
+  review: draft
+
+- id: design-061
+  type: study-design
+  style: spot-the-flaw
+  prompt: >
+    An imaging study of children with hyperactivity drops the scans that couldn't be used
+    because the child moved, and analyzes the rest.
+  choices:
+    - text: "The missing scans may come mostly from the most hyperactive children, so the remaining data could give a misleading picture. Ask why data are missing."
+      best: true
+    - text: "Nothing; unusable scans should always be dropped."
+    - text: "Only that the study should have used more scanners."
+    - text: "Only that the scans should have been shorter."
+  research_shows: >
+    Kass and colleagues urge analysts to ask why data are missing, and whether they were
+    lost through a mechanism related to the research question. Their example is a
+    developmental imaging study of attention deficit hyperactivity disorder, in which data
+    may have been lost from the children with the most severe hyperactivity because they
+    could not sit still in the scanner.
+  sources: [kass-2016-statistics]
+  moral: "Ask who is missing, and why."
+  review: draft
+
+- id: design-062
+  type: study-design
+  style: assumption-check
+  prompt: >
+    Discovery studies that test thousands of possible relationships produce findings as
+    trustworthy as a confirmatory trial testing one.
+  choices:
+    - text: "No. When many relationships are tested and few are real, any single claimed finding is much less likely to be true; confirmatory designs give more reliable findings."
+      best: true
+    - text: "Yes, a significant result is equally trustworthy in either."
+    - text: "Yes, because testing more relationships gives more evidence."
+    - text: "No, discovery studies never find anything real."
+  research_shows: >
+    Ioannidis's third corollary: the greater the number, and the less the selection, of
+    relationships tested in a field, the less likely its findings are to be true. Findings
+    are more likely true in confirmatory designs, such as large phase III randomized trials,
+    than in hypothesis-generating experiments; high-throughput discovery research should
+    have very low odds that each claimed relationship is true.
+  sources: [ioannidis-2005]
+  moral: "The more you test, the less each hit means."
+  review: draft
+
+- id: design-063
+  type: study-design
+  style: assumption-check
+  prompt: "Reproducing a study's results and replicating them are the same thing."
+  choices:
+    - text: "No. Reproducing means getting the same results from the same data and analysis; replicating means repeating the study and analysis with new data, ideally by an independent team."
+      best: true
+    - text: "Yes, the two words are interchangeable."
+    - text: "No, replicating means rerunning the original code."
+    - text: "No, reproducing means collecting new data."
+  research_shows: >
+    Kass and colleagues distinguish the two. Replication means repeating the analysis on new
+    data, ideally by an independent investigator, and is the only fully reliable check on
+    results found by exploring data. Reproducibility is a lower, easier standard: given the
+    same data and a complete description of the analysis, it should be possible to reproduce
+    the tables, figures and statistical inferences.
+  sources: [kass-2016-statistics]
+  moral: "Same data, same answer; new data, same finding."
+  review: draft

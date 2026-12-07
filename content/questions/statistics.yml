@@ -1179,3 +1179,200 @@
   moral: "Small samples exaggerate."
   review: reviewed
   reviewed_by: MAH
+
+- id: stat-057
+  type: statistics
+  style: assumption-check
+  prompt: >
+    A bar graph of each group's mean, with error bars, shows readers what they need to know
+    about continuous data.
+  choices:
+    - text: "No. Many different sets of data can produce the same bar graph, and the full data may point to different conclusions than the summary does."
+      best: true
+    - text: "Yes, the mean and error bar summarize the data completely."
+    - text: "Yes, as long as the error bars show the standard deviation."
+    - text: "No, continuous data should only be shown in tables."
+  research_shows: >
+    Weissgerber and colleagues explain that bar graphs are designed for categorical
+    variables, yet are widely used for continuous data. Many different distributions can
+    lead to the same bar graph, and the full data may suggest different conclusions: in
+    their examples, an apparent difference is driven by one outlier, or hides two distinct
+    clusters. Summaries also lead readers to assume the data are normally distributed with
+    no outliers.
+  sources: [weissgerber-2015-graphs]
+  moral: "Show the data, not just the mean."
+  review: draft
+
+- id: stat-058
+  type: statistics
+  style: assumption-check
+  prompt: >
+    With only four measurements in each group, a box plot is the best way to show how the
+    data are distributed.
+  choices:
+    - text: "No. With so few values, show every point, for example in a dot plot; box plots and histograms are hard to interpret with this little data."
+      best: true
+    - text: "Yes, box plots show the median and the spread at a glance."
+    - text: "No, a histogram is better for small groups."
+    - text: "No, a bar graph of the mean is clearer for small groups."
+  research_shows: >
+    Weissgerber and colleagues found that in physiology papers the median of the smallest
+    group size in a figure was four. They write that summary statistics are only meaningful
+    when there are enough data to summarize, and recommend univariate scatterplots (dot
+    plots of every value) for such small samples, since box plots and histograms would be
+    difficult to interpret.
+  sources: [weissgerber-2015-graphs]
+  moral: "Too few points to summarize? Show them all."
+  review: draft
+
+- id: stat-059
+  type: statistics
+  style: assumption-check
+  prompt: >
+    Error bars showing the standard error and error bars showing the standard deviation give
+    the same picture of how spread out the data are.
+  choices:
+    - text: "No. The standard deviation describes the spread of the data; the standard error describes how precisely the mean is estimated, and is smaller, so it makes groups look more different."
+      best: true
+    - text: "Yes, they are two names for the same quantity."
+    - text: "Yes, as long as the groups are the same size."
+    - text: "No, the standard error is always the larger of the two."
+  research_shows: >
+    Weissgerber and colleagues explain that the standard deviation measures variation in the
+    sample, while the standard error measures the accuracy of the mean and equals the
+    standard deviation divided by the square root of the sample size. Showing the standard
+    error instead of the standard deviation magnifies the apparent visual differences
+    between groups, especially when group sizes differ. Most bar graphs in the papers they
+    reviewed showed the standard error.
+  sources: [weissgerber-2015-graphs]
+  moral: "Know which spread your error bars show."
+  review: draft
+
+- id: stat-060
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Each participant is measured under two conditions. The paper shows the results as two
+    bars, one per condition, each with its mean and an error bar.
+  choices:
+    - text: "The bars hide the pairing: readers can't see whether each person changed in the same direction. Show each participant's two values linked, or the differences."
+      best: true
+    - text: "Nothing; two bars are the standard way to show two conditions."
+    - text: "Only that the error bars should show the standard deviation."
+    - text: "Only that the bars should be in different colors."
+  research_shows: >
+    Weissgerber and colleagues note that bar graphs of paired data wrongly suggest the
+    groups are independent, and give no information about whether changes are consistent
+    across individuals. In their examples, data with nearly identical means and error bars
+    show every person improving, no consistent change, or separate responders and
+    non-responders. Scatterplots that link each person's values, or plot the differences,
+    reveal these patterns.
+  sources: [weissgerber-2015-graphs]
+  moral: "Paired data deserve a paired picture."
+  review: draft
+
+- id: stat-061
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A team records 1,000 measurements from each of three animals and calculates a standard
+    error as if they had 3,000 independent observations.
+  choices:
+    - text: "Measurements from the same animal are not independent, so this standard error greatly understates the real uncertainty; the study has only three animals."
+      best: true
+    - text: "Nothing; more measurements always mean a smaller standard error."
+    - text: "Only that 1,000 measurements per animal is more than needed."
+    - text: "Only that they should report the standard deviation instead."
+  research_shows: >
+    Kass and colleagues warn that a common mistake is calculating standard errors without
+    taking into account dependencies among the data, which usually means a substantial
+    underestimate of the real uncertainty. They add that big data is not always as big as it
+    looks: a large number of measurements on a small number of samples requires very careful
+    estimation of the standard error, because those measurements are likely to be dependent.
+  sources: [kass-2016-statistics]
+  moral: "Many measurements of few things are still few things."
+  review: draft
+
+- id: stat-062
+  type: statistics
+  style: assumption-check
+  prompt: "If the correlation between two variables is close to zero, they are unrelated."
+  choices:
+    - text: "Not necessarily. The usual (Pearson) correlation measures only straight-line association; variables can be strongly related in a curved way and still have a correlation near zero."
+      best: true
+    - text: "Yes, a correlation near zero means no relationship of any kind."
+    - text: "Yes, if the sample is large."
+    - text: "No, a correlation near zero means one causes the other."
+  research_shows: >
+    Kass and colleagues point out that the ordinary correlation coefficient, also called the
+    Pearson correlation, is a measure of linear association. Linearity often works as a
+    first approximation, but whether a linear model is appropriate for a given set of data
+    is an empirical question that should be investigated, for example by plotting the data.
+  sources: [kass-2016-statistics]
+  moral: "Zero correlation rules out only a straight line."
+  review: draft
+
+- id: stat-063
+  type: statistics
+  style: assumption-check
+  prompt: >
+    Correcting for multiple comparisons fully solves the problem of findings that turned up
+    while exploring the data.
+  choices:
+    - text: "No. Corrections help in some cases, but the only truly reliable check is to record exactly how the result was found and repeat the same analysis on new data."
+      best: true
+    - text: "Yes, that's what the corrections are for."
+    - text: "Yes, if the corrected p-value is still below 0.05."
+    - text: "No, findings from exploring data can never be trusted."
+  research_shows: >
+    Kass and colleagues write that when p-values follow extensive looks at the data, they no
+    longer have their usual interpretation. Methods such as the False Discovery Rate can
+    help adjust for some obvious kinds of data snooping, but the only truly reliable
+    solution is to record the procedures that produced the key results, and the features of
+    the data they were applied to, and then replicate the same analysis using new data,
+    ideally by an independent investigator.
+  sources: [kass-2016-statistics]
+  moral: "What exploring finds, new data must confirm."
+  review: draft
+
+- id: stat-064
+  type: statistics
+  style: assumption-check
+  prompt: "A finding with p < 0.05 is more likely to be true than false."
+  choices:
+    - text: "Not necessarily. It also depends on how likely the relationship was to be true before the study, the study's power, and bias; where most tested ideas are long shots, most significant findings can be false."
+      best: true
+    - text: "Yes, that's what p < 0.05 means."
+    - text: "Yes, if the study was peer reviewed."
+    - text: "No, findings with p < 0.05 are usually false in every field."
+  research_shows: >
+    Ioannidis shows that the chance a claimed finding is true depends on the pre-study odds
+    that the relationship is real, the study's power and the significance level, and that
+    bias and many teams testing the same question lower it further. In his worked example of
+    a genetic study testing 100,000 variants, a significant result raises the probability of
+    a true association only to about 12 in 10,000.
+  sources: [ioannidis-2005]
+  moral: "Significance can't overcome long odds."
+  review: draft
+
+- id: stat-065
+  type: statistics
+  style: scene
+  prompt: >
+    A small exploratory study reports an effect much larger, and far more significant, than
+    anything seen before in its field.
+  choices:
+    - text: "Be more skeptical, not less: in many fields, effects that are too large and too significant are more likely signs of bias. Look for what might have gone wrong, and wait for replication."
+      best: true
+    - text: "Accept it: a huge effect can't be a fluke."
+    - text: "Accept it, since a small p-value rules out bias."
+    - text: "Ignore it: small studies are never useful."
+  research_shows: >
+    Ioannidis writes that investigators have traditionally greeted large and highly
+    significant effects with excitement, but that in most fields of modern research effects
+    that are too large and too significant may be more likely to be signs of large bias.
+    They should lead to careful critical thinking about what might have gone wrong with the
+    data, analyses and results.
+  sources: [ioannidis-2005]
+  moral: "Too good to be true deserves a second look."
+  review: draft

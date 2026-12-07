@@ -1007,3 +1007,63 @@
   moral: "If you do the statistics, the ethics are yours."
   review: reviewed
   reviewed_by: MAH
+
+- id: stat-049
+  type: statistics
+  style: scene
+  prompt: >
+    An observational study reports that a habit "doubles the risk" of a rare disease. You
+    want to know how much it matters to a person.
+  choices:
+    - text: "Find the absolute risk: how many people out of a group get the disease over a stated period, with and without the habit."
+      best: true
+    - text: "Doubling is a big effect, so it matters a lot."
+    - text: "Doubling means half of people with the habit get the disease."
+    - text: "Relative risk is all you need to judge it."
+  research_shows: >
+    The STROBE checklist asks authors, where relevant, to consider translating estimates of
+    relative risk into absolute risk for a meaningful time period. Doubling a very small
+    risk still leaves a small risk.
+  sources: [strobe-2007]
+  moral: "Double of almost nothing is still almost nothing."
+  review: draft
+
+- id: stat-050
+  type: statistics
+  style: assumption-check
+  prompt: >
+    When a study splits a measurement such as age into groups, it needn't say where the
+    group boundaries were.
+  choices:
+    - text: "No. Reports should give the category boundaries, and explain which groupings were chosen and why."
+      best: true
+    - text: "Right, the boundaries are a technical detail."
+    - text: "Right, as long as there are only a few groups."
+    - text: "No, but only for measurements other than age."
+  research_shows: >
+    The STROBE checklist asks authors to explain how quantitative variables were handled,
+    including which groupings were chosen and why, and to report category boundaries when
+    continuous variables were split into categories.
+  sources: [strobe-2007]
+  moral: "Show where you drew the lines, and why there."
+  review: draft
+
+- id: stat-051
+  type: statistics
+  style: assumption-check
+  prompt: >
+    A study's discussion should interpret its results on their own, without reference to
+    other studies.
+  choices:
+    - text: "No. A cautious interpretation weighs the results against the study's limitations, how many analyses were done, and results from similar studies."
+      best: true
+    - text: "Right, other studies would only confuse the reader."
+    - text: "Right, unless the other studies agree with it."
+    - text: "No, the discussion should only list other studies."
+  research_shows: >
+    The STROBE checklist asks for a cautious overall interpretation of results, considering
+    the study's objectives, its limitations, the multiplicity of analyses, results from
+    similar studies and other relevant evidence.
+  sources: [strobe-2007]
+  moral: "One study is part of a conversation."
+  review: draft

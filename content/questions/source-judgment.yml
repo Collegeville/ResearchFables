@@ -655,7 +655,8 @@
     estimates from big data tend to be overly optimistic.
   sources: [kass-2016-statistics]
   moral: "More data shrinks noise, not bias."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-032
   type: source-judgment
@@ -676,4 +677,5 @@
     partial picture without knowing how much testing has been done elsewhere in the field.
   sources: [ioannidis-2005]
   moral: "Cite the evidence, not the headline."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

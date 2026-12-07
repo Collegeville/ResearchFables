@@ -827,7 +827,8 @@
     can also lead to distorted results and interpretations.
   sources: [ioannidis-2005]
   moral: "Not every conflict of interest involves money."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-040
   type: fair-studies
@@ -849,7 +850,8 @@
     many different outcome scales are devised.
   sources: [ioannidis-2005]
   moral: "Flexibility gives bias room to work."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-041
   type: fair-studies
@@ -871,7 +873,8 @@
     excitement in a field is often followed rapidly by disappointment.
   sources: [ioannidis-2005]
   moral: "A crowded race favors flashy claims."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-042
   type: fair-studies
@@ -892,4 +895,5 @@
     modest relative risks, when none of them actually matters.
   sources: [ioannidis-2005]
   moral: "Agreement can come from shared bias."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -9835,7 +9835,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Show the data, not just the mean.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0080b",
@@ -9864,7 +9864,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Know what every value means before you analyze it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0080c",
@@ -9893,7 +9893,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Not every conflict of interest involves money.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0080d",
@@ -9922,10 +9922,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "More data shrinks noise, not bias.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0081",
@@ -9962,7 +9962,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The best of many tries isn't a typical result.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0081b",
@@ -9991,7 +9991,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask to see the data behind the bars.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0081c",
@@ -10020,7 +10020,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Too few points to summarize? Show them all.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0081d",
@@ -10049,10 +10049,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Plan the analysis before the data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0082",
@@ -10089,7 +10089,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Flexibility gives bias room to work.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0082b",
@@ -10118,7 +10118,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Cite the evidence, not the headline.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0082c",
@@ -10147,10 +10147,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Software is a tool, not a reason.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0083",
@@ -10187,7 +10187,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Know which spread your error bars show.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0083b",
@@ -10216,7 +10216,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Add complexity only when the data demand it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0083c",
@@ -10245,10 +10245,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A crowded race favors flashy claims.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0084",
@@ -10285,7 +10285,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Summarize the data the way you test it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0084b",
@@ -10314,7 +10314,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Paired data deserve a paired picture.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0084c",
@@ -10343,10 +10343,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who is missing, and why.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0085",
@@ -10383,7 +10383,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Agreement can come from shared bias.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0085b",
@@ -10412,7 +10412,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A good fit number isn't proof of the right model.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0085c",
@@ -10441,10 +10441,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Many measurements of few things are still few things.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0086",
@@ -10481,7 +10481,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "The more you test, the less each hit means.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0086b",
@@ -10510,7 +10510,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Zero correlation rules out only a straight line.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0086c",
@@ -10539,10 +10539,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Same data, same answer; new data, same finding.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0087",
@@ -10579,7 +10579,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "What exploring finds, new data must confirm.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0087b",
@@ -10608,7 +10608,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Significance can't overcome long odds.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0087c",
@@ -10637,10 +10637,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Too good to be true deserves a second look.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -20996,8 +20996,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The best of many tries isn't a typical result.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-058",
@@ -21030,8 +21030,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Know what every value means before you analyze it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-059",
@@ -21064,8 +21064,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Plan the analysis before the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-060",
@@ -21098,8 +21098,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Add complexity only when the data demand it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-061",
@@ -21132,8 +21132,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who is missing, and why.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-062",
@@ -21166,8 +21166,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The more you test, the less each hit means.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-063",
@@ -21200,8 +21200,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Same data, same answer; new data, same finding.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-039",
@@ -21234,8 +21234,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Not every conflict of interest involves money.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-040",
@@ -21268,8 +21268,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Flexibility gives bias room to work.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-041",
@@ -21302,8 +21302,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A crowded race favors flashy claims.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-042",
@@ -21336,8 +21336,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Agreement can come from shared bias.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-030",
@@ -21370,8 +21370,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask to see the data behind the bars.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-031",
@@ -21404,8 +21404,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Software is a tool, not a reason.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-032",
@@ -21438,8 +21438,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Summarize the data the way you test it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-033",
@@ -21472,8 +21472,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A good fit number isn't proof of the right model.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-031",
@@ -21506,8 +21506,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "More data shrinks noise, not bias.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-032",
@@ -21540,8 +21540,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Cite the evidence, not the headline.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-057",
@@ -21574,8 +21574,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Show the data, not just the mean.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-058",
@@ -21608,8 +21608,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Too few points to summarize? Show them all.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-059",
@@ -21642,8 +21642,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Know which spread your error bars show.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-060",
@@ -21676,8 +21676,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Paired data deserve a paired picture.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-061",
@@ -21710,8 +21710,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Many measurements of few things are still few things.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-062",
@@ -21744,8 +21744,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Zero correlation rules out only a straight line.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-063",
@@ -21778,8 +21778,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "What exploring finds, new data must confirm.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-064",
@@ -21812,8 +21812,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Significance can't overcome long odds.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-065",
@@ -21846,8 +21846,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Too good to be true deserves a second look.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

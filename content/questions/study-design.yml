@@ -1200,7 +1200,8 @@
     anomalies, and analysts should try to understand how the data arrived at their desk.
   sources: [kass-2016-statistics]
   moral: "Know what every value means before you analyze it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-059
   type: study-design
@@ -1221,7 +1222,8 @@
     to say what the experiment died of.
   sources: [kass-2016-statistics]
   moral: "Plan the analysis before the data."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-060
   type: study-design
@@ -1243,7 +1245,8 @@
     design often lets simple methods give strong results.
   sources: [kass-2016-statistics]
   moral: "Add complexity only when the data demand it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-061
   type: study-design
@@ -1265,7 +1268,8 @@
     could not sit still in the scanner.
   sources: [kass-2016-statistics]
   moral: "Ask who is missing, and why."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-062
   type: study-design
@@ -1287,7 +1291,8 @@
     have very low odds that each claimed relationship is true.
   sources: [ioannidis-2005]
   moral: "The more you test, the less each hit means."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-063
   type: study-design
@@ -1307,4 +1312,5 @@
     the tables, figures and statistical inferences.
   sources: [kass-2016-statistics]
   moral: "Same data, same answer; new data, same finding."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

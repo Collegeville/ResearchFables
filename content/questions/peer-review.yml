@@ -634,7 +634,8 @@
     analyses would have given different results.
   sources: [weissgerber-2015-graphs]
   moral: "Ask to see the data behind the bars."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-031
   type: peer-review
@@ -656,7 +657,8 @@
     it out.
   sources: [kass-2016-statistics]
   moral: "Software is a tool, not a reason."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-032
   type: peer-review
@@ -678,7 +680,8 @@
     not the same as the difference between the medians.
   sources: [weissgerber-2015-graphs]
   moral: "Summarize the data the way you test it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-033
   type: peer-review
@@ -700,4 +703,5 @@
     the same data.
   sources: [kass-2016-statistics]
   moral: "A good fit number isn't proof of the right model."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

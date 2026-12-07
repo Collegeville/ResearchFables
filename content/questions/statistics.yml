@@ -1201,7 +1201,8 @@
     no outliers.
   sources: [weissgerber-2015-graphs]
   moral: "Show the data, not just the mean."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-058
   type: statistics
@@ -1223,7 +1224,8 @@
     difficult to interpret.
   sources: [weissgerber-2015-graphs]
   moral: "Too few points to summarize? Show them all."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-059
   type: statistics
@@ -1246,7 +1248,8 @@
     reviewed showed the standard error.
   sources: [weissgerber-2015-graphs]
   moral: "Know which spread your error bars show."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-060
   type: statistics
@@ -1269,7 +1272,8 @@
     reveal these patterns.
   sources: [weissgerber-2015-graphs]
   moral: "Paired data deserve a paired picture."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-061
   type: statistics
@@ -1291,7 +1295,8 @@
     estimation of the standard error, because those measurements are likely to be dependent.
   sources: [kass-2016-statistics]
   moral: "Many measurements of few things are still few things."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-062
   type: statistics
@@ -1310,7 +1315,8 @@
     is an empirical question that should be investigated, for example by plotting the data.
   sources: [kass-2016-statistics]
   moral: "Zero correlation rules out only a straight line."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-063
   type: statistics
@@ -1333,7 +1339,8 @@
     ideally by an independent investigator.
   sources: [kass-2016-statistics]
   moral: "What exploring finds, new data must confirm."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-064
   type: statistics
@@ -1353,7 +1360,8 @@
     a true association only to about 12 in 10,000.
   sources: [ioannidis-2005]
   moral: "Significance can't overcome long odds."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-065
   type: statistics
@@ -1375,4 +1383,5 @@
     data, analyses and results.
   sources: [ioannidis-2005]
   moral: "Too good to be true deserves a second look."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -8122,7 +8122,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Double of almost nothing is still almost nothing.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0064b",
@@ -8151,7 +8151,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Bias doesn't need a motive; randomness needs no trust.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0064c",
@@ -8180,7 +8180,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Randomize what you can't control; control what you can.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0064d",
@@ -8209,10 +8209,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Two stories aren't a sample.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0065",
@@ -8249,7 +8249,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Show the raw estimate beside the adjusted one.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0065b",
@@ -8278,7 +8278,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Show where you drew the lines, and why there.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0065c",
@@ -8307,7 +8307,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Easy to reach isn't the same as representative.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0065d",
@@ -8336,10 +8336,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Even a fake treatment has real effects.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0066",
@@ -8376,7 +8376,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "True isn't the same as typical.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0066b",
@@ -8405,7 +8405,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Silence about bias isn't the absence of bias.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0066c",
@@ -8434,10 +8434,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "One study is part of a conversation.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0067",
@@ -8474,7 +8474,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "You can't adjust for what you didn't measure.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0067b",
@@ -8503,7 +8503,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Some ethics questions have costs on both sides.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0067c",
@@ -8532,10 +8532,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Who chose to answer shapes the answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0068",
@@ -8572,7 +8572,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Sample within the groups that differ.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0068b",
@@ -8601,7 +8601,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Know who paid, and what they did.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0068c",
@@ -8630,10 +8630,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Clusters should each look like the whole.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0069",
@@ -8670,7 +8670,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Block what you know; randomize the rest.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0069b",
@@ -8699,7 +8699,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Control sharpens a study; numbers steady it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0069c",
@@ -8728,10 +8728,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Say up front what kind of study it is.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0070",
@@ -8768,7 +8768,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Follow the people from start to finish.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0070b",
@@ -8797,7 +8797,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Name the bias, its direction and its size.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0070c",
@@ -8826,10 +8826,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Report the checks, not just the answer.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -17383,8 +17383,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Bias doesn't need a motive; randomness needs no trust.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-047",
@@ -17417,8 +17417,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Easy to reach isn't the same as representative.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-048",
@@ -17451,8 +17451,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "You can't adjust for what you didn't measure.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-049",
@@ -17485,8 +17485,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Sample within the groups that differ.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-050",
@@ -17519,8 +17519,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Clusters should each look like the whole.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-051",
@@ -17553,8 +17553,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Block what you know; randomize the rest.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-052",
@@ -17587,8 +17587,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Control sharpens a study; numbers steady it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-053",
@@ -17621,8 +17621,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Say up front what kind of study it is.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-054",
@@ -17655,8 +17655,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Follow the people from start to finish.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-055",
@@ -17689,8 +17689,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Name the bias, its direction and its size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-056",
@@ -17723,8 +17723,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Report the checks, not just the answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-036",
@@ -17757,8 +17757,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Randomize what you can't control; control what you can.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-037",
@@ -17791,8 +17791,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Even a fake treatment has real effects.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-fair-038",
@@ -17825,8 +17825,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Some ethics questions have costs on both sides.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-021",
@@ -17859,8 +17859,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Show the raw estimate beside the adjusted one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-022",
@@ -17893,8 +17893,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Silence about bias isn't the absence of bias.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-022",
@@ -17927,8 +17927,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Two stories aren't a sample.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-023",
@@ -17961,8 +17961,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "True isn't the same as typical.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-024",
@@ -17995,8 +17995,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Who chose to answer shapes the answer.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-025",
@@ -18029,8 +18029,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Know who paid, and what they did.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-049",
@@ -18063,8 +18063,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Double of almost nothing is still almost nothing.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-050",
@@ -18097,8 +18097,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Show where you drew the lines, and why there.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-051",
@@ -18131,8 +18131,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "One study is part of a conversation.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

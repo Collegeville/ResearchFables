@@ -761,7 +761,8 @@
     glass of water, so water intake doesn't vary between groups.
   sources: [openintro-stats]
   moral: "Randomize what you can't control; control what you can."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-037
   type: fair-studies
@@ -782,7 +783,8 @@
     real improvement, called the placebo effect.
   sources: [openintro-stats]
   moral: "Even a fake treatment has real effects."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fair-038
   type: fair-studies
@@ -804,4 +806,5 @@
     future patients can't be perfectly protected.
   sources: [openintro-stats]
   moral: "Some ethics questions have costs on both sides."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

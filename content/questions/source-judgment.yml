@@ -464,7 +464,8 @@
     at a sample of many cases that represent the population.
   sources: [openintro-stats]
   moral: "Two stories aren't a sample."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-023
   type: source-judgment
@@ -482,7 +483,8 @@
     conclusion needs a sample of many cases that represent the population.
   sources: [openintro-stats]
   moral: "True isn't the same as typical."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-024
   type: source-judgment
@@ -503,7 +505,8 @@
     so ratings may lean negative.
   sources: [openintro-stats]
   moral: "Who chose to answer shapes the answer."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-025
   type: source-judgment
@@ -523,4 +526,5 @@
     any original study it builds on.
   sources: [strobe-2007]
   moral: "Know who paid, and what they did."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -1026,7 +1026,8 @@
     risk still leaves a small risk.
   sources: [strobe-2007]
   moral: "Double of almost nothing is still almost nothing."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-050
   type: statistics
@@ -1046,7 +1047,8 @@
     continuous variables were split into categories.
   sources: [strobe-2007]
   moral: "Show where you drew the lines, and why there."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-051
   type: statistics
@@ -1066,4 +1068,5 @@
     similar studies and other relevant evidence.
   sources: [strobe-2007]
   moral: "One study is part of a conversation."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

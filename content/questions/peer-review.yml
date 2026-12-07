@@ -439,7 +439,8 @@
     making clear which confounders were adjusted for and why.
   sources: [strobe-2007]
   moral: "Show the raw estimate beside the adjusted one."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-022
   type: peer-review
@@ -458,4 +459,5 @@
     limitations.
   sources: [strobe-2007]
   moral: "Silence about bias isn't the absence of bias."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

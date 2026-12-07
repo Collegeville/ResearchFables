@@ -945,7 +945,8 @@
     unintentionally. Sampling randomly helps resolve this problem.
   sources: [openintro-stats]
   moral: "Bias doesn't need a motive; randomness needs no trust."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-047
   type: study-design
@@ -966,7 +967,8 @@
     is often difficult to tell what sub-population a convenience sample represents.
   sources: [openintro-stats]
   moral: "Easy to reach isn't the same as representative."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-048
   type: study-design
@@ -987,7 +989,8 @@
     enough to show associations or suggest hypotheses to check with experiments.
   sources: [openintro-stats]
   moral: "You can't adjust for what you didn't measure."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-049
   type: study-design
@@ -1009,7 +1012,8 @@
     respect to the outcome.
   sources: [openintro-stats]
   moral: "Sample within the groups that differ."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-050
   type: study-design
@@ -1030,7 +1034,8 @@
     also be cheaper.
   sources: [openintro-stats]
   moral: "Clusters should each look like the whole."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-051
   type: study-design
@@ -1051,7 +1056,8 @@
     high-risk blocks, so each treatment group gets equal numbers of both.
   sources: [openintro-stats]
   moral: "Block what you know; randomize the rest."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-052
   type: study-design
@@ -1072,7 +1078,8 @@
     sufficiently large sample; other scientists may also repeat a whole study to verify it.
   sources: [openintro-stats]
   moral: "Control sharpens a study; numbers steady it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-053
   type: study-design
@@ -1091,7 +1098,8 @@
     the abstract.
   sources: [strobe-2007]
   moral: "Say up front what kind of study it is."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-054
   type: study-design
@@ -1111,7 +1119,8 @@
     reasons for non-participation at each stage, and to consider a flow diagram.
   sources: [strobe-2007]
   moral: "Follow the people from start to finish."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-055
   type: study-design
@@ -1130,7 +1139,8 @@
     the magnitude of any potential bias.
   sources: [strobe-2007]
   moral: "Name the bias, its direction and its size."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: design-056
   type: study-design
@@ -1148,4 +1158,5 @@
     sensitivity analyses, in their results.
   sources: [strobe-2007]
   moral: "Report the checks, not just the answer."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

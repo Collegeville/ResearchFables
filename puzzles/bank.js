@@ -8086,6 +8086,750 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0064",
+   "serial": 64,
+   "date": "2027-02-01",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0064a",
+     "qid": "stat-049",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "An observational study reports that a habit \"doubles the risk\" of a rare disease. You want to know how much it matters to a person.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Doubling means half of people with the habit get the disease.",
+      "Relative risk is all you need to judge it.",
+      "Find the absolute risk: how many people out of a group get the disease over a stated period, with and without the habit.",
+      "Doubling is a big effect, so it matters a lot."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks authors, where relevant, to consider translating estimates of relative risk into absolute risk for a meaningful time period. Doubling a very small risk still leaves a small risk.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Double of almost nothing is still almost nothing.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0064b",
+     "qid": "design-046",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Choosing a sample by hand is as good as choosing it at random, as long as you don't mean to bias it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A hand-picked sample can lean toward the picker's interests without their meaning it to; random selection guards against that.",
+      "No, because random samples are always larger.",
+      "Yes, if the person picking knows the subject well.",
+      "Yes, bias only comes from bad intentions."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics gives the example of a nutrition major asked to pick graduates for a study, who might pick a disproportionate number from health-related fields. When samples are picked by hand, they can be skewed to the picker's interests, even unintentionally. Sampling randomly helps resolve this problem.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Bias doesn't need a motive; randomness needs no trust.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0064c",
+     "qid": "fair-036",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Once people are randomly assigned to groups, there's no need to keep other conditions the same across the groups.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, but only in experiments on animals.",
+      "Right, randomization takes care of everything.",
+      "No. Researchers also do their best to control other differences between the groups, such as how a treatment is taken.",
+      "Right, keeping conditions the same would bias the study."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics lists controlling as a principle of experimental design, alongside randomization: researchers assign treatments and do their best to control any other differences in the groups. Its example asks every patient to take a pill with the same glass of water, so water intake doesn't vary between groups.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Randomize what you can't control; control what you can.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0064d",
+     "qid": "src-022",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "A coworker says a popular laptop brand is unreliable, because hers and her brother's both broke within a year.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Treat it as anecdotal evidence: two striking cases may be true, but they may not represent most laptops. Look for data on many machines.",
+      "Believe it, since she has no reason to lie.",
+      "Dismiss it, because personal experience is always false.",
+      "Believe it: two failures in one family is strong evidence."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics calls data collected in a haphazard fashion, from one or two cases, anecdotal evidence. Such evidence may be true and verifiable, but it may only represent extraordinary cases, which we tend to remember because they are striking. Instead, look at a sample of many cases that represent the population.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Two stories aren't a sample.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0065",
+   "serial": 65,
+   "date": "2027-02-02",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "rf-d-0065a",
+     "qid": "rev-021",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing an observational study that reports only confounder-adjusted estimates of its main result.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask them to remove the adjusted estimates.",
+      "Recommend rejection, since adjustment hides the truth.",
+      "Accept it: adjusted estimates are always better.",
+      "Ask the authors to give the unadjusted estimates too, with their precision, and to say which confounders were adjusted for and why."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks for unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision, such as a 95% confidence interval, making clear which confounders were adjusted for and why.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Show the raw estimate beside the adjusted one.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0065b",
+     "qid": "stat-050",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "When a study splits a measurement such as age into groups, it needn't say where the group boundaries were.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Right, the boundaries are a technical detail.",
+      "No, but only for measurements other than age.",
+      "No. Reports should give the category boundaries, and explain which groupings were chosen and why.",
+      "Right, as long as there are only a few groups."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks authors to explain how quantitative variables were handled, including which groupings were chosen and why, and to report category boundaries when continuous variables were split into categories.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Show where you drew the lines, and why there.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0065c",
+     "qid": "design-047",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "To learn what a city's residents think of a new transit plan, a team surveys people passing through one busy downtown station.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It's a convenience sample: the people who are easiest to reach get included, and it's hard to tell what part of the city they represent.",
+      "Nothing: a busy station sees all kinds of people.",
+      "Only that the survey should have been longer.",
+      "Only that the team should have used paper forms."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics describes a convenience sample as one where individuals who are easily accessible are more likely to be included. Its example is a political survey done by stopping people walking in one borough, which will not represent the whole city. It is often difficult to tell what sub-population a convenience sample represents.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Easy to reach isn't the same as representative.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0065d",
+     "qid": "fair-037",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "assumption-check",
+     "label": "Fair Studies",
+     "lead": "Common belief",
+     "prompt": "Giving a control group a fake treatment is pointless, since a fake treatment can't change anything.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Right, the control group should simply be told it gets nothing.",
+      "No, because a placebo works as well as the real treatment.",
+      "Right, it only wastes time and money.",
+      "No. A placebo keeps patients from knowing their group, and placebos often produce a slight but real improvement of their own."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics explains that patients who know they are untreated may react differently, an emotional effect that can bias a study. Giving the control group a fake treatment, a placebo, keeps the study blind. A placebo often results in a slight but real improvement, called the placebo effect.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Even a fake treatment has real effects.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0066",
+   "serial": 66,
+   "date": "2027-02-03",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "rf-d-0066a",
+     "qid": "src-023",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Evidence that is true and can be checked can't be misleading.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "It can be, if it comes from a few unusual cases: true examples may still not represent the population.",
+      "No, because true evidence is usually made up.",
+      "Right, as long as more than one person reports it.",
+      "Right, true facts can't mislead."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics warns that anecdotal evidence may be true and verifiable but may only represent extraordinary cases. Unusual cases are the ones we tend to remember, so a conclusion needs a sample of many cases that represent the population.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "True isn't the same as typical.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0066b",
+     "qid": "rev-022",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing an observational study whose methods section never mentions bias.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask the authors to describe what they did to address potential sources of bias, and suggest where that would strengthen the paper.",
+      "Say nothing: bias is for the discussion section.",
+      "Assume there was no bias, since none is mentioned.",
+      "Recommend rejection without explanation."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks authors to describe any efforts to address potential sources of bias in their methods, and to discuss sources of potential bias among the study's limitations.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Silence about bias isn't the absence of bias.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0066c",
+     "qid": "stat-051",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "assumption-check",
+     "label": "Statistics",
+     "lead": "Common belief",
+     "prompt": "A study's discussion should interpret its results on their own, without reference to other studies.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Right, unless the other studies agree with it.",
+      "No, the discussion should only list other studies.",
+      "No. A cautious interpretation weighs the results against the study's limitations, how many analyses were done, and results from similar studies.",
+      "Right, other studies would only confuse the reader."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks for a cautious overall interpretation of results, considering the study's objectives, its limitations, the multiplicity of analyses, results from similar studies and other relevant evidence.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "One study is part of a conversation.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0067",
+   "serial": 67,
+   "date": "2027-02-04",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "rf-d-0067a",
+     "qid": "design-048",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "If an observational study adjusts for every confounding variable the researchers can think of, it shows cause and effect.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, if the study is large enough.",
+      "No, observational studies can't find any associations either.",
+      "Yes, that's exactly what adjustment is for.",
+      "No. There's no guarantee that every confounding variable can be found or measured, so causal conclusions from observational data remain risky."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics notes that one way to justify causal conclusions from observational studies is to exhaust the search for confounding variables, but there is no guarantee that all of them can be examined or measured. Observational studies are generally only enough to show associations or suggest hypotheses to check with experiments.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "You can't adjust for what you didn't measure.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0067b",
+     "qid": "fair-038",
+     "kind": "choice",
+     "type": "fair-studies",
+     "style": "scene",
+     "label": "Fair Studies",
+     "lead": "The situation",
+     "prompt": "A trial of a knee operation is considering giving its control group a sham surgery, which carries some risk but no real treatment.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Always use the sham: the science comes first.",
+      "Weigh it honestly: a sham adds risk for volunteers, but without one, a costly treatment that does nothing might spread. Neither choice fully protects everyone.",
+      "Use it, but don't tell the volunteers it might be a sham.",
+      "Never use a sham: any added risk is unacceptable."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics discusses sham surgeries as placebos. A sham creates additional risk, while withholding a treatment only maintains a person's risk. But without shams, a costly treatment with no real effect might be promoted, diverting resources from treatments known to help. It calls this a difficult situation where both volunteers and future patients can't be perfectly protected.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Some ethics questions have costs on both sides.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0067c",
+     "qid": "src-024",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "If half of a product's online reviews are negative, about half of its buyers must be unhappy with it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, reviews are a random sample of buyers.",
+      "No, the true share of unhappy buyers is always higher.",
+      "Yes, as long as there are many reviews.",
+      "Not necessarily. Reviews come only from people who go out of their way to write one, and they may not represent all buyers."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics uses product ratings as an example: they are based only on people who go out of their way to provide a rating. Its authors suspect people are more likely to complain about a product that fell short than praise one that did what they expected, so ratings may lean negative.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Who chose to answer shapes the answer.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0068",
+   "serial": 68,
+   "date": "2027-02-05",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "rf-d-0068a",
+     "qid": "design-049",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "You want to estimate the average salary of professional baseball players. Some teams spend far more on players than others.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Pick one team at random and use all its players.",
+      "Sample players only from the richest teams.",
+      "Interview whichever players reply first.",
+      "Use stratified sampling: treat each team as a group, and randomly sample players within every team."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics describes stratified sampling as dividing the population into groups of similar cases, called strata, and then randomly sampling within each one. In its baseball salary example, teams are the strata, since some teams have much more money than others. It is especially useful when cases within each stratum are similar with respect to the outcome.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Sample within the groups that differ.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0068b",
+     "qid": "src-025",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "You are reading an observational study that found a sweetener is safe. You can't find anywhere in the paper who paid for the study.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "It doesn't matter; funding never affects a study.",
+      "Ignore it, since funding is the journal's business.",
+      "Treat that as a gap in the report: reporting guidelines ask studies to name their funding and the funders' role.",
+      "Assume the study had no funding."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE statement's checklist for reporting observational studies asks authors to give the source of funding and the role of the funders for the present study, and for any original study it builds on.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Know who paid, and what they did.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0068c",
+     "qid": "design-050",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Cluster sampling works best when the clusters are very different from one another.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Right, and each cluster should hold only similar cases.",
+      "Right, the more different the clusters, the better.",
+      "No, cluster sampling never works well.",
+      "No. It works best when there is a lot of variety within each cluster but the clusters themselves look much alike."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics explains that in a cluster sample, the population is broken into many groups and a few groups are sampled in full. Unlike stratified sampling, cluster and multistage sampling are most helpful when there is a lot of case-to-case variability within a cluster but the clusters don't look very different from one another. They can also be cheaper.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Clusters should each look like the whole.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0069",
+   "serial": 69,
+   "date": "2027-02-06",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0069a",
+     "qid": "design-051",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "You are planning an experiment on whether a drug prevents heart attacks. Some patients are at much higher risk than others.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Randomize everyone together and ignore risk.",
+      "Leave the high-risk patients out of the study.",
+      "Split the patients into low-risk and high-risk blocks first, then randomly assign half of each block to each group.",
+      "Give the drug to the high-risk patients, since they need it most."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics describes blocking: when researchers know a variable other than the treatment affects the response, they first group people into blocks by that variable and then randomize within each block. Its example splits heart patients into low-risk and high-risk blocks, so each treatment group gets equal numbers of both.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Block what you know; randomize the rest.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0069b",
+     "qid": "design-052",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "A carefully controlled experiment on a handful of people gives as accurate an answer as a large one.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, if the handful are chosen carefully.",
+      "Yes, control matters and size doesn't.",
+      "No. The more cases observed, the more accurately the effect can be estimated, so a study needs a sufficiently large sample.",
+      "No, because small experiments can't be controlled."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "OpenIntro Statistics lists replication among the four principles of experimental design: the more cases researchers observe, the more accurately they can estimate the effect of the explanatory variable on the response. In a single study, that means collecting a sufficiently large sample; other scientists may also repeat a whole study to verify it.",
+     "sources": [
+      {
+       "id": "openintro-stats",
+       "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+       "url": "https://www.openintro.org/book/os/"
+      }
+     ],
+     "moral": "Control sharpens a study; numbers steady it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0069c",
+     "qid": "design-053",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "A paper's title and abstract needn't say what kind of study it was.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Reporting guidelines ask for the study's design, named with a commonly used term, in the title or the abstract.",
+      "Right, readers can work it out from the results.",
+      "Right, the design belongs only in the methods section.",
+      "No, but only experiments need to say so."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The first item of the STROBE checklist for observational studies asks authors to indicate the study's design with a commonly used term, such as cohort or case-control study, in the title or the abstract, and to give an informative and balanced summary in the abstract.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Say up front what kind of study it is.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0070",
+   "serial": 70,
+   "date": "2027-02-07",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0070a",
+     "qid": "design-054",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "scene",
+     "label": "Study Design",
+     "lead": "The situation",
+     "prompt": "An observational study began with 5,000 eligible people but analyzed only 1,900. The paper gives the two numbers and nothing in between.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Assume the missing people were just like the others.",
+      "Look for how many people were lost at each stage and why; a good report gives both, often in a flow diagram.",
+      "Nothing to check: 1,900 is still a large sample.",
+      "Ignore it, since only the final sample matters."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks reports to give the numbers of individuals at each stage of a study, such as those eligible, included, completing follow-up and analyzed, to give reasons for non-participation at each stage, and to consider a flow diagram.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Follow the people from start to finish.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0070b",
+     "qid": "design-055",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "spot-the-flaw",
+     "label": "Study Design",
+     "lead": "The study",
+     "prompt": "The limitations section of an observational study says only: \"Some bias may be present.\"",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing: admitting bias is enough.",
+      "It should have been left out of the paper.",
+      "It should have said no bias was present.",
+      "It doesn't say which biases, which way they would push the results, or by how much."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks authors to discuss the limitations of a study, taking into account sources of potential bias or imprecision, and to discuss both the direction and the magnitude of any potential bias.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Name the bias, its direction and its size.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0070c",
+     "qid": "design-056",
+     "kind": "choice",
+     "type": "study-design",
+     "style": "assumption-check",
+     "label": "Study Design",
+     "lead": "Common belief",
+     "prompt": "Sensitivity analyses are private checks; a paper needn't report them.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Reports should describe the other analyses done, including sensitivity analyses and any subgroup analyses.",
+      "Right, unless they changed the result.",
+      "No, but only if they agree with the main result.",
+      "Right, only the main analysis matters."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The STROBE checklist asks authors to describe any sensitivity analyses in their methods, and to report other analyses done, such as analyses of subgroups and interactions and sensitivity analyses, in their results.",
+     "sources": [
+      {
+       "id": "strobe-2007",
+       "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+      }
+     ],
+     "moral": "Report the checks, not just the answer.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -16605,6 +17349,788 @@ window.RESEARCHFABLES_BANK = {
     }
    ],
    "moral": "If you do the statistics, the ethics are yours.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-046",
+   "serial": 236,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-046",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Choosing a sample by hand is as good as choosing it at random, as long as you don't mean to bias it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. A hand-picked sample can lean toward the picker's interests without their meaning it to; random selection guards against that.",
+    "No, because random samples are always larger.",
+    "Yes, if the person picking knows the subject well.",
+    "Yes, bias only comes from bad intentions."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics gives the example of a nutrition major asked to pick graduates for a study, who might pick a disproportionate number from health-related fields. When samples are picked by hand, they can be skewed to the picker's interests, even unintentionally. Sampling randomly helps resolve this problem.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Bias doesn't need a motive; randomness needs no trust.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-047",
+   "serial": 237,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-047",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "To learn what a city's residents think of a new transit plan, a team surveys people passing through one busy downtown station.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "It's a convenience sample: the people who are easiest to reach get included, and it's hard to tell what part of the city they represent.",
+    "Nothing: a busy station sees all kinds of people.",
+    "Only that the survey should have been longer.",
+    "Only that the team should have used paper forms."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics describes a convenience sample as one where individuals who are easily accessible are more likely to be included. Its example is a political survey done by stopping people walking in one borough, which will not represent the whole city. It is often difficult to tell what sub-population a convenience sample represents.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Easy to reach isn't the same as representative.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-048",
+   "serial": 238,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-048",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "If an observational study adjusts for every confounding variable the researchers can think of, it shows cause and effect.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, if the study is large enough.",
+    "No, observational studies can't find any associations either.",
+    "Yes, that's exactly what adjustment is for.",
+    "No. There's no guarantee that every confounding variable can be found or measured, so causal conclusions from observational data remain risky."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics notes that one way to justify causal conclusions from observational studies is to exhaust the search for confounding variables, but there is no guarantee that all of them can be examined or measured. Observational studies are generally only enough to show associations or suggest hypotheses to check with experiments.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "You can't adjust for what you didn't measure.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-049",
+   "serial": 239,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-049",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "You want to estimate the average salary of professional baseball players. Some teams spend far more on players than others.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Pick one team at random and use all its players.",
+    "Sample players only from the richest teams.",
+    "Interview whichever players reply first.",
+    "Use stratified sampling: treat each team as a group, and randomly sample players within every team."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics describes stratified sampling as dividing the population into groups of similar cases, called strata, and then randomly sampling within each one. In its baseball salary example, teams are the strata, since some teams have much more money than others. It is especially useful when cases within each stratum are similar with respect to the outcome.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Sample within the groups that differ.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-050",
+   "serial": 240,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-050",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Cluster sampling works best when the clusters are very different from one another.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Right, and each cluster should hold only similar cases.",
+    "Right, the more different the clusters, the better.",
+    "No, cluster sampling never works well.",
+    "No. It works best when there is a lot of variety within each cluster but the clusters themselves look much alike."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics explains that in a cluster sample, the population is broken into many groups and a few groups are sampled in full. Unlike stratified sampling, cluster and multistage sampling are most helpful when there is a lot of case-to-case variability within a cluster but the clusters don't look very different from one another. They can also be cheaper.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Clusters should each look like the whole.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-051",
+   "serial": 241,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-051",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "You are planning an experiment on whether a drug prevents heart attacks. Some patients are at much higher risk than others.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Randomize everyone together and ignore risk.",
+    "Leave the high-risk patients out of the study.",
+    "Split the patients into low-risk and high-risk blocks first, then randomly assign half of each block to each group.",
+    "Give the drug to the high-risk patients, since they need it most."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics describes blocking: when researchers know a variable other than the treatment affects the response, they first group people into blocks by that variable and then randomize within each block. Its example splits heart patients into low-risk and high-risk blocks, so each treatment group gets equal numbers of both.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Block what you know; randomize the rest.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-052",
+   "serial": 242,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-052",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "A carefully controlled experiment on a handful of people gives as accurate an answer as a large one.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, if the handful are chosen carefully.",
+    "Yes, control matters and size doesn't.",
+    "No. The more cases observed, the more accurately the effect can be estimated, so a study needs a sufficiently large sample.",
+    "No, because small experiments can't be controlled."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics lists replication among the four principles of experimental design: the more cases researchers observe, the more accurately they can estimate the effect of the explanatory variable on the response. In a single study, that means collecting a sufficiently large sample; other scientists may also repeat a whole study to verify it.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Control sharpens a study; numbers steady it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-053",
+   "serial": 243,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-053",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "A paper's title and abstract needn't say what kind of study it was.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Reporting guidelines ask for the study's design, named with a commonly used term, in the title or the abstract.",
+    "Right, readers can work it out from the results.",
+    "Right, the design belongs only in the methods section.",
+    "No, but only experiments need to say so."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The first item of the STROBE checklist for observational studies asks authors to indicate the study's design with a commonly used term, such as cohort or case-control study, in the title or the abstract, and to give an informative and balanced summary in the abstract.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Say up front what kind of study it is.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-054",
+   "serial": 244,
+   "concept": "study-design",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "design-054",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "scene",
+   "label": "Study Design",
+   "lead": "The situation",
+   "prompt": "An observational study began with 5,000 eligible people but analyzed only 1,900. The paper gives the two numbers and nothing in between.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Assume the missing people were just like the others.",
+    "Look for how many people were lost at each stage and why; a good report gives both, often in a flow diagram.",
+    "Nothing to check: 1,900 is still a large sample.",
+    "Ignore it, since only the final sample matters."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks reports to give the numbers of individuals at each stage of a study, such as those eligible, included, completing follow-up and analyzed, to give reasons for non-participation at each stage, and to consider a flow diagram.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Follow the people from start to finish.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-055",
+   "serial": 245,
+   "concept": "study-design",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "design-055",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "spot-the-flaw",
+   "label": "Study Design",
+   "lead": "The study",
+   "prompt": "The limitations section of an observational study says only: \"Some bias may be present.\"",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing: admitting bias is enough.",
+    "It should have been left out of the paper.",
+    "It should have said no bias was present.",
+    "It doesn't say which biases, which way they would push the results, or by how much."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks authors to discuss the limitations of a study, taking into account sources of potential bias or imprecision, and to discuss both the direction and the magnitude of any potential bias.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Name the bias, its direction and its size.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-design-056",
+   "serial": 246,
+   "concept": "study-design",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "design-056",
+   "kind": "choice",
+   "type": "study-design",
+   "style": "assumption-check",
+   "label": "Study Design",
+   "lead": "Common belief",
+   "prompt": "Sensitivity analyses are private checks; a paper needn't report them.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Reports should describe the other analyses done, including sensitivity analyses and any subgroup analyses.",
+    "Right, unless they changed the result.",
+    "No, but only if they agree with the main result.",
+    "Right, only the main analysis matters."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks authors to describe any sensitivity analyses in their methods, and to report other analyses done, such as analyses of subgroups and interactions and sensitivity analyses, in their results.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Report the checks, not just the answer.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-036",
+   "serial": 247,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-036",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Once people are randomly assigned to groups, there's no need to keep other conditions the same across the groups.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No, but only in experiments on animals.",
+    "Right, randomization takes care of everything.",
+    "No. Researchers also do their best to control other differences between the groups, such as how a treatment is taken.",
+    "Right, keeping conditions the same would bias the study."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics lists controlling as a principle of experimental design, alongside randomization: researchers assign treatments and do their best to control any other differences in the groups. Its example asks every patient to take a pill with the same glass of water, so water intake doesn't vary between groups.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Randomize what you can't control; control what you can.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-037",
+   "serial": 248,
+   "concept": "fair-studies",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fair-037",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "assumption-check",
+   "label": "Fair Studies",
+   "lead": "Common belief",
+   "prompt": "Giving a control group a fake treatment is pointless, since a fake treatment can't change anything.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Right, the control group should simply be told it gets nothing.",
+    "No, because a placebo works as well as the real treatment.",
+    "Right, it only wastes time and money.",
+    "No. A placebo keeps patients from knowing their group, and placebos often produce a slight but real improvement of their own."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics explains that patients who know they are untreated may react differently, an emotional effect that can bias a study. Giving the control group a fake treatment, a placebo, keeps the study blind. A placebo often results in a slight but real improvement, called the placebo effect.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Even a fake treatment has real effects.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-fair-038",
+   "serial": 249,
+   "concept": "fair-studies",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fair-038",
+   "kind": "choice",
+   "type": "fair-studies",
+   "style": "scene",
+   "label": "Fair Studies",
+   "lead": "The situation",
+   "prompt": "A trial of a knee operation is considering giving its control group a sham surgery, which carries some risk but no real treatment.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Always use the sham: the science comes first.",
+    "Weigh it honestly: a sham adds risk for volunteers, but without one, a costly treatment that does nothing might spread. Neither choice fully protects everyone.",
+    "Use it, but don't tell the volunteers it might be a sham.",
+    "Never use a sham: any added risk is unacceptable."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics discusses sham surgeries as placebos. A sham creates additional risk, while withholding a treatment only maintains a person's risk. But without shams, a costly treatment with no real effect might be promoted, diverting resources from treatments known to help. It calls this a difficult situation where both volunteers and future patients can't be perfectly protected.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Some ethics questions have costs on both sides.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-021",
+   "serial": 250,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-021",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You are reviewing an observational study that reports only confounder-adjusted estimates of its main result.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask them to remove the adjusted estimates.",
+    "Recommend rejection, since adjustment hides the truth.",
+    "Accept it: adjusted estimates are always better.",
+    "Ask the authors to give the unadjusted estimates too, with their precision, and to say which confounders were adjusted for and why."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks for unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision, such as a 95% confidence interval, making clear which confounders were adjusted for and why.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Show the raw estimate beside the adjusted one.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-rev-022",
+   "serial": 251,
+   "concept": "peer-review",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rev-022",
+   "kind": "choice",
+   "type": "peer-review",
+   "style": "scene",
+   "label": "Peer Review",
+   "lead": "The situation",
+   "prompt": "You are reviewing an observational study whose methods section never mentions bias.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask the authors to describe what they did to address potential sources of bias, and suggest where that would strengthen the paper.",
+    "Say nothing: bias is for the discussion section.",
+    "Assume there was no bias, since none is mentioned.",
+    "Recommend rejection without explanation."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks authors to describe any efforts to address potential sources of bias in their methods, and to discuss sources of potential bias among the study's limitations.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Silence about bias isn't the absence of bias.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-022",
+   "serial": 252,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-022",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "A coworker says a popular laptop brand is unreliable, because hers and her brother's both broke within a year.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Treat it as anecdotal evidence: two striking cases may be true, but they may not represent most laptops. Look for data on many machines.",
+    "Believe it, since she has no reason to lie.",
+    "Dismiss it, because personal experience is always false.",
+    "Believe it: two failures in one family is strong evidence."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics calls data collected in a haphazard fashion, from one or two cases, anecdotal evidence. Such evidence may be true and verifiable, but it may only represent extraordinary cases, which we tend to remember because they are striking. Instead, look at a sample of many cases that represent the population.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Two stories aren't a sample.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-023",
+   "serial": 253,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-023",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "Evidence that is true and can be checked can't be misleading.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "It can be, if it comes from a few unusual cases: true examples may still not represent the population.",
+    "No, because true evidence is usually made up.",
+    "Right, as long as more than one person reports it.",
+    "Right, true facts can't mislead."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics warns that anecdotal evidence may be true and verifiable but may only represent extraordinary cases. Unusual cases are the ones we tend to remember, so a conclusion needs a sample of many cases that represent the population.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "True isn't the same as typical.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-024",
+   "serial": 254,
+   "concept": "source-judgment",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "src-024",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "assumption-check",
+   "label": "Source Judgment",
+   "lead": "Common belief",
+   "prompt": "If half of a product's online reviews are negative, about half of its buyers must be unhappy with it.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, reviews are a random sample of buyers.",
+    "No, the true share of unhappy buyers is always higher.",
+    "Yes, as long as there are many reviews.",
+    "Not necessarily. Reviews come only from people who go out of their way to write one, and they may not represent all buyers."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "OpenIntro Statistics uses product ratings as an example: they are based only on people who go out of their way to provide a rating. Its authors suspect people are more likely to complain about a product that fell short than praise one that did what they expected, so ratings may lean negative.",
+   "sources": [
+    {
+     "id": "openintro-stats",
+     "citation": "Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, \"Introduction to Data.\" OpenIntro, 2019.",
+     "url": "https://www.openintro.org/book/os/"
+    }
+   ],
+   "moral": "Who chose to answer shapes the answer.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-src-025",
+   "serial": 255,
+   "concept": "source-judgment",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "src-025",
+   "kind": "choice",
+   "type": "source-judgment",
+   "style": "scene",
+   "label": "Source Judgment",
+   "lead": "The situation",
+   "prompt": "You are reading an observational study that found a sweetener is safe. You can't find anywhere in the paper who paid for the study.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "It doesn't matter; funding never affects a study.",
+    "Ignore it, since funding is the journal's business.",
+    "Treat that as a gap in the report: reporting guidelines ask studies to name their funding and the funders' role.",
+    "Assume the study had no funding."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE statement's checklist for reporting observational studies asks authors to give the source of funding and the role of the funders for the present study, and for any original study it builds on.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Know who paid, and what they did.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-049",
+   "serial": 256,
+   "concept": "statistics",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "stat-049",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "scene",
+   "label": "Statistics",
+   "lead": "The situation",
+   "prompt": "An observational study reports that a habit \"doubles the risk\" of a rare disease. You want to know how much it matters to a person.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Doubling means half of people with the habit get the disease.",
+    "Relative risk is all you need to judge it.",
+    "Find the absolute risk: how many people out of a group get the disease over a stated period, with and without the habit.",
+    "Doubling is a big effect, so it matters a lot."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks authors, where relevant, to consider translating estimates of relative risk into absolute risk for a meaningful time period. Doubling a very small risk still leaves a small risk.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Double of almost nothing is still almost nothing.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-050",
+   "serial": 257,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-050",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "When a study splits a measurement such as age into groups, it needn't say where the group boundaries were.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Right, the boundaries are a technical detail.",
+    "No, but only for measurements other than age.",
+    "No. Reports should give the category boundaries, and explain which groupings were chosen and why.",
+    "Right, as long as there are only a few groups."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks authors to explain how quantitative variables were handled, including which groupings were chosen and why, and to report category boundaries when continuous variables were split into categories.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "Show where you drew the lines, and why there.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-u-stat-051",
+   "serial": 258,
+   "concept": "statistics",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "stat-051",
+   "kind": "choice",
+   "type": "statistics",
+   "style": "assumption-check",
+   "label": "Statistics",
+   "lead": "Common belief",
+   "prompt": "A study's discussion should interpret its results on their own, without reference to other studies.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Right, unless the other studies agree with it.",
+    "No, the discussion should only list other studies.",
+    "No. A cautious interpretation weighs the results against the study's limitations, how many analyses were done, and results from similar studies.",
+    "Right, other studies would only confuse the reader."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The STROBE checklist asks for a cautious overall interpretation of results, considering the study's objectives, its limitations, the multiplicity of analyses, results from similar studies and other relevant evidence.",
+   "sources": [
+    {
+     "id": "strobe-2007",
+     "citation": "von Elm, E., Altman, D. G., Egger, M., Pocock, S. J., Gøtzsche, P. C., and Vandenbroucke, J. P., for the STROBE Initiative. \"The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies.\" PLoS Medicine 4(10): e296, 2007.",
+     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040296"
+    }
+   ],
+   "moral": "One study is part of a conversation.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

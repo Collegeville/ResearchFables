@@ -8866,7 +8866,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Accuracy depends on what the easy answer is.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0071b",
@@ -8895,7 +8895,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Predict forward, test forward.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0071c",
@@ -8924,7 +8924,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Read it before you lean on it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0071d",
@@ -8953,10 +8953,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Report an AI analysis like any other method.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0072",
@@ -8993,7 +8993,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Saying no on time beats saying yes late.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0072b",
@@ -9022,7 +9022,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Count the independent units, not the measurements.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0072c",
@@ -9051,10 +9051,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Credit what a source actually found.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0073",
@@ -9091,7 +9091,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A one-sided draft is still your draft.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0073b",
@@ -9120,7 +9120,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "A clear recommendation helps everyone move on.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0073c",
@@ -9149,10 +9149,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Don't grade your own selection with the same data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0074",
@@ -9189,7 +9189,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "How you cite says how much it counts.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0074b",
@@ -9218,7 +9218,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disclosure applies to reviewers too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0074c",
@@ -9247,10 +9247,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Some comments are for the editor alone.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "rf-d-0075",
@@ -9287,7 +9287,7 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Many tests, many false alarms.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0075b",
@@ -9316,149 +9316,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Citations are arguments, not just addresses.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "rf-d-0075c",
-     "qid": "ai-030",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "scene",
-     "label": "AI in Research",
-     "lead": "The situation",
-     "prompt": "You are reviewing grant applications for the US National Institutes of Health (NIH). An AI tool could summarize the applications and draft your critiques.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Don't use it: NIH prohibits reviewers from using generative AI to analyze applications or write critiques.",
-      "Use it, but check its critiques carefully.",
-      "Use it only for the summaries, not the critiques.",
-      "Use it, and mention it in your critique."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "NIH notice NOT-OD-23-149 prohibits NIH peer reviewers from using generative AI to analyze or write critiques of grant applications and contract proposals. Uploading application content to online AI tools breaks the confidentiality of review, because there is no guarantee where the data are sent, saved, viewed or used later.",
-     "sources": [
-      {
-       "id": "nih-ai-peer-review-2023",
-       "citation": "National Institutes of Health. \"The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process.\" Notice NOT-OD-23-149, June 23, 2023.",
-       "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
-       "checked": "2026-12-07"
-      }
-     ],
-     "moral": "Confidential means not even to a tool.",
-     "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0076",
-   "serial": 76,
-   "date": "2027-02-13",
-   "difficulty": 6,
-   "capstone": false,
-   "level": 6,
-   "parts": [
-    {
-     "id": "rf-d-0076a",
-     "qid": "rev-026",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "spot-the-flaw",
-     "label": "Peer Review",
-     "lead": "The study",
-     "prompt": "A paper you are reviewing tests a training program by measuring the same participants before and after training. It has no control group, and concludes that the training caused the improvement.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "Nothing: the before and after scores speak for themselves.",
-      "Only that more measurements should have been taken.",
-      "Without a control group, the improvement could come from practice, familiarity with the test or time passing; ask for a control, or for the conclusion to be presented as tentative.",
-      "Only that the training should have lasted longer."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "Makin and Orban de Xivry list the lack of an adequate control condition among ten common statistical mistakes. Outcomes can change between measurements because participants or experimenters get used to the setting, or with the passage of time. Reviewers should request controls whenever a variable is compared over time.",
-     "sources": [
-      {
-       "id": "makin-2019-mistakes",
-       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
-       "url": "https://elifesciences.org/articles/48175"
-      }
-     ],
-     "moral": "Before and after isn't a comparison without a control.",
-     "review": "draft"
-    },
-    {
-     "id": "rf-d-0076b",
-     "qid": "stat-056",
-     "kind": "choice",
-     "type": "statistics",
-     "style": "scene",
-     "label": "Statistics",
-     "lead": "The situation",
-     "prompt": "A study of 12 people finds a very large correlation. The authors argue it must be real, because an effect that big couldn't happen by chance.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Accept it if the p-value is under 0.05.",
-      "Be skeptical: with small samples, chance results tend to be large, so a big effect from a few people needs replication or a planned power analysis.",
-      "Accept it: big effects are always real.",
-      "Reject it: small studies are always wrong."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "Makin and Orban de Xivry explain that small samples can only detect large effects and tend to overestimate effect sizes. False-positive correlations from small samples are large, which feeds the fallacy that an effect so big must be true. They suggest asking for an a priori power analysis or a replication, and flagging extraordinary claims based on few participants.",
-     "sources": [
-      {
-       "id": "makin-2019-mistakes",
-       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
-       "url": "https://elifesciences.org/articles/48175"
-      }
-     ],
-     "moral": "Small samples exaggerate.",
-     "review": "draft"
-    },
-    {
-     "id": "rf-d-0076c",
-     "qid": "src-030",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "assumption-check",
-     "label": "Source Judgment",
-     "lead": "Common belief",
-     "prompt": "Citing your own earlier papers as often as possible is good practice.",
-     "ask": "Which statement matches what the research or standard says?",
-     "choices": [
-      "No, you should never cite your own work.",
-      "Yes, it builds your citation count.",
-      "No. Cite your own work when it is relevant, but excessive self-citation can suggest a body of work sliced into too many small papers.",
-      "Yes, nobody knows your work better than you."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "Penders says to cite yourself when required, to show how your work has advanced step by step, but notes that excessive self-citation can suggest \"salami slicing\". Among his sub-rules for choosing references is to give self-citations lower priority.",
-     "sources": [
-      {
-       "id": "penders-2018-referencing",
-       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
-       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
-      }
-     ],
-     "moral": "Cite yourself when it helps the reader.",
-     "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0077",
-   "serial": 77,
-   "date": "2027-02-14",
-   "difficulty": 7,
-   "capstone": true,
-   "level": "capstone",
-   "parts": [
-    {
-     "id": "rf-d-0077a",
      "qid": "ai-031",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9484,27 +9345,27 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Delegate the task, never the responsibility.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0077b",
-     "qid": "rev-027",
+     "id": "rf-d-0075d",
+     "qid": "rev-026",
      "kind": "choice",
      "type": "peer-review",
      "style": "spot-the-flaw",
      "label": "Peer Review",
      "lead": "The study",
-     "prompt": "A paper finds a significant effect of an intervention in one group and a non-significant effect in another, and concludes that the intervention works better in the first group.",
+     "prompt": "A paper you are reviewing tests a training program by measuring the same participants before and after training. It has no control group, and concludes that the training caused the improvement.",
      "ask": "What is the main flaw, or the best next step?",
      "choices": [
-      "Nothing: significant beats non-significant.",
-      "It never compares the two effects directly; a difference between groups needs its own statistical test.",
-      "Only that it should have used a stricter threshold.",
-      "Only that both groups should have been significant."
+      "Nothing: the before and after scores speak for themselves.",
+      "Only that more measurements should have been taken.",
+      "Without a control group, the improvement could come from practice, familiarity with the test or time passing; ask for a control, or for the conclusion to be presented as tentative.",
+      "Only that the training should have lasted longer."
      ],
-     "answer": 1,
+     "answer": 2,
      "maxAttempts": 2,
-     "researchShows": "Makin and Orban de Xivry describe this as a very common but incorrect inference. One significant and one non-significant result don't show the effects differ; the two groups may not differ at all. Only a direct statistical comparison of the two effects can show that.",
+     "researchShows": "Makin and Orban de Xivry list the lack of an adequate control condition among ten common statistical mistakes. Outcomes can change between measurements because participants or experimenters get used to the setting, or with the passage of time. Reviewers should request controls whenever a variable is compared over time.",
      "sources": [
       {
        "id": "makin-2019-mistakes",
@@ -9512,11 +9373,80 @@ window.RESEARCHFABLES_PREVIEW = {
        "url": "https://elifesciences.org/articles/48175"
       }
      ],
-     "moral": "To claim a difference, test the difference.",
-     "review": "draft"
+     "moral": "Before and after isn't a comparison without a control.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0076",
+   "serial": 76,
+   "date": "2027-02-13",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "rf-d-0076a",
+     "qid": "stat-056",
+     "kind": "choice",
+     "type": "statistics",
+     "style": "scene",
+     "label": "Statistics",
+     "lead": "The situation",
+     "prompt": "A study of 12 people finds a very large correlation. The authors argue it must be real, because an effect that big couldn't happen by chance.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Accept it if the p-value is under 0.05.",
+      "Be skeptical: with small samples, chance results tend to be large, so a big effect from a few people needs replication or a planned power analysis.",
+      "Accept it: big effects are always real.",
+      "Reject it: small studies are always wrong."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Makin and Orban de Xivry explain that small samples can only detect large effects and tend to overestimate effect sizes. False-positive correlations from small samples are large, which feeds the fallacy that an effect so big must be true. They suggest asking for an a priori power analysis or a replication, and flagging extraordinary claims based on few participants.",
+     "sources": [
+      {
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
+      }
+     ],
+     "moral": "Small samples exaggerate.",
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0077c",
+     "id": "rf-d-0076b",
+     "qid": "src-030",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "assumption-check",
+     "label": "Source Judgment",
+     "lead": "Common belief",
+     "prompt": "Citing your own earlier papers as often as possible is good practice.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, you should never cite your own work.",
+      "Yes, it builds your citation count.",
+      "No. Cite your own work when it is relevant, but excessive self-citation can suggest a body of work sliced into too many small papers.",
+      "Yes, nobody knows your work better than you."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Penders says to cite yourself when required, to show how your work has advanced step by step, but notes that excessive self-citation can suggest \"salami slicing\". Among his sub-rules for choosing references is to give self-citations lower priority.",
+     "sources": [
+      {
+       "id": "penders-2018-referencing",
+       "citation": "Penders, B. \"Ten simple rules for responsible referencing.\" PLoS Computational Biology 14(4): e1006036, 2018.",
+       "url": "https://doi.org/10.1371/journal.pcbi.1006036"
+      }
+     ],
+     "moral": "Cite yourself when it helps the reader.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0076c",
      "qid": "ai-032",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9542,38 +9472,27 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "If the tool varies, record what it did.",
-     "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0078",
-   "serial": 78,
-   "date": "2027-02-15",
-   "difficulty": 1,
-   "capstone": false,
-   "level": 1,
-   "parts": [
+     "review": "reviewed"
+    },
     {
-     "id": "rf-d-0078a",
-     "qid": "rev-028",
+     "id": "rf-d-0076d",
+     "qid": "rev-027",
      "kind": "choice",
      "type": "peer-review",
-     "style": "scene",
+     "style": "spot-the-flaw",
      "label": "Peer Review",
-     "lead": "The situation",
-     "prompt": "You are reviewing a paper that reports a strong correlation between two measures but shows no scatterplot.",
-     "ask": "What is the most sensible response?",
+     "lead": "The study",
+     "prompt": "A paper finds a significant effect of an intervention in one group and a non-significant effect in another, and concludes that the intervention works better in the first group.",
+     "ask": "What is the main flaw, or the best next step?",
      "choices": [
-      "Ask for a scatterplot, since a single outlier or pooled subgroups can produce a correlation that isn't really there.",
-      "Accept it: the correlation coefficient says it all.",
-      "Recommend rejection: correlations are never meaningful.",
-      "Ask only for more decimal places."
+      "Nothing: significant beats non-significant.",
+      "It never compares the two effects directly; a difference between groups needs its own statistical test.",
+      "Only that it should have used a stricter threshold.",
+      "Only that both groups should have been significant."
      ],
-     "answer": 0,
+     "answer": 1,
      "maxAttempts": 2,
-     "researchShows": "Makin and Orban de Xivry note that spurious correlations most often come from outliers, or from pooling groups that differ on both measures. Reviewers should pay particular attention to correlations reported without a scatterplot, and check the justification for any discarded data points.",
+     "researchShows": "Makin and Orban de Xivry describe this as a very common but incorrect inference. One significant and one non-significant result don't show the effects differ; the two groups may not differ at all. Only a direct statistical comparison of the two effects can show that.",
      "sources": [
       {
        "id": "makin-2019-mistakes",
@@ -9581,11 +9500,22 @@ window.RESEARCHFABLES_PREVIEW = {
        "url": "https://elifesciences.org/articles/48175"
       }
      ],
-     "moral": "Ask to see the points behind the number.",
-     "review": "draft"
-    },
+     "moral": "To claim a difference, test the difference.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0077",
+   "serial": 77,
+   "date": "2027-02-14",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
     {
-     "id": "rf-d-0078b",
+     "id": "rf-d-0077a",
      "qid": "ai-033",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9611,50 +9541,39 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Disclose what could change the substance.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0078c",
-     "qid": "rev-029",
+     "id": "rf-d-0077b",
+     "qid": "rev-028",
      "kind": "choice",
      "type": "peer-review",
-     "style": "assumption-check",
+     "style": "scene",
      "label": "Peer Review",
-     "lead": "Common belief",
-     "prompt": "A reviewer may let an AI tool judge a paper's scientific merit, as long as they read the result before submitting it.",
-     "ask": "Which statement matches what the research or standard says?",
+     "lead": "The situation",
+     "prompt": "You are reviewing a paper that reports a strong correlation between two measures but shows no scatterplot.",
+     "ask": "What is the most sensible response?",
      "choices": [
-      "No, reviewers may not use computers at all.",
-      "Yes, if the journal doesn't forbid it.",
-      "No. Judging scientific quality and merit shouldn't be delegated to an AI tool; the reviewer stays fully accountable for every assessment.",
-      "Yes, reading it is enough oversight."
+      "Ask for a scatterplot, since a single outlier or pooled subgroups can produce a correlation that isn't really there.",
+      "Accept it: the correlation coefficient says it all.",
+      "Recommend rejection: correlations are never meaningful.",
+      "Ask only for more decimal places."
      ],
-     "answer": 2,
+     "answer": 0,
      "maxAttempts": 2,
-     "researchShows": "The European Commission's living guidelines ask evaluators, peer reviewers and editors to ensure that the judgment of scientific quality and merit is not delegated to an AI tool, and to remain fully accountable for all assessments and decisions. They should also follow any journal or funder rules restricting AI use.",
+     "researchShows": "Makin and Orban de Xivry note that spurious correlations most often come from outliers, or from pooling groups that differ on both measures. Reviewers should pay particular attention to correlations reported without a scatterplot, and check the justification for any discarded data points.",
      "sources": [
       {
-       "id": "ec-ai-living-guidelines",
-       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
-       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+       "id": "makin-2019-mistakes",
+       "citation": "Makin, T. R., and Orban de Xivry, J.-J. \"Ten common statistical mistakes to watch out for when writing or reviewing a manuscript.\" eLife 8: e48175, 2019.",
+       "url": "https://elifesciences.org/articles/48175"
       }
      ],
-     "moral": "The judgment is the reviewer's job.",
-     "review": "draft"
-    }
-   ],
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-d-0079",
-   "serial": 79,
-   "date": "2027-02-16",
-   "difficulty": 2,
-   "capstone": false,
-   "level": 2,
-   "parts": [
+     "moral": "Ask to see the points behind the number.",
+     "review": "reviewed"
+    },
     {
-     "id": "rf-d-0079a",
+     "id": "rf-d-0077c",
      "qid": "ai-034",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9680,10 +9599,50 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Other people's data isn't yours to upload.",
-     "review": "draft"
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "rf-d-0078",
+   "serial": 78,
+   "date": "2027-02-15",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0078a",
+     "qid": "rev-029",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "assumption-check",
+     "label": "Peer Review",
+     "lead": "Common belief",
+     "prompt": "A reviewer may let an AI tool judge a paper's scientific merit, as long as they read the result before submitting it.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No, reviewers may not use computers at all.",
+      "Yes, if the journal doesn't forbid it.",
+      "No. Judging scientific quality and merit shouldn't be delegated to an AI tool; the reviewer stays fully accountable for every assessment.",
+      "Yes, reading it is enough oversight."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The European Commission's living guidelines ask evaluators, peer reviewers and editors to ensure that the judgment of scientific quality and merit is not delegated to an AI tool, and to remain fully accountable for all assessments and decisions. They should also follow any journal or funder rules restricting AI use.",
+     "sources": [
+      {
+       "id": "ec-ai-living-guidelines",
+       "citation": "European Commission, Directorate-General for Research and Innovation, ERA Forum. Living Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.",
+       "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en"
+      }
+     ],
+     "moral": "The judgment is the reviewer's job.",
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0079b",
+     "id": "rf-d-0078b",
      "qid": "ai-035",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9709,10 +9668,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An agreeable answer isn't evidence.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0079c",
+     "id": "rf-d-0078c",
      "qid": "ai-036",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9738,21 +9697,21 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Keep the test set out of every step before the test.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
-   "id": "rf-d-0080",
-   "serial": 80,
-   "date": "2027-02-17",
-   "difficulty": 3,
+   "id": "rf-d-0079",
+   "serial": 79,
+   "date": "2027-02-16",
+   "difficulty": 2,
    "capstone": false,
-   "level": 3,
+   "level": 2,
    "parts": [
     {
-     "id": "rf-d-0080a",
+     "id": "rf-d-0079a",
      "qid": "ai-037",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9778,10 +9737,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Test on cases the model hasn't met.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0080b",
+     "id": "rf-d-0079b",
      "qid": "ai-038",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9807,10 +9766,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "An input that gives away the answer isn't a prediction.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
-     "id": "rf-d-0080c",
+     "id": "rf-d-0079c",
      "qid": "ai-039",
      "kind": "choice",
      "type": "ai-in-research",
@@ -9836,10 +9795,10 @@ window.RESEARCHFABLES_PREVIEW = {
       }
      ],
      "moral": "Impressive numbers still need checking.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -19175,8 +19134,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Report an AI analysis like any other method.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-028",
@@ -19209,8 +19168,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A one-sided draft is still your draft.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-029",
@@ -19243,47 +19202,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disclosure applies to reviewers too.",
-   "review": "draft",
-   "puzzleVersion": 1
-  },
-  {
-   "id": "rf-u-ai-030",
-   "serial": 262,
-   "concept": "ai-in-research",
-   "level": 2,
-   "difficulty": 2,
-   "qid": "ai-030",
-   "kind": "choice",
-   "type": "ai-in-research",
-   "style": "scene",
-   "label": "AI in Research",
-   "lead": "The situation",
-   "prompt": "You are reviewing grant applications for the US National Institutes of Health (NIH). An AI tool could summarize the applications and draft your critiques.",
-   "ask": "What is the most sensible response?",
-   "choices": [
-    "Don't use it: NIH prohibits reviewers from using generative AI to analyze applications or write critiques.",
-    "Use it, but check its critiques carefully.",
-    "Use it only for the summaries, not the critiques.",
-    "Use it, and mention it in your critique."
-   ],
-   "answer": 0,
-   "maxAttempts": 2,
-   "researchShows": "NIH notice NOT-OD-23-149 prohibits NIH peer reviewers from using generative AI to analyze or write critiques of grant applications and contract proposals. Uploading application content to online AI tools breaks the confidentiality of review, because there is no guarantee where the data are sent, saved, viewed or used later.",
-   "sources": [
-    {
-     "id": "nih-ai-peer-review-2023",
-     "citation": "National Institutes of Health. \"The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process.\" Notice NOT-OD-23-149, June 23, 2023.",
-     "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html",
-     "checked": "2026-12-07"
-    }
-   ],
-   "moral": "Confidential means not even to a tool.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-031",
-   "serial": 263,
+   "serial": 262,
    "concept": "ai-in-research",
    "level": 1,
    "difficulty": 1,
@@ -19312,12 +19236,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Delegate the task, never the responsibility.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-032",
-   "serial": 264,
+   "serial": 263,
    "concept": "ai-in-research",
    "level": 2,
    "difficulty": 2,
@@ -19346,12 +19270,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "If the tool varies, record what it did.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-033",
-   "serial": 265,
+   "serial": 264,
    "concept": "ai-in-research",
    "level": 1,
    "difficulty": 1,
@@ -19380,12 +19304,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Disclose what could change the substance.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-034",
-   "serial": 266,
+   "serial": 265,
    "concept": "ai-in-research",
    "level": 2,
    "difficulty": 2,
@@ -19414,12 +19338,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Other people's data isn't yours to upload.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-035",
-   "serial": 267,
+   "serial": 266,
    "concept": "ai-in-research",
    "level": 1,
    "difficulty": 1,
@@ -19448,12 +19372,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An agreeable answer isn't evidence.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-036",
-   "serial": 268,
+   "serial": 267,
    "concept": "ai-in-research",
    "level": 2,
    "difficulty": 2,
@@ -19482,12 +19406,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Keep the test set out of every step before the test.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-037",
-   "serial": 269,
+   "serial": 268,
    "concept": "ai-in-research",
    "level": 3,
    "difficulty": 3,
@@ -19516,12 +19440,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Test on cases the model hasn't met.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-038",
-   "serial": 270,
+   "serial": 269,
    "concept": "ai-in-research",
    "level": 3,
    "difficulty": 3,
@@ -19550,12 +19474,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "An input that gives away the answer isn't a prediction.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-ai-039",
-   "serial": 271,
+   "serial": 270,
    "concept": "ai-in-research",
    "level": 1,
    "difficulty": 1,
@@ -19584,12 +19508,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Impressive numbers still need checking.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-design-057",
-   "serial": 272,
+   "serial": 271,
    "concept": "study-design",
    "level": 3,
    "difficulty": 3,
@@ -19618,12 +19542,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Predict forward, test forward.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-023",
-   "serial": 273,
+   "serial": 272,
    "concept": "peer-review",
    "level": 2,
    "difficulty": 2,
@@ -19652,12 +19576,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Saying no on time beats saying yes late.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-024",
-   "serial": 274,
+   "serial": 273,
    "concept": "peer-review",
    "level": 1,
    "difficulty": 1,
@@ -19686,12 +19610,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "A clear recommendation helps everyone move on.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-025",
-   "serial": 275,
+   "serial": 274,
    "concept": "peer-review",
    "level": 2,
    "difficulty": 2,
@@ -19720,12 +19644,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Some comments are for the editor alone.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-026",
-   "serial": 276,
+   "serial": 275,
    "concept": "peer-review",
    "level": 3,
    "difficulty": 3,
@@ -19754,12 +19678,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Before and after isn't a comparison without a control.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-027",
-   "serial": 277,
+   "serial": 276,
    "concept": "peer-review",
    "level": 3,
    "difficulty": 3,
@@ -19788,12 +19712,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "To claim a difference, test the difference.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-028",
-   "serial": 278,
+   "serial": 277,
    "concept": "peer-review",
    "level": 2,
    "difficulty": 2,
@@ -19822,12 +19746,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask to see the points behind the number.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-rev-029",
-   "serial": 279,
+   "serial": 278,
    "concept": "peer-review",
    "level": 1,
    "difficulty": 1,
@@ -19856,12 +19780,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "The judgment is the reviewer's job.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-026",
-   "serial": 280,
+   "serial": 279,
    "concept": "source-judgment",
    "level": 1,
    "difficulty": 1,
@@ -19890,12 +19814,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Read it before you lean on it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-027",
-   "serial": 281,
+   "serial": 280,
    "concept": "source-judgment",
    "level": 3,
    "difficulty": 3,
@@ -19924,12 +19848,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Credit what a source actually found.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-028",
-   "serial": 282,
+   "serial": 281,
    "concept": "source-judgment",
    "level": 1,
    "difficulty": 1,
@@ -19958,12 +19882,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "How you cite says how much it counts.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-029",
-   "serial": 283,
+   "serial": 282,
    "concept": "source-judgment",
    "level": 2,
    "difficulty": 2,
@@ -19992,12 +19916,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Citations are arguments, not just addresses.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-src-030",
-   "serial": 284,
+   "serial": 283,
    "concept": "source-judgment",
    "level": 1,
    "difficulty": 1,
@@ -20026,12 +19950,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Cite yourself when it helps the reader.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-052",
-   "serial": 285,
+   "serial": 284,
    "concept": "statistics",
    "level": 1,
    "difficulty": 1,
@@ -20060,12 +19984,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Accuracy depends on what the easy answer is.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-053",
-   "serial": 286,
+   "serial": 285,
    "concept": "statistics",
    "level": 3,
    "difficulty": 3,
@@ -20094,12 +20018,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Count the independent units, not the measurements.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-054",
-   "serial": 287,
+   "serial": 286,
    "concept": "statistics",
    "level": 3,
    "difficulty": 3,
@@ -20128,12 +20052,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Don't grade your own selection with the same data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-055",
-   "serial": 288,
+   "serial": 287,
    "concept": "statistics",
    "level": 1,
    "difficulty": 1,
@@ -20162,12 +20086,12 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Many tests, many false alarms.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "rf-u-stat-056",
-   "serial": 289,
+   "serial": 288,
    "concept": "statistics",
    "level": 2,
    "difficulty": 2,
@@ -20196,8 +20120,8 @@ window.RESEARCHFABLES_PREVIEW = {
     }
    ],
    "moral": "Small samples exaggerate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

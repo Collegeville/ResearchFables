@@ -1179,4 +1179,5 @@
     built with data "from the future" that it should not have had during training.
   sources: [kapoor-narayanan-2023]
   moral: "Predict forward, test forward."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

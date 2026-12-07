@@ -480,7 +480,8 @@
     to the authors or to the journal staff.
   sources: [bourne-korngreen-2006-reviewers]
   moral: "Saying no on time beats saying yes late."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-024
   type: peer-review
@@ -500,7 +501,8 @@
     unnecessarily.
   sources: [bourne-korngreen-2006-reviewers]
   moral: "A clear recommendation helps everyone move on."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-025
   type: peer-review
@@ -520,7 +522,8 @@
     comments are not seen by the authors.
   sources: [bourne-korngreen-2006-reviewers]
   moral: "Some comments are for the editor alone."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-026
   type: peer-review
@@ -542,7 +545,8 @@
     request controls whenever a variable is compared over time.
   sources: [makin-2019-mistakes]
   moral: "Before and after isn't a comparison without a control."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-027
   type: peer-review
@@ -563,7 +567,8 @@
     that.
   sources: [makin-2019-mistakes]
   moral: "To claim a difference, test the difference."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-028
   type: peer-review
@@ -584,7 +589,8 @@
     for any discarded data points.
   sources: [makin-2019-mistakes]
   moral: "Ask to see the points behind the number."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rev-029
   type: peer-review
@@ -605,4 +611,5 @@
     also follow any journal or funder rules restricting AI use.
   sources: [ec-ai-living-guidelines]
   moral: "The judgment is the reviewer's job."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

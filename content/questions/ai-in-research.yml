@@ -577,7 +577,8 @@
     replicated.
   sources: [wame-ai-2023]
   moral: "Report an AI analysis like any other method."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-028
   type: ai-in-research
@@ -598,7 +599,8 @@
     plagiarism.
   sources: [wame-ai-2023]
   moral: "A one-sided draft is still your draft."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-029
   type: ai-in-research
@@ -617,28 +619,8 @@
     manuscript to a chatbot breaches its confidentiality.
   sources: [wame-ai-2023]
   moral: "Disclosure applies to reviewers too."
-  review: draft
-
-- id: ai-030
-  type: ai-in-research
-  style: scene
-  prompt: >
-    You are reviewing grant applications for the US National Institutes of Health (NIH). An
-    AI tool could summarize the applications and draft your critiques.
-  choices:
-    - text: "Don't use it: NIH prohibits reviewers from using generative AI to analyze applications or write critiques."
-      best: true
-    - text: "Use it, but check its critiques carefully."
-    - text: "Use it only for the summaries, not the critiques."
-    - text: "Use it, and mention it in your critique."
-  research_shows: >
-    NIH notice NOT-OD-23-149 prohibits NIH peer reviewers from using generative AI to
-    analyze or write critiques of grant applications and contract proposals. Uploading
-    application content to online AI tools breaks the confidentiality of review, because
-    there is no guarantee where the data are sent, saved, viewed or used later.
-  sources: [nih-ai-peer-review-2023]
-  moral: "Confidential means not even to a tool."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-031
   type: ai-in-research
@@ -660,7 +642,8 @@
     the researchers.
   sources: [ec-ai-living-guidelines]
   moral: "Delegate the task, never the responsibility."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-032
   type: ai-in-research
@@ -682,7 +665,8 @@
     needed to understand, reproduce or audit the research.
   sources: [ec-ai-living-guidelines]
   moral: "If the tool varies, record what it did."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-033
   type: ai-in-research
@@ -703,7 +687,8 @@
     generally do not need to be disclosed. In case of doubt, disclosure is advised.
   sources: [ec-ai-living-guidelines]
   moral: "Disclose what could change the substance."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-034
   type: ai-in-research
@@ -725,7 +710,8 @@
     training future models.
   sources: [ec-ai-living-guidelines]
   moral: "Other people's data isn't yours to upload."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-035
   type: ai-in-research
@@ -743,7 +729,8 @@
     sycophancy, which can give misleadingly agreeable or biased outputs.
   sources: [ec-ai-living-guidelines]
   moral: "An agreeable answer isn't evidence."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-036
   type: ai-in-research
@@ -765,7 +752,8 @@
     logistic regression models.
   sources: [kapoor-narayanan-2023]
   moral: "Keep the test set out of every step before the test."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-037
   type: ai-in-research
@@ -787,7 +775,8 @@
     patients from the training set.
   sources: [kapoor-narayanan-2023]
   moral: "Test on cases the model hasn't met."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-038
   type: ai-in-research
@@ -808,7 +797,8 @@
     prediction would be trivial.
   sources: [kapoor-narayanan-2023]
   moral: "An input that gives away the answer isn't a prediction."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: ai-039
   type: ai-in-research
@@ -829,4 +819,5 @@
     numbers.
   sources: [kapoor-narayanan-2023]
   moral: "Impressive numbers still need checking."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

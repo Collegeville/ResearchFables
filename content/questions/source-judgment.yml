@@ -548,7 +548,8 @@
     research.
   sources: [penders-2018-referencing]
   moral: "Read it before you lean on it."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-027
   type: source-judgment
@@ -568,7 +569,8 @@
     content means more than merely including it.
   sources: [penders-2018-referencing]
   moral: "Credit what a source actually found."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-028
   type: source-judgment
@@ -588,7 +590,8 @@
     neutral line between two publications; its meaning depends on how it is framed.
   sources: [penders-2018-referencing]
   moral: "How you cite says how much it counts."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-029
   type: source-judgment
@@ -610,7 +613,8 @@
     exceptions.
   sources: [penders-2018-referencing]
   moral: "Citations are arguments, not just addresses."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: src-030
   type: source-judgment
@@ -628,4 +632,5 @@
     sub-rules for choosing references is to give self-citations lower priority.
   sources: [penders-2018-referencing]
   moral: "Cite yourself when it helps the reader."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

@@ -1087,7 +1087,8 @@
     always predicting the majority class. The metric has to fit the scientific question.
   sources: [kapoor-narayanan-2023]
   moral: "Accuracy depends on what the easy answer is."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-053
   type: statistics
@@ -1108,7 +1109,8 @@
     degrees of freedom and makes results look significant when the evidence is insufficient.
   sources: [makin-2019-mistakes]
   moral: "Count the independent units, not the measurements."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-054
   type: statistics
@@ -1129,7 +1131,8 @@
     dataset, or part of the dataset, for selecting and for testing.
   sources: [makin-2019-mistakes]
   moral: "Don't grade your own selection with the same data."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-055
   type: statistics
@@ -1151,7 +1154,8 @@
     variables disclosed and multiple comparisons properly corrected.
   sources: [makin-2019-mistakes]
   moral: "Many tests, many false alarms."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH
 
 - id: stat-056
   type: statistics
@@ -1173,4 +1177,5 @@
     on few participants.
   sources: [makin-2019-mistakes]
   moral: "Small samples exaggerate."
-  review: draft
+  review: reviewed
+  reviewed_by: MAH

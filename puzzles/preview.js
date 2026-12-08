@@ -1157,138 +1157,6 @@ window.RESEARCHFABLES_PREVIEW = {
    "parts": [
     {
      "id": "rf-d-0010a",
-     "qid": "src-005",
-     "kind": "choice",
-     "type": "source-judgment",
-     "style": "scene",
-     "label": "Source Judgment",
-     "lead": "The situation",
-     "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Ignore the study: all health news is wrong.",
-      "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
-      "Trust the headline: journalists check with the scientists.",
-      "Trust the university's press release, since it comes from the researchers."
-     ],
-     "answer": 1,
-     "maxAttempts": 2,
-     "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
-     "sources": [
-      {
-       "id": "sumner-2014-exaggeration",
-       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
-       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
-      }
-     ],
-     "moral": "Go to the source of the claim, not the story about it.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0010b",
-     "qid": "ai-005",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "spot-the-flaw",
-     "label": "AI in Research",
-     "lead": "The study",
-     "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "Report it: thousands of games is plenty of data.",
-      "Run even more games, to make the estimate more precise.",
-      "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
-      "Report it, but round it down to look more reasonable."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
-     "sources": [
-      {
-       "id": "corpus-benchmarking",
-       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
-      }
-     ],
-     "moral": "A precise answer can still be precisely wrong.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0010c",
-     "qid": "rev-004",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "spot-the-flaw",
-     "label": "Peer Review",
-     "lead": "The study",
-     "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
-     "ask": "What is the main flaw, or the best next step?",
-     "choices": [
-      "It should have been shorter.",
-      "It should have rewritten the paper for the author.",
-      "Nothing: clear wording is all a review needs to check.",
-      "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
-     "sources": [
-      {
-       "id": "corpus-effective-reviews",
-       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
-      }
-     ],
-     "moral": "Check the argument, not just the sentences.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0010d",
-     "qid": "read-005",
-     "kind": "choice",
-     "type": "reading-papers",
-     "style": "spot-the-flaw",
-     "label": "Reading Papers",
-     "lead": "The study",
-     "prompt": "In this randomized trial of an herbal supplement, the primary outcome was anxiety score at 12 weeks. Anxiety scores did not differ between the supplement and placebo groups. Participants taking the supplement reported sleeping slightly longer, a secondary outcome. The supplement is an effective treatment for anxiety.",
-     "ask": "Which sentence goes beyond what the evidence shows?",
-     "choices": [
-      "The supplement is an effective treatment for anxiety.",
-      "Anxiety scores did not differ between the supplement and placebo groups.",
-      "Nothing here goes beyond the evidence.",
-      "Participants taking the supplement reported sleeping slightly longer, a secondary outcome."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "The trial was designed to answer one question, anxiety at 12 weeks, and the answer was no difference. Claiming the supplement treats anxiety anyway is the classic form of spin that Boutron and colleagues found to be common in abstracts of trials with nonsignificant primary outcomes. A secondary outcome cannot rescue the headline.",
-     "sources": [
-      {
-       "id": "boutron-2010-spin",
-       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
-       "url": "https://doi.org/10.1001/jama.2010.651"
-      },
-      {
-       "id": "chiu-2017-spin",
-       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
-       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
-      }
-     ],
-     "moral": "The primary outcome is the question the trial promised to answer.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 5
-  },
-  {
-   "id": "rf-d-0011",
-   "serial": 11,
-   "date": "2026-12-10",
-   "difficulty": 4,
-   "capstone": false,
-   "level": 4,
-   "parts": [
-    {
-     "id": "rf-d-0011a",
      "qid": "stat-007",
      "kind": "choice",
      "type": "statistics",
@@ -1317,7 +1185,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0011b",
+     "id": "rf-d-0010b",
      "qid": "design-006",
      "kind": "choice",
      "type": "study-design",
@@ -1346,7 +1214,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0011c",
+     "id": "rf-d-0010c",
      "qid": "fair-007",
      "kind": "choice",
      "type": "fair-studies",
@@ -1375,184 +1243,105 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0011d",
-     "qid": "read-006",
-     "kind": "choice",
-     "type": "reading-papers",
-     "style": "scene",
-     "label": "Reading Papers",
-     "lead": "The situation",
-     "prompt": "Across 14 schools, students in the new reading program did no better than students in regular classes. After the results were in, we looked at 12 subgroups by school, grade and gender. Girls in one school improved more than any other group. The program works for girls.",
-     "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
-     "choices": [
-      "Across 14 schools, students in the new reading program did no better than students in regular classes.",
-      "Girls in one school improved more than any other group.",
-      "The program works for girls."
-     ],
-     "answer": 2,
-     "maxAttempts": 1,
-     "researchShows": "With 12 subgroups examined after the results were known, one will look best by chance alone. Promoting it to a conclusion is selective reporting: Chiu and colleagues' review lists focusing on subgroup analyses when the main result is null as a form of spin. At most, the subgroup is an idea for a new study.",
-     "sources": [
-      {
-       "id": "chiu-2017-spin",
-       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
-       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
-      }
-     ],
-     "moral": "Look at enough subgroups and one will shine.",
-     "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 5
-  },
-  {
-   "id": "rf-d-0012",
-   "serial": 12,
-   "date": "2026-12-11",
-   "difficulty": 5,
-   "capstone": false,
-   "level": 5,
-   "parts": [
-    {
-     "id": "rf-d-0012a",
-     "qid": "src-006",
+     "id": "rf-d-0010d",
+     "qid": "src-005",
      "kind": "choice",
      "type": "source-judgment",
      "style": "scene",
      "label": "Source Judgment",
      "lead": "The situation",
-     "prompt": "You get a flattering email inviting you to publish in a new journal that covers every field of science. It promises a decision within days and asks for a fee once your paper is accepted.",
+     "prompt": "A headline says a study shows a common food \"causes\" memory loss. You want to know what the study actually found.",
      "ask": "What is the most sensible response?",
      "choices": [
-      "Be cautious: check what the journal says about its editors and peer review, whether that information is accurate, and how open it is about its practices.",
-      "Accept, since a journal that charges a fee must be well funded.",
-      "Accept, since a fast decision saves time.",
-      "Ignore all journal invitations, since every one is a scam."
+      "Ignore the study: all health news is wrong.",
+      "Read the study's own conclusions, and check whether it claimed cause, or only found an association.",
+      "Trust the headline: journalists check with the scientists.",
+      "Trust the university's press release, since it comes from the researchers."
      ],
-     "answer": 0,
+     "answer": 1,
      "maxAttempts": 2,
-     "researchShows": "A consensus definition, reached by researchers, publishers and librarians and published in Nature, describes predatory journals as putting self-interest ahead of scholarship. Their signs include false or misleading information, departures from good editorial and publishing practice, a lack of transparency, and aggressive, indiscriminate requests for submissions.",
+     "researchShows": "A study of health news found that exaggeration in news stories, such as turning an association into a cause, was strongly associated with exaggeration already present in the universities' press releases. The study itself is the place to check what was found.",
      "sources": [
       {
-       "id": "predatory-2019",
-       "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
-       "url": "https://doi.org/10.1038/d41586-019-03759-y"
+       "id": "sumner-2014-exaggeration",
+       "citation": "Sumner, P., et al. \"The association between exaggeration in health related science news and academic press releases: retrospective observational study.\" BMJ 349:g7015, 2014.",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/"
       }
      ],
-     "moral": "Flattery and speed are not peer review.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0012b",
-     "qid": "ai-006",
-     "kind": "choice",
-     "type": "ai-in-research",
-     "style": "scene",
-     "label": "AI in Research",
-     "lead": "The situation",
-     "prompt": "You have been asked to review a paper. An AI tool gives you a fluent summary and a list of the paper's strengths and weaknesses in seconds.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed.",
-      "Submit it: the tool read the paper faster than you could.",
-      "Submit it after fixing the grammar.",
-      "Ask the tool a second time, and submit whichever answer is longer."
-     ],
-     "answer": 0,
-     "maxAttempts": 2,
-     "researchShows": "An AI-written summary can be a useful starting point for a review, but it is a first pass, not a finished review. Assess it yourself against the actual paper, add, remove or correct what it got wrong, and keep the tool's draft, your assessment, and your final review as separate parts, so the record shows what you contributed.",
-     "note": "Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations include a section on it. Check them before you start.",
-     "sources": [
-      {
-       "id": "corpus-ai-assisted-reviewing",
-       "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
-       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
-      }
-     ],
-     "moral": "An AI draft of a review is something to check, not something to sign.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0012c",
-     "qid": "rev-005",
-     "kind": "choice",
-     "type": "peer-review",
-     "style": "scene",
-     "label": "Peer Review",
-     "lead": "The situation",
-     "prompt": "You are reviewing the report of a randomized trial. The paper reports several outcomes and gives a trial registration number.",
-     "ask": "What is the most sensible response?",
-     "choices": [
-      "Check only that the registration number is in the right format.",
-      "Skip the registration, since the paper is what is being reviewed.",
-      "Ask the authors to remove any outcome that didn't show a benefit.",
-      "Compare the outcomes in the paper with those named in the registration, and ask the authors to explain any that were added, dropped or changed."
-     ],
-     "answer": 3,
-     "maxAttempts": 2,
-     "researchShows": "CONSORT asks trial reports to give the trial registration and to report important changes made after the trial began, including any outcomes or analyses that were not prespecified. The Catalogue of Bias describes outcome reporting bias: results are reported or left out depending on what they show. Checking the paper against the registration is one of the few ways a reviewer can catch it.",
-     "sources": [
-      {
-       "id": "consort-2025",
-       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
-       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
-      },
-      {
-       "id": "cob-outcome-reporting-bias",
-       "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
-       "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
-      }
-     ],
-     "moral": "Check what was promised against what was reported.",
-     "review": "reviewed"
-    },
-    {
-     "id": "rf-d-0012d",
-     "qid": "read-007",
-     "kind": "choice",
-     "type": "reading-papers",
-     "style": "spot-the-flaw",
-     "label": "Reading Papers",
-     "lead": "The study",
-     "prompt": "We compared a new blood pressure drug with placebo in 160 adults. After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21). There is a clear trend showing the drug lowers blood pressure. Side effects were similar in both groups.",
-     "ask": "Which sentence goes beyond what the evidence shows?",
-     "choices": [
-      "Nothing here goes beyond the evidence.",
-      "Side effects were similar in both groups.",
-      "There is a clear trend showing the drug lowers blood pressure.",
-      "After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21)."
-     ],
-     "answer": 2,
-     "maxAttempts": 2,
-     "researchShows": "Calling a nonsignificant result a \"clear trend\" dresses up a difference the study could not tell apart from chance. Chiu and colleagues' review names describing nonsignificant results as trends among the forms of spin. The honest summary is that this trial did not show the drug lowers blood pressure.",
-     "sources": [
-      {
-       "id": "chiu-2017-spin",
-       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
-       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
-      },
-      {
-       "id": "boutron-2010-spin",
-       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
-       "url": "https://doi.org/10.1001/jama.2010.651"
-      }
-     ],
-     "moral": "A \"trend\" is often a result that did not reach the evidence.",
+     "moral": "Go to the source of the claim, not the story about it.",
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 7
+   "puzzleVersion": 1
   },
   {
-   "id": "rf-d-0013",
-   "serial": 13,
-   "date": "2026-12-12",
-   "difficulty": 6,
+   "id": "rf-d-0011",
+   "serial": 11,
+   "date": "2026-12-10",
+   "difficulty": 4,
    "capstone": false,
-   "level": 6,
+   "level": 4,
    "parts": [
     {
-     "id": "rf-d-0013a",
+     "id": "rf-d-0011a",
+     "qid": "ai-005",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "spot-the-flaw",
+     "label": "AI in Research",
+     "lead": "The study",
+     "prompt": "A student uses an AI coding tool to build a card-game simulator, plays thousands of games, and reports a win rate far above the range that published estimates give, without comment.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Report it: thousands of games is plenty of data.",
+      "Run even more games, to make the estimate more precise.",
+      "Treat the result as a red flag: compare it with the known range and look for a bug before reporting it.",
+      "Report it, but round it down to look more reasonable."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A good test of a tool has a checkable answer. A card game's win rate falls in a roughly known range, so an absurd result is a visible red flag that something in the code is wrong. Playing more games makes a wrong answer more precise, not more right.",
+     "sources": [
+      {
+       "id": "corpus-benchmarking",
+       "citation": "Heroux, M. A. \"Benchmarking a New Tool.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/benchmarking-a-new-tool/"
+      }
+     ],
+     "moral": "A precise answer can still be precisely wrong.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0011b",
+     "qid": "rev-004",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "spot-the-flaw",
+     "label": "Peer Review",
+     "lead": "The study",
+     "prompt": "A reviewer's comments on a draft paper are all about grammar and word choice.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "It should have been shorter.",
+      "It should have rewritten the paper for the author.",
+      "Nothing: clear wording is all a review needs to check.",
+      "It misses the bigger questions: whether the technical content is sound and complete, and whether the story holds together from beginning to end."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A useful review weighs the breadth and depth of the work, whether the prose says enough and no more, and whether the story has a real beginning, middle and end. Reviewing only at the sentence level, or only the structure, leaves out whether the technical content is sound.",
+     "sources": [
+      {
+       "id": "corpus-effective-reviews",
+       "citation": "Heroux, M. A. \"Effective Reviews.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/effective-reviews/"
+      }
+     ],
+     "moral": "Check the argument, not just the sentences.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0011c",
      "qid": "stat-008",
      "kind": "choice",
      "type": "statistics",
@@ -1586,7 +1375,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0013b",
+     "id": "rf-d-0011d",
      "qid": "design-007",
      "kind": "choice",
      "type": "study-design",
@@ -1613,9 +1402,20 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Who chooses to take part shapes what a study can say about everyone else.",
      "review": "reviewed"
-    },
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0012",
+   "serial": 12,
+   "date": "2026-12-11",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
     {
-     "id": "rf-d-0013c",
+     "id": "rf-d-0012a",
      "qid": "fair-008",
      "kind": "choice",
      "type": "fair-studies",
@@ -1649,47 +1449,145 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0013d",
-     "qid": "read-008",
+     "id": "rf-d-0012b",
+     "qid": "src-006",
+     "kind": "choice",
+     "type": "source-judgment",
+     "style": "scene",
+     "label": "Source Judgment",
+     "lead": "The situation",
+     "prompt": "You get a flattering email inviting you to publish in a new journal that covers every field of science. It promises a decision within days and asks for a fee once your paper is accepted.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Be cautious: check what the journal says about its editors and peer review, whether that information is accurate, and how open it is about its practices.",
+      "Accept, since a journal that charges a fee must be well funded.",
+      "Accept, since a fast decision saves time.",
+      "Ignore all journal invitations, since every one is a scam."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A consensus definition, reached by researchers, publishers and librarians and published in Nature, describes predatory journals as putting self-interest ahead of scholarship. Their signs include false or misleading information, departures from good editorial and publishing practice, a lack of transparency, and aggressive, indiscriminate requests for submissions.",
+     "sources": [
+      {
+       "id": "predatory-2019",
+       "citation": "Grudniewicz, A., et al. \"Predatory journals: no definition, no defence.\" Nature 576: 210-212, 2019.",
+       "url": "https://doi.org/10.1038/d41586-019-03759-y"
+      }
+     ],
+     "moral": "Flattery and speed are not peer review.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0012c",
+     "qid": "ai-006",
+     "kind": "choice",
+     "type": "ai-in-research",
+     "style": "scene",
+     "label": "AI in Research",
+     "lead": "The situation",
+     "prompt": "You have been asked to review a paper. An AI tool gives you a fluent summary and a list of the paper's strengths and weaknesses in seconds.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Check the summary and assessment against the paper itself, correct what the tool got wrong or missed, and keep a record of what it wrote and what you changed.",
+      "Submit it: the tool read the paper faster than you could.",
+      "Submit it after fixing the grammar.",
+      "Ask the tool a second time, and submit whichever answer is longer."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "An AI-written summary can be a useful starting point for a review, but it is a first pass, not a finished review. Assess it yourself against the actual paper, add, remove or correct what it got wrong, and keep the tool's draft, your assessment, and your final review as separate parts, so the record shows what you contributed.",
+     "note": "Journals have their own rules for reviewers using AI tools, and the ICMJE Recommendations include a section on it. Check them before you start.",
+     "sources": [
+      {
+       "id": "corpus-ai-assisted-reviewing",
+       "citation": "Heroux, M. A. \"AI-Assisted Reviewing.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/"
+      }
+     ],
+     "moral": "An AI draft of a review is something to check, not something to sign.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0012d",
+     "qid": "read-005",
      "kind": "choice",
      "type": "reading-papers",
      "style": "spot-the-flaw",
      "label": "Reading Papers",
      "lead": "The study",
-     "prompt": "We surveyed 85 software teams about their practices and their bug counts last year. Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed. Larger teams were more likely to review every change. Code review cuts bugs in half.",
+     "prompt": "In this randomized trial of an herbal supplement, the primary outcome was anxiety score at 12 weeks. Anxiety scores did not differ between the supplement and placebo groups. Participants taking the supplement reported sleeping slightly longer, a secondary outcome. The supplement is an effective treatment for anxiety.",
      "ask": "Which sentence goes beyond what the evidence shows?",
      "choices": [
-      "Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed.",
+      "The supplement is an effective treatment for anxiety.",
+      "Anxiety scores did not differ between the supplement and placebo groups.",
       "Nothing here goes beyond the evidence.",
-      "Larger teams were more likely to review every change.",
-      "Code review cuts bugs in half."
+      "Participants taking the supplement reported sleeping slightly longer, a secondary outcome."
      ],
-     "answer": 3,
+     "answer": 0,
      "maxAttempts": 2,
-     "researchShows": "A one-time survey compares teams that already differed, and the passage itself notes they differed in size. \"Cuts bugs in half\" claims that adopting review would cause the drop. Chiu and colleagues' review lists attributing causality when the design does not allow it as a form of spin.",
+     "researchShows": "The trial was designed to answer one question, anxiety at 12 weeks, and the answer was no difference. Claiming the supplement treats anxiety anyway is the classic form of spin that Boutron and colleagues found to be common in abstracts of trials with nonsignificant primary outcomes. A secondary outcome cannot rescue the headline.",
      "sources": [
+      {
+       "id": "boutron-2010-spin",
+       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+       "url": "https://doi.org/10.1001/jama.2010.651"
+      },
       {
        "id": "chiu-2017-spin",
        "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
       }
      ],
-     "moral": "Teams that differ in one way usually differ in others.",
+     "moral": "The primary outcome is the question the trial promised to answer.",
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
-   "id": "rf-d-0014",
-   "serial": 14,
-   "date": "2026-12-13",
-   "difficulty": 7,
-   "capstone": true,
-   "level": "capstone",
+   "id": "rf-d-0013",
+   "serial": 13,
+   "date": "2026-12-12",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
    "parts": [
     {
-     "id": "rf-d-0014a",
+     "id": "rf-d-0013a",
+     "qid": "rev-005",
+     "kind": "choice",
+     "type": "peer-review",
+     "style": "scene",
+     "label": "Peer Review",
+     "lead": "The situation",
+     "prompt": "You are reviewing the report of a randomized trial. The paper reports several outcomes and gives a trial registration number.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Check only that the registration number is in the right format.",
+      "Skip the registration, since the paper is what is being reviewed.",
+      "Ask the authors to remove any outcome that didn't show a benefit.",
+      "Compare the outcomes in the paper with those named in the registration, and ask the authors to explain any that were added, dropped or changed."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "CONSORT asks trial reports to give the trial registration and to report important changes made after the trial began, including any outcomes or analyses that were not prespecified. The Catalogue of Bias describes outcome reporting bias: results are reported or left out depending on what they show. Checking the paper against the registration is one of the few ways a reviewer can catch it.",
+     "sources": [
+      {
+       "id": "consort-2025",
+       "citation": "Hopewell, S., Chan, A.-W., Collins, G. S., et al. \"CONSORT 2025 statement: Updated guideline for reporting randomised trials.\" PLOS Medicine 22(4): e1004587, 2025. Also published in BMJ 389: e081123.",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587"
+      },
+      {
+       "id": "cob-outcome-reporting-bias",
+       "citation": "Catalogue of Bias Collaboration. \"Outcome reporting bias.\" Catalogue of Bias, Centre for Evidence-Based Medicine, University of Oxford.",
+       "url": "https://catalogofbias.org/biases/outcome-reporting-bias/"
+      }
+     ],
+     "moral": "Check what was promised against what was reported.",
+     "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0013b",
      "qid": "stat-009",
      "kind": "choice",
      "type": "statistics",
@@ -1723,7 +1621,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0014b",
+     "id": "rf-d-0013c",
      "qid": "design-008",
      "kind": "choice",
      "type": "study-design",
@@ -1757,7 +1655,46 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0014c",
+     "id": "rf-d-0013d",
+     "qid": "read-006",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "scene",
+     "label": "Reading Papers",
+     "lead": "The situation",
+     "prompt": "Across 14 schools, students in the new reading program did no better than students in regular classes. After the results were in, we looked at 12 subgroups by school, grade and gender. Girls in one school improved more than any other group. The program works for girls.",
+     "ask": "This is a coauthor's draft. Which sentence would you change before it goes out?",
+     "choices": [
+      "Across 14 schools, students in the new reading program did no better than students in regular classes.",
+      "Girls in one school improved more than any other group.",
+      "The program works for girls."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "With 12 subgroups examined after the results were known, one will look best by chance alone. Promoting it to a conclusion is selective reporting: Chiu and colleagues' review lists focusing on subgroup analyses when the main result is null as a form of spin. At most, the subgroup is an idea for a new study.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Look at enough subgroups and one will shine.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0014",
+   "serial": 14,
+   "date": "2026-12-13",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "rf-d-0014a",
      "qid": "fair-009",
      "kind": "choice",
      "type": "fair-studies",
@@ -1791,7 +1728,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0014d",
+     "id": "rf-d-0014b",
      "qid": "src-007",
      "kind": "choice",
      "type": "source-judgment",
@@ -1818,20 +1755,9 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "Judge a journal by how it behaves, not by whether it charges.",
      "review": "reviewed"
-    }
-   ],
-   "puzzleVersion": 8
-  },
-  {
-   "id": "rf-d-0015",
-   "serial": 15,
-   "date": "2026-12-14",
-   "difficulty": 1,
-   "capstone": false,
-   "level": 1,
-   "parts": [
+    },
     {
-     "id": "rf-d-0015a",
+     "id": "rf-d-0014c",
      "qid": "ai-008",
      "kind": "choice",
      "type": "ai-in-research",
@@ -1860,7 +1786,52 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0015b",
+     "id": "rf-d-0014d",
+     "qid": "read-007",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We compared a new blood pressure drug with placebo in 160 adults. After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21). There is a clear trend showing the drug lowers blood pressure. Side effects were similar in both groups.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Side effects were similar in both groups.",
+      "There is a clear trend showing the drug lowers blood pressure.",
+      "After eight weeks, systolic pressure fell 3 points more with the drug, but the difference was not statistically significant (p = 0.21)."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Calling a nonsignificant result a \"clear trend\" dresses up a difference the study could not tell apart from chance. Chiu and colleagues' review names describing nonsignificant results as trends among the forms of spin. The honest summary is that this trial did not show the drug lowers blood pressure.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      },
+      {
+       "id": "boutron-2010-spin",
+       "citation": "Boutron, I., Dutton, S., Ravaud, P., and Altman, D. G. \"Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes.\" JAMA 303(20): 2058-2064, 2010.",
+       "url": "https://doi.org/10.1001/jama.2010.651"
+      }
+     ],
+     "moral": "A \"trend\" is often a result that did not reach the evidence.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "rf-d-0015",
+   "serial": 15,
+   "date": "2026-12-14",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "rf-d-0015a",
      "qid": "rev-006",
      "kind": "choice",
      "type": "peer-review",
@@ -1889,7 +1860,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0015c",
+     "id": "rf-d-0015b",
      "qid": "stat-010",
      "kind": "choice",
      "type": "statistics",
@@ -1923,7 +1894,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     },
     {
-     "id": "rf-d-0015d",
+     "id": "rf-d-0015c",
      "qid": "design-009",
      "kind": "choice",
      "type": "study-design",
@@ -1955,9 +1926,38 @@ window.RESEARCHFABLES_PREVIEW = {
      ],
      "moral": "If two things change at once, you can't credit either one.",
      "review": "reviewed"
+    },
+    {
+     "id": "rf-d-0015d",
+     "qid": "read-008",
+     "kind": "choice",
+     "type": "reading-papers",
+     "style": "spot-the-flaw",
+     "label": "Reading Papers",
+     "lead": "The study",
+     "prompt": "We surveyed 85 software teams about their practices and their bug counts last year. Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed. Larger teams were more likely to review every change. Code review cuts bugs in half.",
+     "ask": "Which sentence goes beyond what the evidence shows?",
+     "choices": [
+      "Teams that reviewed every change had about half as many reported bugs as teams that rarely reviewed.",
+      "Nothing here goes beyond the evidence.",
+      "Larger teams were more likely to review every change.",
+      "Code review cuts bugs in half."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "A one-time survey compares teams that already differed, and the passage itself notes they differed in size. \"Cuts bugs in half\" claims that adopting review would cause the drop. Chiu and colleagues' review lists attributing causality when the design does not allow it as a form of spin.",
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Teams that differ in one way usually differ in others.",
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0016",
@@ -2089,7 +2089,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0017",
@@ -2231,7 +2231,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0018",
@@ -2358,7 +2358,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0019",
@@ -2489,7 +2489,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0020",
@@ -2647,7 +2647,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0021",
@@ -2811,7 +2811,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0022",
@@ -2964,7 +2964,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0023",
@@ -3117,7 +3117,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0024",
@@ -3270,7 +3270,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0025",
@@ -3419,7 +3419,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0026",
@@ -3567,7 +3567,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0027",
@@ -3716,7 +3716,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0028",
@@ -3864,7 +3864,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0029",
@@ -4019,7 +4019,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0030",
@@ -4152,7 +4152,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0031",
@@ -4284,7 +4284,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0032",
@@ -4422,7 +4422,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0033",
@@ -4549,7 +4549,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0034",
@@ -4681,7 +4681,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0035",
@@ -4813,7 +4813,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0036",
@@ -4945,7 +4945,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0037",
@@ -5072,7 +5072,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0038",
@@ -5199,7 +5199,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0039",
@@ -5331,7 +5331,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0040",
@@ -5458,7 +5458,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0041",
@@ -5585,7 +5585,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0042",
@@ -5717,7 +5717,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0043",
@@ -5844,7 +5844,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0044",
@@ -5976,7 +5976,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 6
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0045",
@@ -6113,7 +6113,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0046",
@@ -6266,7 +6266,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 4
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0047",
@@ -6393,7 +6393,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0048",
@@ -6491,7 +6491,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 5
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0049",
@@ -6589,7 +6589,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0050",
@@ -6687,7 +6687,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0051",
@@ -6785,7 +6785,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0052",
@@ -6883,7 +6883,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0053",
@@ -6981,7 +6981,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0054",
@@ -7079,7 +7079,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0055",
@@ -7177,7 +7177,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0056",
@@ -7275,7 +7275,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0057",
@@ -7373,7 +7373,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0058",
@@ -7471,7 +7471,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0059",
@@ -7569,7 +7569,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0060",
@@ -7667,7 +7667,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0061",
@@ -7765,7 +7765,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0062",
@@ -7863,7 +7863,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0063",
@@ -7961,7 +7961,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0064",
@@ -8059,7 +8059,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0065",
@@ -8157,7 +8157,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0066",
@@ -8255,7 +8255,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0067",
@@ -8353,7 +8353,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0068",
@@ -8451,7 +8451,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0069",
@@ -8549,7 +8549,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0070",
@@ -8647,7 +8647,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0071",
@@ -8745,7 +8745,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0072",
@@ -8843,7 +8843,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0073",
@@ -8941,7 +8941,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0074",
@@ -9039,7 +9039,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0075",
@@ -9137,7 +9137,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0076",
@@ -9235,7 +9235,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0077",
@@ -9333,7 +9333,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0078",
@@ -9431,7 +9431,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   },
   {
    "id": "rf-d-0079",
@@ -9529,7 +9529,7 @@ window.RESEARCHFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 3
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [

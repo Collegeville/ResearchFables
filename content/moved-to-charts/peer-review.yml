@@ -1,0 +1,26 @@
+# Moved out of ResearchFables on 2026-12-08 (Mike's decision): questions on reading charts,
+# figures and tables, kept here to seed the planned ChartFables game. Not loaded by the build and
+# not in the published game. None had been played as a daily puzzle. Ids are kept as they were.
+
+- id: rev-030
+  type: peer-review
+  style: scene
+  prompt: >
+    You are reviewing a paper whose groups have three to six animals each. All of its
+    figures are bar graphs of means and standard errors.
+  choices:
+    - text: "Ask the authors to show the individual data points, for example in dot plots, so readers can see the distributions, outliers and sample sizes."
+      best: true
+    - text: "Accept them; bar graphs are standard in the field."
+    - text: "Ask for the standard deviation instead, and nothing more."
+    - text: "Ask the authors to drop the figures and use tables."
+  research_shows: >
+    Weissgerber and colleagues recommend that journals change their editorial policies and
+    peer review practices to discourage bar graphs of continuous data and encourage
+    univariate scatterplots, box plots and histograms. For small samples, showing every data
+    point lets readers detect violations of statistical assumptions and judge whether other
+    analyses would have given different results.
+  sources: [weissgerber-2015-graphs]
+  moral: "Ask to see the data behind the bars."
+  review: reviewed
+  reviewed_by: MAH

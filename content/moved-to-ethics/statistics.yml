@@ -1,0 +1,130 @@
+# Moved out of ResearchFables on 2026-12-08 (Mike's decision): research and AI ethics questions,
+# kept here to seed the planned EthicsFables game. Not loaded by the build. None had been played
+# as a daily puzzle. Ids are kept as they were.
+
+- id: stat-014
+  type: statistics
+  style: scene
+  prompt: >
+    Your manager is keen to launch a new product and asks you to keep reworking the analysis of a
+    trial until it shows the product is better.
+  choices:
+    - text: "Explain that you will use the analysis that fits the question, report what the data show, and document what you did, whichever way the result goes."
+      best: true
+    - text: "Keep reworking it, since your manager is responsible for the decision."
+    - text: "Report the most favorable result, but add a footnote."
+    - text: "Quietly drop the data that don't support the product."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to use methods suited
+    to the question, to avoid working toward a predetermined result, and to report findings with
+    their limits honestly. They also ask organizations that employ statisticians to accept that a
+    valid study's results can't be guaranteed to match what the people paying for it hoped for.
+  sources: [asa-ethics-2022]
+  moral: An analysis answers the question; it doesn't argue for an answer chosen in advance.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-019
+  type: statistics
+  style: scene
+  prompt: >
+    You are given a dataset of patient records for a class project. It includes names, birth dates
+    and addresses, which your analysis doesn't need.
+  choices:
+    - text: "Protect the people in the data: work without the identifying details you don't need, keep the data secure, and follow the rules you were given for using it."
+      best: true
+    - text: "Use it as it is, since it was given to you."
+    - text: "Share it with classmates so everyone can check your work."
+    - text: "Post a few example records in your report to show what the data look like."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to protect the privacy
+    and confidentiality of the people whose data they use, and to follow the conditions under which
+    the data were provided. Removing details the analysis doesn't need is one simple way to lower
+    the risk.
+  sources: [asa-ethics-2022]
+  moral: The people in the data are still people.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-020
+  type: statistics
+  style: assumption-check
+  prompt: "If you are paid by the company whose product you are analyzing, there's no need to mention it, as long as your analysis is honest."
+  choices:
+    - text: "No. Conflicts of interest should be disclosed, so readers can weigh the work knowing about them."
+      best: true
+    - text: "Yes. Honest work speaks for itself."
+    - text: "Yes, unless the payment is large."
+    - text: "No. Anyone paid by the company must refuse the work."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to disclose conflicts of interest, financial
+    and otherwise, that could affect their work or how it is perceived. Disclosure doesn't mean
+    the work is wrong; it lets readers judge it with the full picture.
+  sources: [asa-ethics-2022]
+  moral: Disclose the interest; let the work stand next to it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-021
+  type: statistics
+  style: scene
+  prompt: >
+    You want to study how often people visit their doctor, and you are offered a large dataset
+    that an insurance company collected for billing.
+  choices:
+    - text: "Find out how and why the data were collected, check whether they fit your question, and report the limits that come from their original purpose."
+      best: true
+    - text: "Use it, since a large dataset is always reliable."
+    - text: "Use it, and leave out any mention of where it came from."
+    - text: "Refuse it, since data collected for another purpose can never be used."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to communicate where their data came from and
+    how fit they are for the use at hand, and to be open about assumptions and limitations. Data
+    gathered for billing, for example, may leave out visits that weren't billed or people without
+    that insurance.
+  sources: [asa-ethics-2022]
+  moral: Ask what the data were collected for before asking them something new.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-022
+  type: statistics
+  style: assumption-check
+  prompt: "Using another analyst's code or results in your report is fine without credit, if you made it better."
+  choices:
+    - text: "No. Credit the work of others that you use, whether you changed it or not."
+      best: true
+    - text: "Yes. Improving it makes it yours."
+    - text: "Yes, if the code was posted publicly."
+    - text: "No, so you should never reuse anyone's code."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to respect and acknowledge the contributions and
+    intellectual property of others. Reusing good work is common and useful; passing it off as
+    your own is not.
+  sources: [asa-ethics-2022]
+  moral: Build on others' work, and say whose work it was.
+  review: reviewed
+  reviewed_by: MAH
+
+# Batch 5 (2026-12-01), reviewed by Mike on the review page. Sources added today: Greenland et al. 2016
+# and Rougier et al. 2014.
+
+- id: stat-048
+  type: statistics
+  style: assumption-check
+  prompt: >
+    Ethical guidelines for statistics apply only to people whose job title is statistician.
+  choices:
+    - text: "No. They apply to anyone who does statistical work, whatever their job title, profession or degree."
+      best: true
+    - text: "Right, other people aren't trained to follow them."
+    - text: "Right, plus anyone who has a statistics degree."
+    - text: "No, they apply only to members of statistical societies."
+  research_shows: >
+    The ASA's Ethical Guidelines define a statistical practitioner as anyone who engages in
+    statistical practice, regardless of job title, profession, level or field of degree. A
+    biologist or an engineer analyzing data carries the same responsibilities.
+  sources: [asa-ethics-2022]
+  moral: "If you do the statistics, the ethics are yours."
+  review: reviewed
+  reviewed_by: MAH

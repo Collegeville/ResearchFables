@@ -167,10 +167,10 @@ function withReadingPapers(id, edit) {
   try { return loadContent(root).errors; } finally { rmSync(root, { recursive: true }); }
 }
 
-test('Reading Papers: 40 questions, 12 overclaiming, 10 table, 10 too-smooth, 8 sound', () => {
+test('Reading Papers: 29 questions, 12 overclaiming, 10 too-smooth, 7 sound (table questions moved to ChartFables)', () => {
   const rp = loadContent().questions.filter((q) => q.type === 'reading-papers');
   const count = (kind) => rp.filter((q) => q.kind === kind).length;
-  assert.deepEqual([rp.length, count('overclaiming'), count('table'), count('too-smooth'), count('sound')], [40, 12, 10, 10, 8]);
+  assert.deepEqual([rp.length, count('overclaiming'), count('table'), count('too-smooth'), count('sound')], [29, 12, 0, 10, 7]);
   for (const q of rp.filter((x) => x.kind === 'table')) assert.ok(q.table.words && q.table.rows.length, q.id);
 });
 
@@ -209,7 +209,7 @@ test('Reading Papers joins future three-question days, at most one a day, and is
     assert.ok(d.date > '2026-12-04', d.id);
     assert.equal(d.parts.at(-1).type, 'reading-papers', d.id);
   }
-  assert.equal(rpDays.length, 40);
-  assert.equal(preview.unlimited.filter((p) => p.type === 'reading-papers').length, 40);
+  assert.equal(rpDays.length, 29);
+  assert.equal(preview.unlimited.filter((p) => p.type === 'reading-papers').length, 29);
   assert.ok(preview.unlimited.filter((p) => p.table).every((p) => p.table.words && p.table.columns.length));
 });

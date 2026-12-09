@@ -4,6 +4,8 @@ Is the result, the study, or the citation what it seems? A daily puzzle that kee
 
 > **Spoiler notice:** the puzzles and their answers are open content, and you're welcome to browse them. Reading ahead will spoil your own fun, so play first: [play ResearchFables](https://collegeville.github.io/ResearchFables/).
 
+Questions about reading charts now live in [ChartFables](https://collegeville.github.io/ChartFables/), and questions about ethics in [EthicsFables](https://collegeville.github.io/EthicsFables/), both on the Professional Skills shelf.
+
 AI now does much of the mechanical work in research: running analyses, drafting summaries, finding citations. People still need the instinct to tell when a result, a study, or a citation is wrong. ResearchFables is for practice and fun, never for grading.
 
 Questions on reading charts, figures and tables now live in [ChartFables](https://github.com/Collegeville/ChartFables), and research and AI ethics questions in [EthicsFables](https://github.com/Collegeville/EthicsFables). ResearchFables keeps how to do research well.

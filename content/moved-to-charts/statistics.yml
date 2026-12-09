@@ -1,0 +1,297 @@
+# Moved out of ResearchFables on 2026-12-08 (Mike's decision): questions on reading charts,
+# figures and tables, kept here to seed the planned ChartFables game. Not loaded by the build and
+# not in the published game. None had been played as a daily puzzle. Ids are kept as they were.
+
+- id: stat-007
+  type: statistics
+  style: assumption-check
+  prompt: "A chart made from accurate numbers can't be misleading."
+  choices:
+    - text: "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data."
+      best: true
+    - text: "True. If the data are right, the chart is right."
+    - text: "True, as long as the chart has a title."
+    - text: "It can, but only if the chart uses color."
+  research_shows: >
+    A chart can distort accurate data through scale, area or perspective. Edward Tufte's "lie
+    factor" compares the size of an effect as drawn with its size in the data; anything far from
+    one means the picture is telling a different story from the numbers.
+  sources: [tufte-vdqi]
+  moral: Check the drawing against the data, not just the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-030
+  type: statistics
+  style: assumption-check
+  prompt: "The default settings in charting software are a safe choice for a figure in a paper."
+  choices:
+    - text: "No. Defaults are made for no one in particular; adjust each figure so it shows its message clearly to its audience."
+      best: true
+    - text: "Yes. Software makers choose the best settings."
+    - text: "Yes, as long as the data are correct."
+    - text: "No. Charting software should never be used for papers."
+  research_shows: >
+    Rougier and colleagues' "Ten Simple Rules for Better Figures" includes not trusting the
+    defaults: default settings are a compromise for every possible use, so a good figure usually
+    needs its scales, labels, line widths and colors chosen for its own purpose.
+  sources: [rougier-2014-figures]
+  moral: Defaults fit everyone a little and your figure not at all.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-031
+  type: statistics
+  style: scene
+  prompt: >
+    You are preparing a figure for a report. It looks clear to you, and you plan to put it in
+    without a caption to save space.
+  choices:
+    - text: "Write a caption that explains what the figure shows and how to read it; readers often look at figures before, or instead of, the text."
+      best: true
+    - text: "Leave it without a caption, since the figure is clear."
+    - text: "Put the explanation only in the main text."
+    - text: "Add a title with the figure's file name."
+  research_shows: >
+    One of Rougier and colleagues' rules for better figures is that captions are not optional. The
+    caption is where readers learn what they are looking at and how to read the figure.
+  sources: [rougier-2014-figures]
+  moral: A figure without a caption leaves readers guessing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-032
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    A bar chart compares four numbers. To look impressive, it adds 3D bars, a shaded background,
+    gridlines in bright colors, and a picture behind the bars.
+  choices:
+    - text: "The decoration distracts from the four numbers and can distort them; remove anything that doesn't help the reader understand the data."
+      best: true
+    - text: "Nothing: decoration makes readers pay attention."
+    - text: "It needs more colors to tell the bars apart."
+    - text: "It should be a pie chart instead."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include avoiding chartjunk: decoration that
+    adds nothing to the data. Their rule against misleading the reader also warns against 3D
+    charts for comparing quantities, since they make values harder to read accurately.
+  sources: [rougier-2014-figures]
+  moral: Every mark on a chart should help show the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-033
+  type: statistics
+  style: assumption-check
+  prompt: "Using as many different colors as possible makes a figure easier to read."
+  choices:
+    - text: "No. Color works best when it is used on purpose, to separate or highlight what matters; too many colors make a figure harder to read."
+      best: true
+    - text: "Yes. More colors give the reader more information."
+    - text: "Yes, especially bright ones."
+    - text: "No. Scientific figures should never use color."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include using color effectively: color should
+    carry meaning, such as marking groups or drawing the eye to the main result. Colors chosen only
+    for variety compete for attention and hide the message.
+  sources: [rougier-2014-figures]
+  moral: Use color to say something.
+  review: reviewed
+  reviewed_by: MAH
+
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
+
+- id: stat-038
+  type: statistics
+  style: scene
+  prompt: >
+    You are making a figure for a talk to first-year students. You start from the detailed figure
+    you made for a specialist journal.
+  choices:
+    - text: "Redesign it for this audience: fewer details, larger text, and only the point the students need to see."
+      best: true
+    - text: "Use the journal figure as it is, since it is accurate."
+    - text: "Add more detail, so the students learn everything."
+    - text: "Leave out the figure, since students can't read charts."
+  research_shows: >
+    The first of Rougier and colleagues' rules for better figures is to know your audience. A
+    figure for specialists, for students or for the public should differ, because each group
+    brings different background to it.
+  sources: [rougier-2014-figures]
+  moral: Design a figure for the people who will read it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-039
+  type: statistics
+  style: assumption-check
+  prompt: "A good figure shows as much of the data as possible and lets readers find the message themselves."
+  choices:
+    - text: "No. Decide what the figure should say first, then design it so that message is easy to see."
+      best: true
+    - text: "Yes. Choosing a message would bias the figure."
+    - text: "Yes, as long as the axes are labeled."
+    - text: "No. A figure should show only one number."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include identifying your message: each figure
+    should have a clear purpose, and its design should serve that purpose. A figure that tries to
+    show everything often shows nothing clearly.
+  sources: [rougier-2014-figures]
+  moral: Know what your figure is for before you draw it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-040
+  type: statistics
+  style: scene
+  prompt: >
+    You are moving a figure from your paper onto a poster that people will read from a few steps
+    away.
+  choices:
+    - text: "Adapt it to the poster: larger text and thicker lines, and simpler, so it reads at a distance."
+      best: true
+    - text: "Paste it in at the same size, since it worked in the paper."
+    - text: "Shrink it to fit more figures on the poster."
+    - text: "Replace it with a table of the numbers."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include adapting the figure to its medium. A
+    figure on a poster or a slide is seen differently from one on a printed page, so its sizes and
+    level of detail should change.
+  sources: [rougier-2014-figures]
+  moral: The same figure needs a different design on a poster.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-041
+  type: statistics
+  style: assumption-check
+  prompt: "When a figure has to choose between looking beautiful and showing its message clearly, beauty should win."
+  choices:
+    - text: "No. A figure exists to communicate; clarity of the message comes first, and style should support it."
+      best: true
+    - text: "Yes. Readers remember beautiful figures."
+    - text: "Yes, in a talk, but not in a paper."
+    - text: "No. Figures should be as plain as possible, with no design at all."
+  research_shows: >
+    One of Rougier and colleagues' rules for better figures is that message trumps beauty. A
+    striking design that hides or distorts the message makes a worse scientific figure than a
+    plain one that shows it clearly.
+  sources: [rougier-2014-figures]
+  moral: A figure is for understanding first.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-042
+  type: statistics
+  style: assumption-check
+  prompt: "Any program that can draw a chart is good enough for any figure."
+  choices:
+    - text: "No. Different tools suit different jobs; choose one that can make the figure you need, rather than settling for what one tool does easily."
+      best: true
+    - text: "Yes. All charting programs make the same figures."
+    - text: "Yes, if it is the program you know best."
+    - text: "No. Figures should only be drawn by hand."
+  research_shows: >
+    The last of Rougier and colleagues' rules for better figures is to get the right tool. The
+    tool shapes what is easy to draw, so a figure can end up showing what the software makes
+    convenient instead of what the message needs.
+  sources: [rougier-2014-figures]
+  moral: Pick the tool for the figure, not the figure for the tool.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-057
+  type: statistics
+  style: assumption-check
+  prompt: >
+    A bar graph of each group's mean, with error bars, shows readers what they need to know
+    about continuous data.
+  choices:
+    - text: "No. Many different sets of data can produce the same bar graph, and the full data may point to different conclusions than the summary does."
+      best: true
+    - text: "Yes, the mean and error bar summarize the data completely."
+    - text: "Yes, as long as the error bars show the standard deviation."
+    - text: "No, continuous data should only be shown in tables."
+  research_shows: >
+    Weissgerber and colleagues explain that bar graphs are designed for categorical
+    variables, yet are widely used for continuous data. Many different distributions can
+    lead to the same bar graph, and the full data may suggest different conclusions: in
+    their examples, an apparent difference is driven by one outlier, or hides two distinct
+    clusters. Summaries also lead readers to assume the data are normally distributed with
+    no outliers.
+  sources: [weissgerber-2015-graphs]
+  moral: "Show the data, not just the mean."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-058
+  type: statistics
+  style: assumption-check
+  prompt: >
+    With only four measurements in each group, a box plot is the best way to show how the
+    data are distributed.
+  choices:
+    - text: "No. With so few values, show every point, for example in a dot plot; box plots and histograms are hard to interpret with this little data."
+      best: true
+    - text: "Yes, box plots show the median and the spread at a glance."
+    - text: "No, a histogram is better for small groups."
+    - text: "No, a bar graph of the mean is clearer for small groups."
+  research_shows: >
+    Weissgerber and colleagues found that in physiology papers the median of the smallest
+    group size in a figure was four. They write that summary statistics are only meaningful
+    when there are enough data to summarize, and recommend univariate scatterplots (dot
+    plots of every value) for such small samples, since box plots and histograms would be
+    difficult to interpret.
+  sources: [weissgerber-2015-graphs]
+  moral: "Too few points to summarize? Show them all."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-059
+  type: statistics
+  style: assumption-check
+  prompt: >
+    Error bars showing the standard error and error bars showing the standard deviation give
+    the same picture of how spread out the data are.
+  choices:
+    - text: "No. The standard deviation describes the spread of the data; the standard error describes how precisely the mean is estimated, and is smaller, so it makes groups look more different."
+      best: true
+    - text: "Yes, they are two names for the same quantity."
+    - text: "Yes, as long as the groups are the same size."
+    - text: "No, the standard error is always the larger of the two."
+  research_shows: >
+    Weissgerber and colleagues explain that the standard deviation measures variation in the
+    sample, while the standard error measures the accuracy of the mean and equals the
+    standard deviation divided by the square root of the sample size. Showing the standard
+    error instead of the standard deviation magnifies the apparent visual differences
+    between groups, especially when group sizes differ. Most bar graphs in the papers they
+    reviewed showed the standard error.
+  sources: [weissgerber-2015-graphs]
+  moral: "Know which spread your error bars show."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: stat-060
+  type: statistics
+  style: spot-the-flaw
+  prompt: >
+    Each participant is measured under two conditions. The paper shows the results as two
+    bars, one per condition, each with its mean and an error bar.
+  choices:
+    - text: "The bars hide the pairing: readers can't see whether each person changed in the same direction. Show each participant's two values linked, or the differences."
+      best: true
+    - text: "Nothing; two bars are the standard way to show two conditions."
+    - text: "Only that the error bars should show the standard deviation."
+    - text: "Only that the bars should be in different colors."
+  research_shows: >
+    Weissgerber and colleagues note that bar graphs of paired data wrongly suggest the
+    groups are independent, and give no information about whether changes are consistent
+    across individuals. In their examples, data with nearly identical means and error bars
+    show every person improving, no consistent change, or separate responders and
+    non-responders. Scatterplots that link each person's values, or plot the differences,
+    reveal these patterns.
+  sources: [weissgerber-2015-graphs]
+  moral: "Paired data deserve a paired picture."
+  review: reviewed
+  reviewed_by: MAH

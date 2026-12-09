@@ -8,6 +8,8 @@ Every question lives here, one entry per question, in plain YAML you can edit on
 - `styles.yml`: the three question styles (assumption check, scene, spot the flaw).
 - `sources.yml`: every source a question may cite, with its link, the date it was checked, and whether it was verified.
 - `questions/`: one file per type.
+- `moved-to-charts/`: 26 questions on reading charts, figures and tables (including all Reading Papers table questions) moved out on 2026-12-08, before any was played as a daily puzzle, to seed a planned ChartFables game. The build doesn't read this folder.
+- `moved-to-ethics/`: 40 research and AI ethics questions moved out on 2026-12-08, before any was played as a daily puzzle, to seed the planned EthicsFables game. The build doesn't read this folder. ResearchFables keeps "how to do research well"; ethics questions go to EthicsFables, and reading charts and tables goes to ChartFables.
 
 ## A question
 

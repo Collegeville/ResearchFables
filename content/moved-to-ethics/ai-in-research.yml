@@ -1,0 +1,344 @@
+# Moved out of ResearchFables on 2026-12-08 (Mike's decision): research and AI ethics questions,
+# kept here to seed the planned EthicsFables game. They are not loaded by the build and are
+# not in the published game. None had been played as a daily puzzle. Ids are kept as they were.
+
+- id: ai-007
+  type: ai-in-research
+  style: assumption-check
+  prompt: "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy."
+  choices:
+    - text: "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it."
+      best: true
+    - text: "Yes. Honesty covers everything a policy needs."
+    - text: "Yes, as long as your school or workplace has its own policy."
+    - text: "No. The only safe policy is never to use AI at all."
+  research_shows: >
+    Answering every policy question with some version of "I'll be honest" or "I'll be careful"
+    gives a value statement with no practice attached. A personal AI policy answers five
+    questions with specific practices: transparency, boundaries, verification, privacy, and
+    disclosure. It is also worth revisiting as tools and your own judgment change.
+  sources: [corpus-ai-usage-policy]
+  moral: A value becomes a policy when it says what you will actually do.
+  review: reviewed
+  reviewed_by: MAH
+
+# ---------------------------------------------------------------- From approved sources (added 2026-11-30)
+
+- id: ai-011
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours."
+  choices:
+    - text: "No. The people who do and submit the work remain responsible for it, including the methods a tool chose."
+      best: true
+    - text: "Yes. The tool made the choice."
+    - text: "Yes, as long as you disclosed that you used it."
+    - text: "No, the journal is responsible for catching it."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to accept full
+    responsibility for their own work and to use appropriate methods. The ICMJE Recommendations
+    likewise say humans are responsible for submitted work that used AI-assisted technologies.
+  sources: [asa-ethics-2022, icmje-ai]
+  moral: Disclosure explains how the work was done; it doesn't hand off responsibility.
+  review: reviewed
+  reviewed_by: MAH
+
+# Batch 3 (2026-12-01), reviewed by Mike on the review page.
+
+- id: ai-012
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You used an AI tool to help draft parts of the methods section of a paper you are about to
+    submit.
+  choices:
+    - text: "Say in the paper how you used the tool, as the journal asks, and check every sentence yourself, since you are responsible for all of it."
+      best: true
+    - text: "Say nothing, since the tool only helped with wording."
+    - text: "List the tool as a co-author, since it wrote part of the paper."
+    - text: "Say you used it, and leave responsibility for those sections with the tool's maker."
+  research_shows: >
+    Major editor and publisher policies such as ICMJE's and COPE's ask authors to disclose how they
+    used AI tools; ICMJE asks for it in both the cover letter and the paper itself. They say
+    AI tools can't be authors, because they can't take responsibility for the work, and that the
+    human authors are responsible for everything in the paper, including what the tool produced.
+  sources: [icmje-ai, cope-ai-2023]
+  moral: Disclose the help, and own every word.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-013
+  type: ai-in-research
+  style: assumption-check
+  prompt: "If an AI tool wrote a passage, the author isn't responsible for any plagiarism in it."
+  choices:
+    - text: "No. Authors are responsible for everything they submit, including making sure text produced with an AI tool isn't plagiarized and its sources are properly credited."
+      best: true
+    - text: "Yes. The tool produced the text, so any plagiarism is the tool's."
+    - text: "Yes, as long as the author said an AI tool was used."
+    - text: "No, but only if the plagiarism is more than a few sentences."
+  research_shows: >
+    ICMJE's guidance on AI use says humans are responsible for any submitted material that included
+    the use of AI tools, and that authors should make sure there is no plagiarism in their paper,
+    including in text and images produced by AI, with every source properly attributed.
+  sources: [icmje-ai]
+  moral: Disclosing the tool doesn't hand over the responsibility.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-016
+  type: ai-in-research
+  style: assumption-check
+  prompt: "AI tools can't be authors only because journal rules haven't caught up yet."
+  choices:
+    - text: "No. Authorship carries duties a tool can't meet: taking responsibility for the work, declaring conflicts of interest, and agreeing to copyright and license terms."
+      best: true
+    - text: "Yes. Once the tools are good enough, they will be listed as authors."
+    - text: "Yes. The rule is only about avoiding confusion over names."
+    - text: "No. AI tools can't be authors because they make mistakes."
+  research_shows: >
+    COPE's position statement says AI tools can't meet the requirements for authorship, because
+    they can't take responsibility for the submitted work, can't say whether they have conflicts of
+    interest, and can't manage copyright and license agreements. ICMJE gives the same reason about
+    responsibility for the work's accuracy and integrity.
+  sources: [cope-ai-2023, icmje-ai]
+  moral: An author is someone who can answer for the work.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-017
+  type: ai-in-research
+  style: scene
+  prompt: >
+    An AI tool gave you a clear explanation of a method, and you want to quote it in your paper,
+    citing the tool as its author.
+  choices:
+    - text: "Find, check and cite the original sources for the method, and disclose the tool's help as the journal asks; the tool isn't an author."
+      best: true
+    - text: "Cite the tool as the author, since it wrote the explanation."
+    - text: "Quote it without any citation, since the tool isn't a person."
+    - text: "Cite the company that makes the tool as the author."
+  research_shows: >
+    ICMJE's guidance says AI tools should not be listed as authors, because they can't be
+    responsible for the accuracy, integrity and originality of the work. The explanation's ideas
+    come from somewhere: the sources behind a method are what a reader needs, and they need
+    checking, since the tool can be wrong.
+  sources: [icmje-ai]
+  moral: Cite the source of the idea, not the tool that repeated it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-021
+  type: ai-in-research
+  style: scene
+  also: [peer-review]
+  prompt: >
+    You have been asked to review a manuscript for a journal, and you'd like an AI tool to help you
+    summarize it and draft your comments.
+  choices:
+    - text: "Check the journal's policy and ask the editor for permission first, since uploading a confidential manuscript to an AI tool may break that confidentiality."
+      best: true
+    - text: "Go ahead, since the review will still be yours."
+    - text: "Go ahead, as long as you mention it in the review."
+    - text: "Go ahead, but remove the authors' names first."
+  research_shows: >
+    ICMJE's recommendations say reviewers must ask the journal for permission before using AI
+    tools to help with a review, and should be aware that AI tools can break the confidentiality of
+    the manuscript. They also note that AI output can be incorrect, incomplete or biased.
+  sources: [icmje-peer-review]
+  moral: Ask before a confidential manuscript goes anywhere, including into a tool.
+  review: reviewed
+  reviewed_by: MAH
+
+# Batch 6 (2026-12-01), reviewed by Mike on the review page.
+
+- id: ai-023
+  type: ai-in-research
+  style: spot-the-flaw
+  prompt: >
+    Under "Boundaries", a student's personal AI policy says: "I won't overuse AI."
+  choices:
+    - text: "It's too vague to stop anyone in the moment; a boundary should name specific situations where AI won't be used at all."
+      best: true
+    - text: "Nothing: it is a clear rule."
+    - text: "It should ban AI completely instead."
+    - text: "Nothing, because a policy doesn't need boundaries."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit asks for boundaries as specific situations
+    you can recognize in the moment. It lists boundaries so vague they would never actually
+    stop you, such as "I won't overuse it", as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A boundary you can't recognize won't hold."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-024
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste
+    into an AI tool.
+  choices:
+    - text: "No. A complete policy also says what you will and won't share with a tool, and why."
+      best: true
+    - text: "Right, what goes into a tool stays private anyway."
+    - text: "Right, only the finished work matters."
+    - text: "No, but only for work documents."
+  research_shows: >
+    One of the five questions in the Corpus AI Usage Policy Development Kit is about
+    privacy: what data-protection practices you'll follow, including what you will and won't
+    paste into a tool, and why.
+  sources: [corpus-ai-usage-policy]
+  moral: "Decide what goes in before you type."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-025
+  type: ai-in-research
+  style: assumption-check
+  prompt: "Once you've written a personal AI policy, you can keep following it as it is."
+  choices:
+    - text: "No. Revisit it as the tools, your work and your own judgment change."
+      best: true
+    - text: "Yes, changing it would be inconsistent."
+    - text: "Yes, as long as it was specific to begin with."
+    - text: "No, write a new one from scratch for every assignment."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit lists writing the policy once and never
+    revisiting it, as tools, coursework or your own judgment change, as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A policy ages as fast as the tools."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-026
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You use an AI tool for a first pass at reviewing a classmate's article, then correct
+    what it got wrong. You plan to hand in only your finished review.
+  choices:
+    - text: "Hand in the AI's original output, your assessment of it and your finished review as separate parts, so there's a record of what you contributed."
+      best: true
+    - text: "Hand in only the AI's review, since it came first."
+    - text: "Hand in the finished review and don't mention the AI."
+    - text: "Merge everything into one document so it reads smoothly."
+  research_shows: >
+    The Corpus AI-Assisted Reviewing workflow asks reviewers to submit three separate parts:
+    the original AI content, their assessment of it, and their modified review. Collapsing
+    them loses the record of what the reviewer actually contributed.
+  sources: [corpus-ai-assisted-reviewing]
+  moral: "Keep the record of your own part."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-027
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    If an AI tool helped analyze a study's data, a short note in the acknowledgments is
+    enough.
+  choices:
+    - text: "No. Use of AI for analysis should be stated in the paper itself, in the Abstract and Methods, with the full prompt, the date and time, and the tool and its version."
+      best: true
+    - text: "Yes, the acknowledgments are where tools are thanked."
+    - text: "Yes, as long as the results are correct."
+    - text: "No, AI-assisted analysis can't be published at all."
+  research_shows: >
+    The World Association of Medical Editors (WAME) recommends that when a chatbot is used
+    for analytical work, reporting results or writing code, this is stated in the body of
+    the paper, in both the Abstract and the Methods. Authors should give the full prompt
+    used, the time and date of the query, and the tool and its version, so the work can be
+    replicated.
+  sources: [wame-ai-2023]
+  moral: "Report an AI analysis like any other method."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-029
+  type: ai-in-research
+  style: assumption-check
+  prompt: "A peer reviewer who uses an AI tool to help write a review needn't tell anyone."
+  choices:
+    - text: "No. Reviewers and editors should disclose any AI use in evaluating a manuscript, and they remain responsible for what it produced."
+      best: true
+    - text: "Right, reviews are anonymous anyway."
+    - text: "Right, as long as they edited the AI's text."
+    - text: "No, but only the editor needs to know, never the authors."
+  research_shows: >
+    WAME recommends that editors and reviewers specify, to authors and to each other, any
+    chatbot use in evaluating a manuscript or writing reviews and correspondence. They are
+    responsible for content and citations the chatbot generated, and supplying an author's
+    manuscript to a chatbot breaches its confidentiality.
+  sources: [wame-ai-2023]
+  moral: "Disclosure applies to reviewers too."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-031
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    When an AI agent carries out a series of research tasks on its own, responsibility for
+    the results passes to the agent.
+  choices:
+    - text: "No. Using an AI agent is never a handover of control or responsibility; researchers set checkpoints and validate the critical decisions themselves."
+      best: true
+    - text: "Yes, that's the point of an agent."
+    - text: "Yes, as long as the agent's steps are logged."
+    - text: "No, responsibility passes to the company that built it."
+  research_shows: >
+    The European Commission's Living Guidelines on the responsible use of generative AI in
+    research say the use of AI agents may never be considered a delegation of control or
+    responsibility. When AI carries out complex tasks autonomously, researchers identify
+    checkpoints so that critical decisions, such as methodological ones, are validated by
+    the researchers.
+  sources: [ec-ai-living-guidelines]
+  moral: "Delegate the task, never the responsibility."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-033
+  type: ai-in-research
+  style: assumption-check
+  prompt: >
+    Every use of AI, even a spelling check, has to be disclosed in a research paper.
+  choices:
+    - text: "Not usually. Minor technical uses such as spelling or formatting generally needn't be disclosed, but substantive uses, such as reviewing the literature, forming hypotheses or analyzing data, should be. When in doubt, disclose."
+      best: true
+    - text: "Yes, every use without exception."
+    - text: "No, AI use never needs disclosing."
+    - text: "No, only AI that wrote whole paragraphs needs disclosing."
+  research_shows: >
+    The European Commission's living guidelines say AI use is best disclosed when it has, or
+    could have, a substantive impact on the research or its reporting, for example in
+    literature review, developing hypotheses, or data analysis and interpretation. Purely
+    technical or minor uses, such as spellchecking, grammar correction or formatting,
+    generally do not need to be disclosed. In case of doubt, disclosure is advised.
+  sources: [ec-ai-living-guidelines]
+  moral: "Disclose what could change the substance."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: ai-034
+  type: ai-in-research
+  style: scene
+  prompt: >
+    You want an AI tool to help sort interview transcripts that include participants' names
+    and personal details.
+  choices:
+    - text: "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+      best: true
+    - text: "Upload them; the tool is only sorting text."
+    - text: "Upload them, but delete the chat afterwards."
+    - text: "Upload them if the tool is popular and widely trusted."
+  research_shows: >
+    The European Commission's living guidelines say researchers should not give third
+    parties' personal data to external generative AI systems unless the individuals have
+    given consent and there is a clear goal for using the data, in line with data-protection
+    rules. They also note that uploaded input may be used for other purposes, such as
+    training future models.
+  sources: [ec-ai-living-guidelines]
+  moral: "Other people's data isn't yours to upload."
+  review: reviewed
+  reviewed_by: MAH

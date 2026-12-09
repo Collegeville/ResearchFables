@@ -6,6 +6,8 @@ Is the result, the study, or the citation what it seems? A daily puzzle that kee
 
 AI now does much of the mechanical work in research: running analyses, drafting summaries, finding citations. People still need the instinct to tell when a result, a study, or a citation is wrong. ResearchFables is for practice and fun, never for grading.
 
+Questions on reading charts, figures and tables now live in [ChartFables](https://github.com/Collegeville/ChartFables), and research and AI ethics questions in [EthicsFables](https://github.com/Collegeville/EthicsFables). ResearchFables keeps how to do research well.
+
 ## Status: live, and growing
 
 ResearchFables went live on 2026-11-30 with seven reviewed questions, two days of daily puzzles. Once those run out, FablesCore replays the collection, so there is always a puzzle; new reviewed questions become new days. The family standard is 13 weeks ahead and 100 Unlimited puzzles (see Launching, below), so the weekly Family check will list ResearchFables until the bank grows.

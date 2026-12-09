@@ -1,6 +1,8 @@
-// Reads and checks Fables question content: content/types.yml, styles.yml, sources.yml, and every
-// file in content/questions/. The build stops on any problem, listing them all. ResearchFables and
-// EthicsFables share this file: keep their copies the same.
+// Reads and checks a Fables game's written content: content/types.yml, styles.yml, sources.yml,
+// and every file in content/questions/. The build stops on any problem, listing them all.
+//
+// Shared by ResearchFables, ChartFables and EthicsFables: keep their copies the same. A game's own checks come in
+// through loadContent's `checkQuestion` option (ChartFables: its charts, in tools/chart.js).
 //
 // Checks, for every question:
 //   - an id, used once; a type and style that exist
@@ -10,7 +12,7 @@
 //     source marked verified: no
 //   - in AI in Research, and any type marked ai_claims: true, no percentages and no AI tool names
 //     (rates vary and go stale)
-//   - in Reading Papers: a kind; the choices are the passage's own sentences (or "Nothing...");
+//   - in a passage type (`passages: true` in types.yml; ResearchFables' Reading Papers): a kind; the choices are the passage's own sentences (or "Nothing...");
 //     a passage of three to five sentences, each choice 25 words or fewer; a sound passage's best
 //     answer is "Nothing...", and only a sound passage's; a table question has a full table and
 //     says it in words; table and too-smooth questions carry arithmetic claims, each one true
@@ -79,7 +81,7 @@ function read(file) {
   return parseYaml(readFileSync(file, 'utf8'), file.replace(`${ROOT}/`, ''));
 }
 
-function loadContent(root = ROOT) {
+function loadContent(root = ROOT, { checkQuestion } = {}) {
   const dir = join(root, 'content');
   const errors = [];
   const types = read(join(dir, 'types.yml')) ?? [];
@@ -89,6 +91,9 @@ function loadContent(root = ROOT) {
     .flatMap((f) => (read(join(dir, 'questions', f)) ?? []).map((q) => ({ ...q, file: `content/questions/${f}` })));
 
   const typeIds = new Set(types.map((t) => t.id));
+  // Passage types get the Reading Papers rules. Without a flag, the type with id reading-papers.
+  const flagged = types.filter((t) => t.passages === true).map((t) => t.id);
+  const passageTypes = new Set(flagged.length ? flagged : ['reading-papers']);
   const styleIds = new Set(styles.map((s) => s.id));
   for (const t of types) if (!t.id || !t.name || !t.badge) errors.push(`types.yml: every type needs id, name and badge (${JSON.stringify(t)})`);
   for (const s of styles) if (!s.id || !s.name || !s.lead || !s.ask || !s.level) errors.push(`styles.yml: every style needs id, name, lead, ask and level (${s.id ?? '?'})`);
@@ -132,7 +137,7 @@ function loadContent(root = ROOT) {
       if (!q.reviewed_by) errors.push(`${where}: a reviewed question needs reviewed_by`);
       for (const id of cited) if (sourceById.get(id)?.verified === 'no') errors.push(`${where}: cites ${id}, which is not verified yet`);
     }
-    if (q.type === 'reading-papers') {
+    if (passageTypes.has(q.type)) {
       if (!RP_KINDS.includes(q.kind)) errors.push(`${where}: kind must be one of ${RP_KINDS.join(', ')}`);
       const passage = String(q.prompt ?? '').replace(/\s+/g, ' ').trim();
       const n = sentencesIn(passage).length;
@@ -166,6 +171,7 @@ function loadContent(root = ROOT) {
       const tool = TOOL_NAMES.exec(text);
       if (tool) errors.push(`${where}: no AI tool names in Reading Papers questions ("${tool[0]}")`);
     }
+    if (checkQuestion) for (const e of checkQuestion(q, { passageTypes, sourceById })) errors.push(`${where}: ${e}`);
     if (q.type === 'ai-in-research' || types.find((t) => t.id === q.type)?.ai_claims === true) {
       const text = [q.prompt, q.ask, q.research_shows, q.note, ...choices.map((c) => c?.text)].filter(Boolean).join(' ');
       if (/\d\s*%|\bpercent\b/i.test(text)) errors.push(`${where}: no percentages in AI questions`);
@@ -173,7 +179,7 @@ function loadContent(root = ROOT) {
       if (tool) errors.push(`${where}: no AI tool names in AI questions ("${tool[0]}")`);
     }
   }
-  return { types, styles, sources, questions, sourceById, errors };
+  return { types, styles, sources, questions, sourceById, passageTypes, errors };
 }
 
-module.exports = { loadContent, checkArithmetic, ROOT };
+module.exports = { loadContent, checkArithmetic, numbersIn, sentencesIn, ROOT };

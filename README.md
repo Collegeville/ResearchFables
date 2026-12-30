@@ -12,7 +12,7 @@ Questions on reading charts, figures and tables now live in [ChartFables](https:
 
 ## Status: live, and growing
 
-ResearchFables went live on 2026-11-30 with seven reviewed questions, two days of daily puzzles. Once those run out, FablesCore replays the collection, so there is always a puzzle; new reviewed questions become new days. The family standard is 13 weeks ahead and 100 Unlimited puzzles (see Launching, below), so the weekly Family check will list ResearchFables until the bank grows.
+ResearchFables went live on 2026-11-30 with seven reviewed questions. As of 2026-12-30 it has **248 reviewed questions**: 72 days of daily puzzles, through 2027-02-09, and 248 Unlimited puzzles. Once the daily puzzles run out, FablesCore replays the collection, so there is always a puzzle; new reviewed questions become new days. Unlimited meets the family standard of 100; the daily puzzles are still short of 13 weeks ahead (see Launching, below), so the weekly Family check will list ResearchFables until more are added.
 
 ## How it plays
 
